@@ -5,17 +5,20 @@
 A free web app for customers, partners and companies who want to run their own **Copilot Cowork hackathon or event** and give attendees an interactive event app — with the same structure and style as these examples: [Agentathon](https://aka.ms/agentathon-cowork-madrid) · [Hackathon](https://aka.ms/hackathon-cowork-milano) · [Sales & Service AI](https://aka.ms/ventas-servicio-ia-madrid).
 
 1. **Answer** a few questions by event type (hackathon, workshop, briefing, enablement, keynote…): name, date, brand and logo, cover, deck, speakers, videos, transcript, sections and **how much text** the app should have (in depth · balanced · straight to the point).
-2. **Review** a live mock-up (desktop and mobile) and the indicative cost in Cowork credits, **compared with what the same app would cost with a human team** (hours by role, market rates for freelance, agency or consultancy, working days).
+2. **Review** a live mock-up (desktop and mobile) of how the app will look.
 3. **Download** a personalised skill (`.zip`) and upload it to **Copilot Cowork › Plugins › Add › Upload**. Then paste the kickoff prompt in a new chat.
 
-Everything runs in the browser and drafts are saved automatically on your device: no answer, logo or image is sent to any server.
+Everything runs in the browser: no answer, logo or image is sent to any server.
 
 ## What the skill does in Cowork
 
-- **Cost first:** estimates the credits before building (minimum ≈ 1,000 credits; Auto model recommended) and shows the human-team comparison. You can accept, remove or add items and the estimate updates. Always an estimate.
 - **Builds the app** from the deck, the brief and Microsoft 365 context (Work IQ) with the reference template v2.2, validates its structure and delivers one HTML file (plus a GitHub Pages version).
 - **Videos:** a few videos are added in Cowork; many or local videos are added afterwards with **GitHub Copilot**, using the prompt the skill gives you.
 - **Transcript:** before the event (give the Teams link and Cowork schedules the update when the meeting ends) or after it (attach it). Each section shows the speakers' highlights (“voices”) and the Q&A comes from the transcript and the meeting chat.
+
+## Cost
+
+Building an app costs **between about 500 and 5,000 Cowork credits**, depending on what you include (sections, languages, videos, transcript, amount of text). It is always an estimate: the real cost depends on the model and on what actually runs. **To control the cost**, run the [precost skill](https://github.com/Fepilot/cowork-precost-skill) before the prompt to gauge what you can spend. We recommend the **Auto – High** model for the best result.
 
 ## Repository
 

@@ -1,6 +1,6 @@
 ---
 name: cowork-event-app
-description: Build or update the interactive event app (one self-contained HTML file with the reference event-app structure and style) for this event from its brief, deck, transcript, videos and Microsoft 365 context. Use when the user asks to create, build, estimate the cost of, or update the event app, add the transcript highlights, or schedule the transcript update. Not for slide decks, emails or generic websites.
+description: Build or update the interactive event app (one self-contained HTML file with the reference event-app structure and style) for this event from its brief, deck, transcript, videos and Microsoft 365 context. Use when the user asks to create, build or update the event app, add the transcript highlights, or schedule the transcript update. Not for slide decks, emails or generic websites.
 ---
 
 # Cowork Event App · template v2.2
@@ -14,13 +14,13 @@ Turns an event into the app attendees open instead of the deck: dark hero with t
 <!--EVENT-->
 
 ## Inputs
-- **`EVENT-BRIEF.md` + `brief.json`** in this skill: every answer the organiser gave in the Builder (event, brand, sources, transcript plan, sections, approved budget). They are the source of truth; do not ask again for what is there.
+- **`EVENT-BRIEF.md` + `brief.json`** in this skill: every answer the organiser gave in the Builder (event, brand, sources, transcript plan, sections, text detail, cost notice). They are the source of truth; do not ask again for what is there.
 - **`project/`**: `config.json`, `content/<lang>.json` skeletons (texts marked `TO FILL`), `assets/img/` (organiser logo `brand_logo`, cover if uploaded).
 - **Deck** (link in the brief or attached in the chat), **transcript** (optional, before or after the event, see below), **videos and files** (optional).
 If the deck is missing, ask once (link or upload). Everything else: use the brief, Work IQ and defaults; mark gaps “to confirm”.
 
 ## Workflow
-0. **Cost estimate first — before any heavy work.** Follow `references/cost-estimate.md`: show the estimate card (scope from `brief.json` → `cost`), then ask the user to **Accept**, **Reduce scope** or **Add scope** (AskUserQuestion). Recompute after every change. Never go below the minimum (1,000 credits). Next to it, show what the same app would cost **with a human team** (hours, US$ range, working days — `brief.json → cost.team`) so the difference is visible. Always say it is an estimate, it depends on the model, and recommend leaving the model on **Auto**. Start only after “Accept”.
+0. **Cost notice (one line, does not block).** Before starting, tell the user: building the app costs **about 500–5,000 Cowork credits** depending on what is included (sections, languages, videos, transcript, text detail). It is **only an estimate**: the real cost depends on the model and on what actually runs. Recommend the **Auto – High** model for the best result. If they want to control the cost, they can run the **precost** skill (https://github.com/Fepilot/cowork-precost-skill) before the prompt. Then continue; do not ask for approval unless the user asks to narrow the scope.
 1. **Set up**: copy `project/` to a working folder `event-app/` with `template/`, `build.py`, `validate.py`, `SCHEMA.md` and `defaults/` next to it (or run with `--project`). Read `SCHEMA.md` completely and skim `examples/milan/content/en.json` (density and slide → block mapping).
 2. **Read the deck completely**: every slide's text, notes and images. Export useful images to `assets/img/` (≤ 1600 px; mosaic `m0…m8` if the deck has strong photos, slide visuals, speaker photos `p_<personId>.jpg`, square). If there are no good photos, keep the default cover mosaic (`img:m0…m8`, from `defaults/img`). An uploaded cover is `img:cover`.
 3. **Work IQ context**: invitation, Teams meeting, related mails, chats and files; confirm agenda, times, speakers (people search: role, team, photo), organiser and logistics. Never invent; keep the source *types* for `how.sources`.
@@ -28,7 +28,7 @@ If the deck is missing, ask once (link or upload). Everything else: use the brie
 5. **Default language first**, then translate into every other language **with exactly the same structure** (same ids, block order, item counts).
 6. **Videos**: follow `references/videos.md`. A few videos (in the deck or OneDrive) → here in Cowork. **Many videos or large local files → this part is done in GitHub Copilot** (it reads them from the computer); tell the user clearly and give them the ready-to-paste prompt from that file.
 7. **Build and check**: `python3 build.py` then `python3 validate.py`. Fix every ✗ and the ! that make sense; rebuild; re-validate. If a browser is available, open the file at 1440 px and 390 px in every language and click through menus, pop-ups, tabs, videos and downloads.
-8. **Deliver** `dist/<file>.html` (+ `dist/github-pages/` when asked) with a short summary: what was built, Work IQ sources used, items “to confirm”, file size, and the real cost from `/cost` versus the estimate.
+8. **Deliver** `dist/<file>.html` (+ `dist/github-pages/` when asked) with a short summary: what was built, Work IQ sources used, items “to confirm”, file size and the real cost (`/cost`).
 9. **Transcript and speaker highlights**: `references/transcript.md`. Before the event with the Teams link → schedule the automatic update (`references/automation.md`). After the event → update now. In both cases each section gets 1–3 **speaker highlights** (`voices`) with what each person said about it.
 
 ## Text detail — `config.json → depth` (`brief.json → content.depth`)

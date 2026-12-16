@@ -4,4 +4,4 @@
 2. The scheduled prompt must be self-contained: the Teams meeting link, where the project folder is (the OneDrive Cowork folder of this task), the languages, “follow references/transcript.md → The update”, the checks (`validate.py`), and who receives the result by email (`brief.json → event.contact`).
 3. If the transcript is not ready, retry once one hour later; then email the organiser with the instructions to run it by hand (“update the app with the transcript”) and stop.
 4. Requirements to tell the user: transcription must be **on** in the Teams meeting, and the person who schedules the task needs access to the transcript (organiser or attendee).
-5. Cost: setting it up is small; the run itself ≈ 500–700 credits on the day (estimate, Auto).
+5. Cost: setting it up is small; the run itself ≈ 500–700 credits on the day (estimate; Auto – High recommended).
