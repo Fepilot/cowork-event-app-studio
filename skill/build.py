@@ -6,7 +6,7 @@ Turns  config.json + content/<lang>.json + assets/{img,video,files}/  into
   dist/github-pages/index.html      same app, videos as separate clips in dist/github-pages/clips/, noindex
 
 Images referenced in the content but missing from assets/img (default cover mosaic m0…m8, hero_bg,
-l_cowork) are taken from the skill's defaults/img folder.
+l_cowork) are taken from the skill's defaults/ folder.
 
 Usage:  python3 build.py                     (run from the project folder)
         python3 build.py --project event-app
@@ -15,6 +15,23 @@ Usage:  python3 build.py                     (run from the project folder)
 import argparse, base64, colorsys, html, json, mimetypes, os, re, shutil, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+DDIR = os.path.join(HERE, 'defaults', 'img') if os.path.isdir(os.path.join(HERE, 'defaults', 'img')) else os.path.join(HERE, 'defaults')
+
+TIDY_IMG = ('.jpg', '.jpeg', '.png', '.webp', '.gif', '.svg')
+
+
+def tidy():
+    """The skill zip is flat (Cowork limits folder depth): move content-<lang>.json and images from the project root into content/ and assets/img/."""
+    for f in sorted(os.listdir('.')):
+        if re.fullmatch(r'content-[A-Za-z_-]+\.json', f):
+            dst = os.path.join('content', f[8:])
+        elif f.lower().endswith(TIDY_IMG):
+            dst = os.path.join('assets', 'img', f)
+        else:
+            continue
+        if not os.path.exists(dst):
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            shutil.move(f, dst)
 IMG_EXT = {'.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.gif': 'image/gif'}
 LEGAL_MARK = 'data-legal="fer-berdugo"'
 LEGAL_URL = 'https://www.linkedin.com/in/fernando-berdugo/'
@@ -128,6 +145,7 @@ def main():
     a = ap.parse_args()
     root = os.path.abspath(a.project)
     os.chdir(root)
+    tidy()
     cfg = load('config.json')
     tdir = os.path.join(root, 'template') if os.path.isdir(os.path.join(root, 'template')) else os.path.join(HERE, 'template')
     langs = cfg.get('languages') or sorted(f[:-5] for f in os.listdir('content') if f.endswith('.json'))
@@ -139,7 +157,7 @@ def main():
     # images: project assets first, then the skill defaults for any referenced key that is missing
     used = set(); refs(content, used)
     brand = dict(cfg.get('brand') or {})
-    proj, defs = img_files(os.path.join('assets', 'img')), img_files(os.path.join(HERE, 'defaults', 'img'))
+    proj, defs = img_files(os.path.join('assets', 'img')), img_files(DDIR)
     if 'brand_logo' in proj: used.add('brand_logo'); brand.setdefault('logo', 'brand_logo')
     used |= {'hero_bg', 'l_cowork'} & set(proj)
     for k in set(proj):

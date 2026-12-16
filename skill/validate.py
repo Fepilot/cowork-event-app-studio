@@ -5,9 +5,26 @@ Checks that the content follows the reference event-app structure before you bui
 regions present, density per section, block schema, references, language parity and the built file.
 Exit code 1 when there are errors. Run:  python3 validate.py   (from the project folder)
 """
-import hashlib, json, os, re, sys
+import hashlib, json, os, re, shutil, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+DDIR = os.path.join(HERE, 'defaults', 'img') if os.path.isdir(os.path.join(HERE, 'defaults', 'img')) else os.path.join(HERE, 'defaults')
+
+TIDY_IMG = ('.jpg', '.jpeg', '.png', '.webp', '.gif', '.svg')
+
+
+def tidy():
+    """The skill zip is flat (Cowork limits folder depth): move content-<lang>.json and images from the project root into content/ and assets/img/."""
+    for f in sorted(os.listdir('.')):
+        if re.fullmatch(r'content-[A-Za-z_-]+\.json', f):
+            dst = os.path.join('content', f[8:])
+        elif f.lower().endswith(TIDY_IMG):
+            dst = os.path.join('assets', 'img', f)
+        else:
+            continue
+        if not os.path.exists(dst):
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            shutil.move(f, dst)
 TEMPLATE_SHA256 = {}  # filled when the skill is packaged by Cowork App Event Builder
 LEGAL_MARK = 'data-legal="fer-berdugo"'
 LEGAL_URL = 'https://www.linkedin.com/in/fernando-berdugo/'
@@ -62,12 +79,13 @@ def shape(c):
 def main():
     root = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else '.')
     os.chdir(root)
+    tidy()
     cfg = load('config.json')
     langs = cfg.get('languages') or sorted(f[:-5] for f in os.listdir('content') if f.endswith('.json'))
     mods = cfg.get('modules') or {}
     assets = {k: {os.path.splitext(f)[0] for f in os.listdir(os.path.join('assets', d))} if os.path.isdir(os.path.join('assets', d)) else set()
               for k, d in (('img', 'img'), ('vid', 'video'), ('file', 'files'))}
-    ddir = os.path.join(HERE, 'defaults', 'img')
+    ddir = DDIR
     if os.path.isdir(ddir): assets['img'] |= {os.path.splitext(f)[0] for f in os.listdir(ddir)}
     tdir = 'template' if os.path.isdir('template') else os.path.join(HERE, 'template')
     # 0 · template integrity + mandatory attribution / legal notice

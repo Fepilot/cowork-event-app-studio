@@ -15,7 +15,7 @@ for p in sorted(SKILL.rglob("*")):
     else:
         data = p.read_bytes()
         binf[rel] = base64.b64encode(data).decode()
-        if rel.startswith("defaults/img/"):
+        if rel.startswith("defaults/"):
             mime = mimetypes.guess_type(p.name)[0] or "application/octet-stream"
             defaults[p.stem] = f"data:{mime};base64,{binf[rel]}"
 
