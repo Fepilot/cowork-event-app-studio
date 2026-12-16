@@ -1,0 +1,3173 @@
+{
+ "lang": "en",
+ "langName": "English",
+ "meta": {
+  "title": "Microsoft Copilot Cowork in Action · Hackathon · Milan",
+  "description": "Microsoft Copilot Cowork in Action · Thursday, 26 November 2026 · Microsoft House · Milan"
+ },
+ "event": {
+  "name": "Microsoft Copilot Cowork in Action",
+  "badge": "Hackathon",
+  "tagline": "You already have the idea: turn it into something that lasts.",
+  "date": "Thursday, 26 November 2026",
+  "time": "09:00 – 17:00",
+  "place": "Microsoft House · Milan",
+  "organizer": "Organised by Microsoft Italy's AI Workforce team",
+  "short": "Hackathon · Milan"
+ },
+ "hero": {
+  "ctas": [
+   {
+    "label": "Today's challenge",
+    "href": "#challenge",
+    "icon": "trophy"
+   },
+   {
+    "label": "Write your prompt",
+    "href": "#lab"
+   }
+  ],
+  "mosaic": [
+   "img:m0",
+   "img:m1",
+   "img:m2",
+   "img:m3",
+   "img:m4",
+   "img:m5",
+   "img:m6",
+   "img:m7",
+   "img:m8"
+  ],
+  "madeIcon": "img:l_cowork"
+ },
+ "status": {
+  "state": "updated",
+  "date": "26 November"
+ },
+ "stats": [
+  {
+   "value": "12",
+   "label": "teams competing"
+  },
+  {
+   "value": "11",
+   "label": "real use cases"
+  },
+  {
+   "value": "4",
+   "label": "demo videos"
+  },
+  {
+   "value": "7",
+   "label": "prompts ready to copy"
+  }
+ ],
+ "agenda": {
+  "kicker": "Thursday, 26 November 2026 · Viale Pasubio 21, Milan",
+  "items": [
+   {
+    "start": "09:00",
+    "end": "09:30",
+    "title": "Welcome coffee and registration",
+    "text": "Arrivals, networking, and welcome coffee",
+    "kind": "break",
+    "people": []
+   },
+   {
+    "start": "09:30",
+    "end": "09:40",
+    "title": "Welcome and hackathon kick-off",
+    "text": "Welcome, goals for the day, how we'll work, and an introduction to the final challenge",
+    "kind": "talk",
+    "people": [
+     "veronica"
+    ],
+    "section": "challenge"
+   },
+   {
+    "start": "09:40",
+    "end": "10:30",
+    "title": "Cowork in Action: what's new, demos, and best practices",
+    "text": "An introduction to Cowork, key scenarios, and inspiration for your team's work, FinOps included",
+    "kind": "talk",
+    "people": [
+     "paolo",
+     "daniele",
+     "fernando",
+     "francesco"
+    ],
+    "section": "platform"
+   },
+   {
+    "start": "10:30",
+    "end": "13:00",
+    "title": "Build Session #1",
+    "text": "Work on your use case with support from Microsoft experts",
+    "kind": "talk",
+    "people": [],
+    "section": "lab"
+   },
+   {
+    "start": "13:00",
+    "end": "13:45",
+    "title": "Networking lunch",
+    "text": "Lunch and informal conversation between participants and experts",
+    "kind": "break",
+    "people": []
+   },
+   {
+    "start": "13:45",
+    "end": "14:45",
+    "title": "Build Session #2",
+    "text": "Finalize your use case, test it, and prepare your pitch",
+    "kind": "talk",
+    "people": [],
+    "section": "lab"
+   },
+   {
+    "start": "14:45",
+    "end": "15:00",
+    "title": "Final touches and pitch prep",
+    "text": "Last adjustments and presentation prep",
+    "kind": "talk",
+    "people": [],
+    "section": "challenge"
+   },
+   {
+    "start": "15:00",
+    "end": "16:35",
+    "title": "Team pitches",
+    "text": "12 teams: 5′ pitch + 2′ Q&A with the jury + 1′ changeover (8′ per team)",
+    "kind": "talk",
+    "people": [
+     "laura",
+     "dario",
+     "natalia",
+     "luca"
+    ],
+    "section": "challenge"
+   },
+   {
+    "start": "16:35",
+    "end": "17:00",
+    "title": "Awards and closing",
+    "text": "Final jury evaluation, awards, and closing remarks",
+    "kind": "talk",
+    "people": [],
+    "section": "recap"
+   }
+  ],
+  "tables": {
+   "items": [
+    "Team 1",
+    "Team 2",
+    "Team 3",
+    "Team 4",
+    "Team 5",
+    "Team 6",
+    "Team 7",
+    "Team 8",
+    "Team 9",
+    "Team 10",
+    "Team 11",
+    "Team 12"
+   ]
+  }
+ },
+ "recap": {
+  "title": "The morning in the room, at a glance",
+  "intro": "From the transcript, with Copilot Cowork and Work IQ. Look for the speakers' faces in each section: tap to read what they added in the room.",
+  "people": [
+   "veronica",
+   "paolo",
+   "fernando",
+   "francesco"
+  ],
+  "kpis": [
+   {
+    "label": "Plenary session",
+    "value": "≈ 1 h 12 min"
+   },
+   {
+    "label": "Audience questions",
+    "value": "11"
+   },
+   {
+    "label": "Live demos",
+    "value": "3"
+   }
+  ],
+  "note": "This version covers the morning plenary session. The pitches and winners will be added with the afternoon transcript.",
+  "summary": "Morning plenary session at the Cowork hackathon in Milan. Veronica opened the day; Paolo explained when to use Cowork or Chat, Auto mode, Work IQ and the consumption model; Fernando showed how the same AI can take a different road; Francesco brought the Ignite news and two apps built with Cowork, including the one the judges use to score the pitches. Then 12 teams got to work on their use cases.",
+  "learnings": [
+   "Start from the goal: Cowork works out the steps, you approve the actions that matter.",
+   "Leave the model on Auto, except for tasks where you already know which model works best.",
+   "What starts as personal productivity can become a team asset: then choose where to run it (agent, Fabric, SharePoint, Dataverse).",
+   "Measure value, not just cost: time saved and before/after cost in credits are the heart of the pitch."
+  ],
+  "next": [
+   "Anthropic in the EU Data Boundary: rollout from the first week of December, with a notification in the tenant.",
+   "Autopilot: coming to Frontier, not before February (date to be confirmed).",
+   "Turn on automatic recording for recurring meetings, so Cowork can use their transcripts.",
+   "Open question, to follow up with the Microsoft team: using several Dataverse environments with the same connector.",
+   "Bring the hackathon to your company with the Use Case Canvas (Challenge section)."
+  ]
+ },
+ "sections": [
+  {
+   "id": "platform",
+   "nav": "Platform",
+   "kicker": "Cowork in Action · 09:40",
+   "title": "The Microsoft platform",
+   "intro": "From AI that assists to AI that works: one platform, from the model to security.",
+   "people": [
+    "paolo"
+   ],
+   "blocks": [
+    {
+     "type": "hub",
+     "left": {
+      "title": "Copilot",
+      "text": "Where people work with AI"
+     },
+     "center": {
+      "title": "Microsoft IQ",
+      "text": "Your IQ",
+      "items": [
+       "Foundry",
+       "Azure",
+       "Fabric"
+      ]
+     },
+     "right": {
+      "title": "Agent 365",
+      "text": "Where agents are governed"
+     },
+     "caption": "Continuous improvement · Security · Agent Workflow"
+    },
+    {
+     "type": "cards",
+     "style": "pillar",
+     "cols": 4,
+     "title": "Frontier success framework",
+     "items": [
+      {
+       "title": "Enrich",
+       "sub": "employee experiences",
+       "text": "Enrich the employee experience",
+       "color": "red",
+       "icon": "people"
+      },
+      {
+       "title": "Reinvent",
+       "sub": "customer engagement",
+       "text": "Reinvent customer relationships",
+       "color": "green",
+       "icon": "chat"
+      },
+      {
+       "title": "Reshape",
+       "sub": "business processes",
+       "text": "Redesign business processes",
+       "color": "blue",
+       "icon": "flow"
+      },
+      {
+       "title": "Bend the curve",
+       "sub": "on innovation",
+       "text": "Accelerate innovation",
+       "color": "yellow",
+       "icon": "rocket"
+      }
+     ]
+    },
+    {
+     "type": "banner",
+     "items": [
+      "Intelligence",
+      "Trust"
+     ]
+    },
+    {
+     "type": "modes",
+     "id": "plat-modes",
+     "title": "Four ways of working with AI",
+     "hint": "· tap yours",
+     "labelPrefix": "MODE",
+     "featured": 1,
+     "items": [
+      {
+       "title": "Assist",
+       "text": "You create. AI assists.",
+       "tag": "Chat",
+       "detail": "A powerful assistant that brings the full value of Office right where work happens."
+      },
+      {
+       "title": "Delegate",
+       "text": "You define the work. AI does it. You refine and correct.",
+       "tag": "Cowork",
+       "detail": "Delegate long-running work: multistep tasks that span apps, skills, and connectors."
+      },
+      {
+       "title": "Build",
+       "text": "You set the specs. AI builds.",
+       "tag": "Code",
+       "detail": "Lets every knowledge worker turn everyday ideas into real solutions, in natural language."
+      },
+      {
+       "title": "Automate",
+       "text": "You set the rules. Agents work in parallel.",
+       "tag": "Autopilot",
+       "detail": "A persistent, proactive digital colleague in the cloud, with its own identity, permissions, and access to Microsoft 365 apps and tools."
+      }
+     ]
+    },
+    {
+     "type": "cards",
+     "cols": 3,
+     "title": "Microsoft Copilot: AI built for work",
+     "items": [
+      {
+       "title": "Copilot App",
+       "text": "Chat, delegate, build, and automate in Copilot, with the full power of Office.",
+       "icon": "sparkle"
+      },
+      {
+       "title": "Copilot in Microsoft 365 apps",
+       "text": "Create and collaborate with AI, where people and agents work together.",
+       "icon": "doc"
+      },
+      {
+       "title": "Work IQ",
+       "text": "The intelligence layer that grounds Copilot in your organization's work.",
+       "icon": "bulb"
+      },
+      {
+       "title": "Multimodel",
+       "text": "The right model for every task and every workflow.",
+       "icon": "chip"
+      },
+      {
+       "title": "Agent platform",
+       "text": "An ecosystem of agents, with tools that let anyone build them.",
+       "icon": "bot"
+      },
+      {
+       "title": "Security and management",
+       "text": "Built-in security, governance, and cost control.",
+       "icon": "shield"
+      }
+     ]
+    },
+    {
+     "type": "cards",
+     "cols": 2,
+     "title": "What’s changing with our customers",
+     "items": [
+      {
+       "title": "AI for every employee",
+       "text": "AI for everyone, not just a few.",
+       "icon": "people"
+      },
+      {
+       "title": "AI spend becomes shared",
+       "text": "From central IT budgets to business unit contributions, tied to revenue and cost goals.",
+       "icon": "chart"
+      },
+      {
+       "title": "Concrete business results",
+       "text": "From productivity gains to business processes redesigned with AI.",
+       "icon": "flow"
+      },
+      {
+       "title": "IT wants choice and control",
+       "text": "Expand access while steering spend toward what delivers the most value.",
+       "icon": "shield"
+      }
+     ]
+    },
+    {
+     "type": "steps",
+     "title": "The AI FinOps maturity model",
+     "items": [
+      {
+       "title": "Control spend",
+       "text": "Govern AI spend with policies, limits, and alerts."
+      },
+      {
+       "title": "Measure value",
+       "text": "Understand AI cost and value across services and vendors."
+      },
+      {
+       "title": "Optimize",
+       "text": "Maximize business results based on price and performance, with insights and recommendations."
+      }
+     ],
+     "link": {
+      "label": "How it applies to Cowork",
+      "href": "#finops"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cowork",
+   "nav": "Cowork",
+   "kicker": "Cowork: what it is and what sets it apart",
+   "title": "Copilot Cowork",
+   "intro": "An agentic system that plans, executes and delivers real work. Ten topics in three blocks: pick where to start.",
+   "people": [
+    "daniele"
+   ],
+   "groups": [
+    {
+     "title": "What Cowork is",
+     "topics": [
+      {
+       "id": "cw-cos",
+       "title": "What Copilot Cowork is",
+       "icon": "sparkle"
+      },
+      {
+       "id": "cw-diff",
+       "title": "What sets it apart",
+       "icon": "target"
+      },
+      {
+       "id": "cw-chat",
+       "title": "Chat or Cowork",
+       "icon": "chat"
+      }
+     ]
+    },
+    {
+     "title": "When and how to use it",
+     "topics": [
+      {
+       "id": "cw-tool",
+       "title": "The right tool for the right job",
+       "icon": "search",
+       "hint": "· tap a task"
+      },
+      {
+       "id": "cw-rule",
+       "title": "The 3/3 rule",
+       "icon": "check"
+      },
+      {
+       "id": "cw-dove",
+       "title": "Where it works",
+       "icon": "globe"
+      },
+      {
+       "id": "cw-auto",
+       "title": "Auto: the best setup, picked for you",
+       "icon": "chip"
+      }
+     ]
+    },
+    {
+     "title": "Models, roadmap and trust",
+     "topics": [
+      {
+       "id": "cw-model",
+       "title": "The most value from the best models",
+       "icon": "bulb"
+      },
+      {
+       "id": "cw-road",
+       "title": "Where it is going",
+       "icon": "rocket"
+      },
+      {
+       "id": "cw-trust",
+       "title": "Trust and FAQ",
+       "icon": "shield"
+      }
+     ]
+    }
+   ],
+   "blocks": [
+    {
+     "type": "cards",
+     "topic": "cw-cos",
+     "id": "cw-cos-b",
+     "cols": 3,
+     "items": [
+      {
+       "title": "Delegate complex work",
+       "text": "Run long tasks across multiple tools. Add guidance anytime, and it keeps working while you're away, with checkpoints that keep you in control.",
+       "icon": "rocket"
+      },
+      {
+       "title": "Natively integrated",
+       "text": "Grounded in your work context. Powered by the best models. Connected to the apps and systems you use every day.",
+       "icon": "plug"
+      },
+      {
+       "title": "Work securely",
+       "text": "Security, compliance, and observability applied to every interaction, always. Costs stay under control.",
+       "icon": "shield"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "topic": "cw-diff",
+     "id": "cw-diff-b",
+     "items": [
+      "Delegate the process, not the prompts",
+      "Built on Work IQ",
+      "Connected to your tools",
+      "Cloud native",
+      "Multimodel",
+      "Enterprise ready"
+     ],
+     "media": {
+      "video": "vid:d0",
+      "poster": "img:v_d0",
+      "title": "Video · 33 s",
+      "caption": "The six differences, in 33 seconds."
+     }
+    },
+    {
+     "type": "tabs",
+     "topic": "cw-chat",
+     "id": "cw-chat-b",
+     "items": [
+      {
+       "label": "Chat",
+       "title": "You drive every step and every deliverable",
+       "sub": "You're the glue between turns",
+       "cards": [
+        {
+         "title": "1 · Ask"
+        },
+        {
+         "title": "2 · Copilot answers"
+        },
+        {
+         "title": "3 · Dig deeper"
+        },
+        {
+         "title": "4 · Copilot answers"
+        },
+        {
+         "title": "5 · Refine"
+        }
+       ]
+      },
+      {
+       "label": "Cowork",
+       "title": "You delegate; Cowork plans and runs the steps",
+       "sub": "You review and approve key actions",
+       "cards": [
+        {
+         "title": "1 · State the outcome"
+        },
+        {
+         "title": "2 · Searches"
+        },
+        {
+         "title": "3 · Writes"
+        },
+        {
+         "title": "4 · Acts"
+        },
+        {
+         "title": "5 · Work done"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "flow",
+     "topic": "cw-chat",
+     "id": "cw-chat-f",
+     "start": "State the outcome",
+     "steps": [
+      "Searches",
+      "Writes",
+      "Acts"
+     ],
+     "end": "Work done",
+     "result": "You review and approve key actions"
+    },
+    {
+     "type": "matrix",
+     "topic": "cw-tool",
+     "id": "cw-tool-b",
+     "rowHeader": "Task",
+     "cols": [
+      "Microsoft Copilot",
+      "Copilot Cowork",
+      "Agent"
+     ],
+     "rows": [
+      {
+       "label": "Brainstorm ideas and find information",
+       "values": [
+        2,
+        1,
+        0
+       ]
+      },
+      {
+       "label": "Retrieve emails or meetings",
+       "values": [
+        2,
+        1,
+        0
+       ]
+      },
+      {
+       "label": "Create and edit files, such as Excel, Word, PPT, and email",
+       "values": [
+        2,
+        1,
+        0
+       ]
+      },
+      {
+       "label": "In-depth research and analysis",
+       "values": [
+        2,
+        1,
+        0
+       ]
+      },
+      {
+       "label": "Create multiple files in a single task",
+       "values": [
+        0,
+        2,
+        0
+       ]
+      },
+      {
+       "label": "Multistep business process across different systems",
+       "values": [
+        0,
+        2,
+        0
+       ]
+      },
+      {
+       "label": "Continuously monitor and centrally govern a specific business process",
+       "values": [
+        0,
+        0,
+        2
+       ]
+      }
+     ],
+     "legend": [
+      "Core work",
+      "Capability"
+     ]
+    },
+    {
+     "type": "checklist",
+     "topic": "cw-rule",
+     "id": "cw-rule-b",
+     "items": [
+      {
+       "title": "Is it complex?",
+       "text": "Multiple sources, steps, and deliverables: work that takes you hours today"
+      },
+      {
+       "title": "Can it be delegated?",
+       "text": "It moves forward on its own and asks for approval only when needed"
+      },
+      {
+       "title": "Is it well defined?",
+       "text": "You know what outcome you expect, which sources to use, and what you'll review"
+      }
+     ],
+     "verdicts": [
+      "Think of a task and tick the boxes",
+      "Two missing: better in Chat, step by step",
+      "If one is missing, define the work better or choose another route",
+      "Delegate it to Copilot Cowork →"
+     ]
+    },
+    {
+     "type": "cards",
+     "topic": "cw-dove",
+     "id": "cw-dove-b",
+     "cols": 4,
+     "style": "plain",
+     "items": [
+      {
+       "title": "On your files",
+       "text": "Reads what's in the folder or site you point it to and saves the finished file in the same place.",
+       "icon": "doc"
+      },
+      {
+       "title": "In your apps",
+       "text": "Pulls context from Outlook, Teams, your calendar, SharePoint, and the business systems you connect.",
+       "icon": "mail"
+      },
+      {
+       "title": "In your browser",
+       "text": "For systems without a connector, it works directly on the page: dashboards, portals, sign-ins.",
+       "icon": "globe"
+      },
+      {
+       "title": "With your tools",
+       "text": "Takes action: sends, schedules, updates, publishes. It doesn't just tell you what to do.",
+       "icon": "rocket"
+      }
+     ]
+    },
+    {
+     "type": "flow",
+     "topic": "cw-auto",
+     "start": "Your task",
+     "steps": [
+      "Experience",
+      "Model",
+      "Reasoning level"
+     ],
+     "end": "Output",
+     "result": "Quality results at a lower cost"
+    },
+    {
+     "type": "table",
+     "topic": "cw-auto",
+     "id": "cw-auto-b",
+     "title": "Routing example",
+     "head": [
+      "Step",
+      "Model"
+     ],
+     "rows": [
+      [
+       "Task",
+       "Customer renewal"
+      ],
+      [
+       "Mode",
+       "Cowork"
+      ],
+      [
+       "Lead model",
+       "Opus 5.5 (high) · Leads the task and identifies subtasks"
+      ],
+      [
+       "Files",
+       "GPT 5.5 (med)"
+      ],
+      [
+       "Research",
+       "Opus 5.5 (high)"
+      ],
+      [
+       "Images",
+       "GPT-Image 2.5 (med)"
+      ],
+      [
+       "Slides",
+       "Opus 5.5 (high)"
+      ],
+      [
+       "Output",
+       "Slide deck"
+      ]
+     ],
+     "caption": "Optimized for quality, speed, and cost: you save without compromising the result."
+    },
+    {
+     "type": "list",
+     "topic": "cw-model",
+     "items": [
+      "Speed to value",
+      "The right model for every task",
+      "Focus on results",
+      "Models chosen securely"
+     ]
+    },
+    {
+     "type": "callout",
+     "topic": "cw-model",
+     "id": "cw-model-b",
+     "kicker": "News",
+     "title": "Anthropic models in Microsoft Copilot, including Cowork, will be in the EU Data Boundary starting 9 December 2026.",
+     "text": "Charles Lamanna, 5 November 2026 · Microsoft Copilot Blog",
+     "link": {
+      "label": "Read the announcement",
+      "href": "https://www.microsoft.com/en-us/copilot/blog/2026/11/05/bringing-claude-models-in-microsoft-copilot-into-the-eu-data-boundary/"
+     }
+    },
+    {
+     "type": "columns",
+     "topic": "cw-road",
+     "id": "cw-road-b",
+     "items": [
+      {
+       "title": "Personalization",
+       "icon": "person",
+       "items": [
+        "Tasks suggested from your work",
+        "Memory shared with Chat",
+        "Brand Kit: first drafts already on brand",
+        "Create and share apps"
+       ]
+      },
+      {
+       "title": "Automations",
+       "icon": "clock",
+       "items": [
+        "Scheduled and event-triggered tasks",
+        "Browser tasks with Edge for Business",
+        "Your declarative agents inside tasks"
+       ]
+      },
+      {
+       "title": "Auto and models",
+       "icon": "chip",
+       "items": [
+        "The latest frontier models, as soon as they're ready",
+        "Auto sets the reasoning effort",
+        "Auto splits big jobs across subagents",
+        "Fast mode for Auto and Opus"
+       ]
+      },
+      {
+       "title": "Governance",
+       "icon": "shield",
+       "items": [
+        "Admins choose which plugins can be used",
+        "Spending limits per user or group",
+        "Usage and value reports",
+        "Cowork activity in Purview Audit",
+        "Copilot Cowork in GCC"
+       ]
+      },
+      {
+       "title": "Extensibility and plugins",
+       "icon": "plug",
+       "items": [
+        "Salesforce in Microsoft Copilot",
+        "A growing ecosystem of partner plugins",
+        "Create and share skills",
+        "New plugin and skill catalog"
+       ]
+      }
+     ],
+     "note": "Features are at different release stages: some are in public preview or in the Frontier program. Availability varies by region and cloud."
+    },
+    {
+     "type": "cards",
+     "topic": "cw-trust",
+     "title": "Microsoft Copilot is built on trust",
+     "cols": 4,
+     "items": [
+      {
+       "title": "Acts as you",
+       "text": "With your identity and permissions; respects labels and is audited",
+       "icon": "person"
+      },
+      {
+       "title": "You see and decide",
+       "text": "A visible plan, and your OK before anything is sent, published, or changed",
+       "icon": "eye"
+      },
+      {
+       "title": "IT governs",
+       "text": "Turn on Cowork by group, set limits, and approve skills and plugins",
+       "icon": "shield"
+      },
+      {
+       "title": "No surprises",
+       "text": "If credits run out, it finishes the current task and lets you request more",
+       "icon": "check"
+      }
+     ]
+    },
+    {
+     "type": "cards",
+     "topic": "cw-trust",
+     "style": "plain",
+     "cols": 3,
+     "title": "Microsoft commitments and protections",
+     "items": [
+      {
+       "title": "Privacy",
+       "text": "Tools and controls you configure",
+       "icon": "lock"
+      },
+      {
+       "title": "Sovereignty",
+       "text": "Tools and controls you configure",
+       "icon": "globe"
+      },
+      {
+       "title": "Responsible AI",
+       "text": "Tools and controls you configure",
+       "icon": "sparkle"
+      },
+      {
+       "title": "Digital safety",
+       "text": "Tools and controls you configure",
+       "icon": "shield"
+      },
+      {
+       "title": "Regulatory compliance",
+       "text": "Tools and controls you configure",
+       "icon": "doc"
+      },
+      {
+       "title": "Cybersecurity",
+       "text": "Tools and controls you configure",
+       "icon": "chip"
+      }
+     ]
+    },
+    {
+     "type": "faq",
+     "topic": "cw-trust",
+     "id": "cw-trust-b",
+     "title": "Frequently asked questions",
+     "items": [
+      {
+       "q": "Will it send anything without my permission?",
+       "a": "No. It asks for your OK before sending, publishing, or changing anything, and you can always ask for drafts."
+      },
+      {
+       "q": "What data can it see?",
+       "a": "Only what you can already see, through Work IQ and with your permissions."
+      },
+      {
+       "q": "Does it keep going if I close my laptop?",
+       "a": "Yes: it works in the cloud, in the background."
+      },
+      {
+       "q": "Can I repeat it?",
+       "a": "Yes: turn it into a skill or a scheduled automation."
+      },
+      {
+       "q": "How much does it consume?",
+       "a": "It depends on the model, context, tools, and duration. Check with /cost, which is free."
+      },
+      {
+       "q": "Chat or Cowork?",
+       "a": "Chat when you need an answer; Cowork when you need the work done."
+      }
+     ]
+    },
+    {
+     "type": "quiz",
+     "topic": "cw-trust",
+     "id": "cw-quiz",
+     "title": "Test yourself",
+     "hint": "· three questions",
+     "items": [
+      {
+       "q": "Which tool for: brainstorm ideas and find information?",
+       "options": [
+        "Microsoft Copilot",
+        "Copilot Cowork",
+        "Agent"
+       ],
+       "answer": 0,
+       "explain": "It's core work for Microsoft Copilot."
+      },
+      {
+       "q": "Which tool for: create multiple files in a single task?",
+       "options": [
+        "Microsoft Copilot",
+        "Copilot Cowork",
+        "Agent"
+       ],
+       "answer": 1,
+       "explain": "It's core work for Copilot Cowork."
+      },
+      {
+       "q": "Which tool for: continuously monitor and centrally govern a specific business process?",
+       "options": [
+        "Microsoft Copilot",
+        "Copilot Cowork",
+        "Agent"
+       ],
+       "answer": 2,
+       "explain": "It's core work for Agent."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "workiq",
+   "nav": "Work IQ",
+   "tone": "dark",
+   "kicker": "The common thread",
+   "title": "Work IQ: your context at every step",
+   "intro": "The Microsoft difference: Chat, Copilot and Cowork work with what happens in your day.",
+   "blocks": [
+    {
+     "type": "orbit",
+     "id": "wiq-src",
+     "title": "Work IQ sources",
+     "hint": "· tap one",
+     "featured": 1,
+     "center": {
+      "title": "Work IQ",
+      "text": "your context · your permissions"
+     },
+     "nodes": [
+      {
+       "title": "Email",
+       "icon": "mail",
+       "label": "Source",
+       "text": "Threads, agreements, and open items.",
+       "items": [
+        "Act 3: the hackathon questions",
+        "Act 2: the draft for Chiara and Luca"
+       ]
+      },
+      {
+       "title": "Meetings",
+       "icon": "calendar",
+       "label": "Source",
+       "text": "Calendar, transcripts, and meeting chats.",
+       "items": [
+        "Act 1: who's attending the meetings",
+        "This app, after the event"
+       ]
+      },
+      {
+       "title": "Files",
+       "icon": "doc",
+       "label": "Source",
+       "text": "Word, Excel, PowerPoint, and PDFs on SharePoint and OneDrive.",
+       "items": [
+        "Copilot Report: the reference files",
+        "Act 2: the 5-tab Excel workbook"
+       ]
+      },
+      {
+       "title": "Chat",
+       "icon": "chat",
+       "label": "Source",
+       "text": "Teams conversations and their history.",
+       "items": [
+        "Act 3: the “Hackathon Milano · Q&A” channel",
+        "Copilot Report: the scrum notes"
+       ]
+      },
+      {
+       "title": "People",
+       "icon": "people",
+       "label": "Source",
+       "text": "Who's who and who's working on what.",
+       "items": [
+        "Act 2: knows who I'm meeting",
+        "Act 1: who's attending and what matters"
+       ]
+      },
+      {
+       "title": "Systems",
+       "icon": "db",
+       "label": "Source",
+       "text": "Fabric IQ with business data, plugins, and connectors.",
+       "items": [
+        "Copilot Report: Power BI and CRM",
+        "Sales plugin"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "compare",
+     "title": "Same request, different result",
+     "a": {
+      "label": "Without context",
+      "title": "“Prep for Friday's meeting”",
+      "items": [
+       "A generic analysis that you then finish yourself."
+      ]
+     },
+     "b": {
+      "label": "With Work IQ",
+      "title": "“Prep for Friday's meeting”",
+      "items": [
+       "It knows who you're meeting and what matters to them: it prepares the Excel workbook, the Outlook draft, and tailored questions for each person."
+      ]
+     }
+    },
+    {
+     "type": "kpis",
+     "items": [
+      {
+       "value": "Work IQ",
+       "text": "Email · meetings · chats · files · people",
+       "highlight": true
+      },
+      {
+       "value": "Fabric IQ",
+       "text": "Business data (ERP, CRM)",
+       "highlight": false
+      },
+      {
+       "value": "Foundry IQ",
+       "text": "Knowledge for agents",
+       "highlight": false
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "id": "wiq-media",
+     "image": "img:v_a2",
+     "heading": "Act 2, live",
+     "text": "Cowork knows who you’re meeting and prepares the Excel file and the Outlook draft"
+    }
+   ]
+  },
+  {
+   "id": "sameai",
+   "nav": "Same AI",
+   "kicker": "Copilot Cowork · beyond the model",
+   "title": "Same AI, different result",
+   "intro": "One working day, three tasks and six questions before choosing an AI.",
+   "people": [
+    "fernando"
+   ],
+   "blocks": [
+    {
+     "type": "media",
+     "id": "sa-story",
+     "image": "img:x_storia",
+     "side": "left",
+     "kicker": "The story · yesterday",
+     "heading": "9:00 a.m., I land in Milan",
+     "text": "Reorganize my week, prep for Friday's customer meeting, and answer hackathon questions while I'm on stage."
+    },
+    {
+     "type": "modes",
+     "title": "Six questions, before delegating",
+     "hint": "· tap one",
+     "featured": 0,
+     "items": [
+      {
+       "label": "01",
+       "title": "What outcome do I want?",
+       "text": "Outcome"
+      },
+      {
+       "label": "02",
+       "title": "What content does it see?",
+       "text": "Content"
+      },
+      {
+       "label": "03",
+       "title": "Which model?",
+       "text": "Model"
+      },
+      {
+       "label": "04",
+       "title": "Does it know my work?",
+       "text": "Work IQ"
+      },
+      {
+       "label": "05",
+       "title": "Does it act in my apps?",
+       "text": "Orchestration"
+      },
+      {
+       "label": "06",
+       "title": "Who's in control?",
+       "text": "Security and governance"
+      }
+     ],
+     "note": "Same AI, six questions: this is where results diverge."
+    },
+    {
+     "type": "compare",
+     "title": "The model is the same. The path isn't.",
+     "a": {
+      "label": "Path A",
+      "title": "An AI connected from the outside",
+      "items": [
+       "Content: Connectors to turn on and maintain, one by one",
+       "Model: A single model family, chosen by the vendor",
+       "Work IQ: Sees files, not people, meetings, or priorities",
+       "Orchestration: Answers, then stops where the connector ends",
+       "Security and governance: Identity, labels, and audit to integrate separately"
+      ]
+     },
+     "b": {
+      "label": "Path B · Copilot Cowork",
+      "title": "Inside your Microsoft 365",
+      "items": [
+       "Content: Native mail, files, chats, and meetings, within the permissions you already have",
+       "Model: Multiple models: Auto chooses, or you do",
+       "Work IQ: Knows people, meetings, and priorities, within your permissions",
+       "Orchestration: Acts in Outlook, Word, Excel, Teams, and OneDrive",
+       "Security and governance: Identity, labels, DLP, and Purview audit included"
+      ]
+     },
+     "note": "In the room, I showed you Path B, and where Path A would have stopped."
+    },
+    {
+     "type": "videos",
+     "id": "sa-acts",
+     "title": "Three acts, one day",
+     "note": "Simulated demos, recorded for the session.",
+     "items": [
+      {
+       "video": "vid:a1",
+       "poster": "img:v_a1",
+       "label": "Act 1 · The week",
+       "title": "Organize my week",
+       "text": "Cowork finds the context. Changes only go ahead with my OK.",
+       "duration": "62 s",
+       "prompt": "Organize my week in Milan (24–27 November). Protect at least 2 hours of focus time each day, take into account my priorities and who's attending each meeting, and prepare a briefing for Thursday's hackathon. Don't change anything without my OK."
+      },
+      {
+       "video": "vid:a2",
+       "poster": "img:v_a2",
+       "label": "Act 2 · The customer",
+       "title": "Prep for Friday's meeting",
+       "text": "One request, three deliverables: analysis, Excel, and a draft ready in Outlook.",
+       "duration": "76 s",
+       "prompt": "Analyze Fabrikam Energia using only public sources: financial statements, earnings calls, and press releases. Create an Excel workbook with a snapshot, segment performance over 8 quarters, growth drivers, risks, and sources. Then draft an email in Outlook to Chiara and Luca with the file attached, 5 key points, and tailored questions for each of them."
+      },
+      {
+       "video": "vid:a3",
+       "poster": "img:v_a3",
+       "label": "Act 3 · The stage",
+       "title": "Answer for me while I speak",
+       "text": "It works while I speak: it replies in Teams with my OK, and everything is tracked.",
+       "duration": "68 s",
+       "prompt": "From now until 5:00 p.m., monitor my inbox. When a question about the hackathon comes in, look for context in my email, meetings, files, and Teams chats, write a neutral 3–5 sentence answer, and post it in the “Hackathon Milano · Q&A” channel with sources. Ask for my OK before posting."
+      }
+     ]
+    },
+    {
+     "type": "flip",
+     "title": "It's not the model: it's the platform",
+     "hint": "· flip the cards",
+     "items": [
+      {
+       "front": "Content",
+       "back": "Mail, files, chats, and meetings: native, with no copies or connectors to maintain",
+       "label": "Copilot Cowork",
+       "icon": "doc"
+      },
+      {
+       "front": "Model",
+       "back": "Multiple model families: Auto picks the best one for the task and cost, or you choose",
+       "label": "Copilot Cowork",
+       "icon": "chip"
+      },
+      {
+       "front": "Work IQ",
+       "back": "People, meetings, and priorities: the context of your work, always within your permissions",
+       "label": "Copilot Cowork",
+       "icon": "people"
+      },
+      {
+       "front": "Orchestration",
+       "back": "Acts in Outlook, Word, Excel, Teams, and OneDrive, and asks for your OK",
+       "label": "Copilot Cowork",
+       "icon": "flow"
+      },
+      {
+       "front": "Security and governance",
+       "back": "Identity, labels, DLP, and audit with Purview, built in",
+       "label": "Copilot Cowork",
+       "icon": "shield"
+      }
+     ]
+    },
+    {
+     "type": "statement",
+     "text": "Models change. Your context and your security stay."
+    },
+    {
+     "type": "cards",
+     "id": "sa-tok",
+     "cols": 2,
+     "items": [
+      {
+       "title": "Tokens",
+       "text": "Measure the text the model reads and writes.",
+       "icon": "doc"
+      },
+      {
+       "title": "Credits",
+       "text": "Measure the work a task completes: model, context, tools, and runtime.",
+       "icon": "coins"
+      }
+     ],
+     "link": {
+      "label": "How credits are calculated",
+      "href": "#finops"
+     }
+    },
+    {
+     "type": "media",
+     "image": "img:x_punto",
+     "kicker": "The point",
+     "heading": "You can have the best AI in the world.",
+     "text": "If you don't know who uses it, what it costs, and how it changes work, all you have is a cost.",
+     "bullets": [
+      "The Microsoft difference: not just AI usage, but how people work every day in their apps."
+     ]
+    },
+    {
+     "type": "media",
+     "image": "img:x_regista",
+     "side": "left",
+     "kicker": "From author to director",
+     "heading": "AI flies the plane. You choose the destination.",
+     "text": "Your role changes: you choose the outcome, steer the journey, and measure its value.",
+     "bullets": [
+      "Today at the tables: pick a real process, hand it to Cowork, and ask yourself the six questions."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ignite",
+   "nav": "Ignite",
+   "kicker": "Cowork in Action · Ignite news",
+   "title": "What’s new from Ignite 2026",
+   "intro": "More integrated, more connected, longer-lasting and better governed.",
+   "people": [
+    "francesco"
+   ],
+   "blocks": [
+    {
+     "type": "tabs",
+     "id": "ign-tabs",
+     "items": [
+      {
+       "title": "One experience",
+       "sub": "Chat, Cowork, and Office together",
+       "text": "Ask, delegate, and create without switching apps",
+       "cards": [
+        {
+         "title": "Home: Chat + Cowork",
+         "text": "The starting point in the Copilot app: Chat for questions, Cowork for delegating multistep tasks, in the same experience.",
+         "badge": "GA",
+         "alt": false
+        },
+        {
+         "title": "Office in the Copilot app",
+         "text": "Word, Excel, and PowerPoint inside Copilot: create and edit documents, spreadsheets, and decks live next to the chat, with coauthoring.",
+         "badge": "GA",
+         "alt": false
+        },
+        {
+         "title": "Auto: the right model",
+         "text": "Cowork picks the best model for each step and calibrates reasoning; for complex tasks, it splits the work across parallel subagents.",
+         "badge": "FRONTIER",
+         "alt": true
+        }
+       ],
+       "aside": {
+        "title": "Why it matters",
+        "items": [
+         {
+          "title": "For the business",
+          "text": "One place to ask, delegate, and produce, without having to choose models or tools."
+         },
+         {
+          "title": "For IT",
+          "text": "A single experience to enable and govern; Auto with subagents is in Frontier, so try it with a pilot."
+         }
+        ]
+       }
+      },
+      {
+       "title": "More connected",
+       "sub": "Cowork works in your systems",
+       "text": "Plugins bring data and actions from the tools your company already uses into Cowork",
+       "cards": [
+        {
+         "title": "Sales plugin",
+         "text": "19 skills for customer briefs, pitch decks, and business reviews, with data from any CRM. The Dynamics 365 Sales plugin is in public preview.",
+         "badge": "GA",
+         "alt": false
+        }
+       ],
+       "aside": {
+        "title": "Why it matters",
+        "items": [
+         {
+          "title": "For the business",
+          "text": "Materials are built from real customer, plan, and community data, with no copy-paste between apps."
+         },
+         {
+          "title": "For IT",
+          "text": "Admins choose available plugins and skills from the catalog; in Edge, existing sign-ins and policies apply."
+         }
+        ]
+       }
+      },
+      {
+       "title": "Work that lasts",
+       "sub": "From document to an app that lasts",
+       "text": "From a task's output to tools your team keeps using",
+       "cards": [
+        {
+         "title": "App building and Brand Kit",
+         "text": "Cowork turns a task into an app you can publish and share, like today's voting app, and creates decks that are already on brand.",
+         "badge": "GA",
+         "alt": false
+        },
+        {
+         "title": "Copilot Code",
+         "text": "Builds algorithms, tools, dashboards, and apps from natural-language requests, grounded in your company's documents, meetings, and data.",
+         "badge": "GA FROM DECEMBER",
+         "alt": false
+        },
+        {
+         "title": "Copilot Managed Runtime",
+         "text": "AI-generated and third-party apps run on a Microsoft-managed runtime, with Microsoft 365 security, compliance, and administration.",
+         "badge": "GA",
+         "alt": false
+        }
+       ],
+       "aside": {
+        "title": "Why it matters",
+        "items": [
+         {
+          "title": "For the business",
+          "text": "A task's output becomes an everyday tool, like the dashboard in the first demo."
+         },
+         {
+          "title": "For IT",
+          "text": "No unmanaged apps: everything runs on the managed runtime and is administered from the admin center."
+         }
+        ]
+       }
+      },
+      {
+       "title": "More governed",
+       "sub": "Spend under control, value measured",
+       "text": "Costs, value, and the plugin and skill catalog, governed in one place",
+       "cards": [
+        {
+         "title": "FinOps for AI",
+         "text": "A single view of AI cost and return: spend governance, model choice, and visibility in Cowork. Chargeback is also available in Frontier.",
+         "badge": "GA",
+         "alt": false
+        },
+        {
+         "title": "Agent 365 Business Analytics",
+         "text": "For each task: typical work time × Cowork's contribution = assisted hours, expressed as an estimated dollar value and tied to the use case.",
+         "badge": "FRONTIER",
+         "alt": true
+        }
+       ],
+       "aside": {
+        "title": "Why it matters",
+        "items": [
+         {
+          "title": "For the business",
+          "text": "Estimated value next to cost, to decide where to invest (an estimate, not a guarantee)."
+         },
+         {
+          "title": "For IT",
+          "text": "Limits, allowed models, and an approved catalog, within Microsoft 365 security and compliance."
+         }
+        ]
+       }
+      }
+     ],
+     "note": "Sources: Microsoft Copilot Book of Announcements, Ignite 2026; Microsoft Tech Community (17 November 2026)"
+    },
+    {
+     "type": "media",
+     "id": "ign-d1",
+     "image": "img:x_d1",
+     "side": "left",
+     "kicker": "Demo 1 · Copilot Report",
+     "heading": "Many sources, one point of reference",
+     "text": "The extended team's dashboard, in a demo version with fictitious data",
+     "bullets": [
+      "Power BI semantic model: Copilot PRU, Agent MAU, and Cowork MAU by customer",
+      "CRM pipeline: Opportunities and milestones for the fiscal year",
+      "Teams meeting transcripts: Notes from the territory scrums",
+      "Reference files: Eligible licenses and quarterly targets",
+      "A Cowork skill queries the sources, combines them, and regenerates the SharePoint page every day."
+     ]
+    },
+    {
+     "type": "prompts",
+     "items": [
+      {
+       "title": "In the demo",
+       "text": "Update the Copilot Report ITA"
+      },
+      {
+       "title": "In the demo",
+       "text": "Full refresh + scrum notes"
+      }
+     ]
+    },
+    {
+     "type": "media",
+     "id": "ign-d2",
+     "image": "img:x_d2",
+     "kicker": "Demo 2 · Hackathon Pitch Voting",
+     "heading": "From idea to app in chat",
+     "text": "Today's voting app, built with Cowork app building",
+     "bullets": [
+      "Describe: What you need, in plain words, without writing code",
+      "Generate: Cowork builds the app",
+      "Refine: Changes and new features right in chat",
+      "Publish and share: Runs in the tenant, visible to IT"
+     ],
+     "link": {
+      "label": "The criteria the jury will use today",
+      "href": "#challenge"
+     }
+    }
+   ]
+  },
+  {
+   "id": "finops",
+   "nav": "FinOps",
+   "kicker": "FinOps for Cowork",
+   "title": "Subscription and consumption, under control",
+   "intro": "You pay for the work done, not for access: and you can plan, control and measure it.",
+   "people": [
+    "paolo"
+   ],
+   "blocks": [
+    {
+     "type": "cards",
+     "style": "pillar",
+     "cols": 2,
+     "title": "Like a gym: the membership covers everyday workouts, and specialty classes cost extra.",
+     "items": [
+      {
+       "title": "Everyday AI for every employee",
+       "sub": "The membership · Copilot license",
+       "text": "Chat, Copilot in Word, Excel, PowerPoint, Outlook, and Teams, agents like Researcher, Work IQ · Fixed price per user per month",
+       "color": "blue",
+       "icon": "person"
+      },
+      {
+       "title": "Cowork: the work you delegate",
+       "sub": "Specialty classes · Copilot Credits",
+       "text": "Long, multistep tasks across multiple tools. Requires a Copilot license · Pay only for the tasks that run",
+       "color": "purple",
+       "icon": "coins"
+      }
+     ],
+     "note": "Microsoft testing: on average, a prompt in Copilot Cowork costs 30–40% less than in Claude Cowork with the Microsoft 365 connector. Source: Microsoft Copilot Blog, “Copilot Cowork is now generally available” (16 June 2026)"
+    },
+    {
+     "type": "cards",
+     "id": "fin-ingr",
+     "cols": 4,
+     "title": "What drives the cost of a task",
+     "items": [
+      {
+       "title": "Model",
+       "text": "The chosen model, based on task complexity",
+       "icon": "chip"
+      },
+      {
+       "title": "Context",
+       "text": "Mail, files, meetings, and chats read to understand the work",
+       "icon": "db"
+      },
+      {
+       "title": "Tools",
+       "text": "The actions: sending mail, updating files, scheduling meetings",
+       "icon": "plug"
+      },
+      {
+       "title": "Runtime",
+       "text": "Cloud execution, even for tasks that run for hours",
+       "icon": "cloud"
+      }
+     ],
+     "note": "Four ingredients, measured in Copilot Credits: the price grows with the work done, not with access."
+    },
+    {
+     "type": "kpis",
+     "title": "What a task costs",
+     "items": [
+      {
+       "value": "100–300",
+       "label": "Light task",
+       "text": "A weekly recap from your calendar: few sources, a single output",
+       "highlight": false
+      },
+      {
+       "value": "300–700",
+       "label": "Medium task",
+       "text": "Prepping for a customer meeting from mail, calendar, and files: Word plus Excel",
+       "highlight": false
+      },
+      {
+       "value": "over 700",
+       "label": "Heavy task",
+       "text": "Analyzing six months of usage data to produce a report, strategy, and deck",
+       "highlight": true
+      }
+     ],
+     "note": "1 credit = $0.01 on the pay-as-you-go (PAYG) plan · Indicative estimates, not guaranteed · Source: Microsoft materials on Cowork pricing"
+    },
+    {
+     "type": "estimator",
+     "id": "fin-est",
+     "title": "Estimate your team's consumption",
+     "optionsLabel": "Task type",
+     "defaultOption": 1,
+     "options": [
+      {
+       "label": "Light task",
+       "text": "100–300",
+       "value": 200
+      },
+      {
+       "label": "Medium task",
+       "text": "300–700",
+       "value": 500
+      },
+      {
+       "label": "Heavy task",
+       "text": "over 700",
+       "value": 840
+      }
+     ],
+     "sliders": [
+      {
+       "label": "Tasks per person per month",
+       "min": 1,
+       "max": 40,
+       "value": 8
+      },
+      {
+       "label": "People using Cowork",
+       "min": 1,
+       "max": 300,
+       "value": 20
+      }
+     ],
+     "result": {
+      "label": "Credits per month",
+      "unit": "credits",
+      "note": "Indicative estimate with Microsoft's ranges. Measure real tasks with /cost."
+     },
+     "cost": {
+      "rate": 0.01,
+      "prefix": "$",
+      "suffix": "",
+      "label": "per month pay-as-you-go"
+     }
+    },
+    {
+     "type": "steps",
+     "title": "Plan, control, measure value",
+     "items": [
+      {
+       "title": "Plan"
+      },
+      {
+       "title": "Control"
+      },
+      {
+       "title": "Measure value"
+      }
+     ]
+    },
+    {
+     "type": "columns",
+     "id": "fin-cyc",
+     "items": [
+      {
+       "title": "For the business",
+       "icon": "chart",
+       "items": [
+        "Choose use cases and pilot groups; appoint a budget owner",
+        "Showback: each team sees what it consumes, before any chargeback",
+        "Assisted hours and estimated value per use case, with Agent 365 Business Analytics"
+       ]
+      },
+      {
+       "title": "For IT",
+       "icon": "shield",
+       "items": [
+        "Estimate credits with the Copilot Credit Estimator and turn on pay-as-you-go billing",
+        "Spending limits, alerts, and allowed models in the admin center; /cost for users",
+        "Cowork usage reports: review limits and model choices where value is low"
+       ]
+      }
+     ],
+     "note": "The goal isn't the lowest bill. It's the best result for the investment. · Sources: Microsoft Tech Community, Ignite 2026 (17 November 2026); Microsoft Learn, pay-as-you-go billing for Copilot Credits"
+    },
+    {
+     "type": "columns",
+     "title": "Tips to save credits",
+     "items": [
+      {
+       "title": "/cost · Measure after every run",
+       "icon": "bulb",
+       "items": [
+        "Task and monthly consumption",
+        "Compare and learn the patterns",
+        "It's free: it doesn't use credits"
+       ]
+      },
+      {
+       "title": "Right-size the task · Optimize the model",
+       "icon": "bulb",
+       "items": [
+        "The lightest model that does the job",
+        "Only the skills and connectors you need",
+        "Delegate where the return is clear"
+       ]
+      },
+      {
+       "title": "Efficient prompts · Good habits",
+       "icon": "bulb",
+       "items": [
+        "Clear scope and outcome",
+        "Attach only what's needed",
+        "Turn what you repeat into a skill"
+       ]
+      },
+      {
+       "title": "Effort and model · Less effort, less spend",
+       "icon": "bulb",
+       "items": [
+        "Start with Medium or Light",
+        "After High, drop back to a lower level",
+        "Leave the model on Auto"
+       ]
+      },
+      {
+       "title": "Instructions · Ask well the first time",
+       "icon": "bulb",
+       "items": [
+        "Define what “done” means",
+        "Attach the exact file",
+        "Batch your corrections"
+       ]
+      },
+      {
+       "title": "Session control · Course-correct early",
+       "icon": "bulb",
+       "items": [
+        "Pause or cancel if it drifts",
+        "Don't retry within 60 s",
+        "Edit the file, don't regenerate it"
+       ]
+      }
+     ],
+     "note": "Bonus tip: explore in Chat and execute in Cowork, which is what uses Copilot Credits."
+    }
+   ]
+  }
+ ],
+ "lab": {
+  "kicker": "Lab",
+  "title": "From prompt to use case",
+  "intro": "Six blocks, one prompt to delegate to Cowork. Start from an example or write your own.",
+  "fields": [
+   {
+    "id": "objetivo",
+    "label": "Goal",
+    "placeholder": "I'm preparing Monday's weekly pricing and contracts review"
+   },
+   {
+    "id": "fuentes",
+    "label": "Sources",
+    "placeholder": "Use the sales Excel file, my emails, and my Teams chats from the last 7 days"
+   },
+   {
+    "id": "analisis",
+    "label": "Analysis",
+    "placeholder": "Tell me what's ahead of schedule and what's behind, the risks, and the decisions to make"
+   },
+   {
+    "id": "entregable",
+    "label": "Deliverable",
+    "placeholder": "Create the document, update the tracker, and prepare an HTML dashboard"
+   },
+   {
+    "id": "control",
+    "label": "Control",
+    "placeholder": "Propose Monday's meeting with the team, but don't send it without my approval"
+   },
+   {
+    "id": "reutilizar",
+    "label": "Reuse",
+    "placeholder": "Save it as a skill and schedule it every Monday at 8:00 a.m."
+   }
+  ],
+  "examples": [
+   {
+    "label": "Weekly review",
+    "values": {
+     "objetivo": "I'm preparing Monday's weekly pricing and contracts review",
+     "fuentes": "Use the sales Excel file, my emails, and my Teams chats from the last 7 days",
+     "analisis": "Tell me what's ahead of schedule and what's behind, the risks, and the decisions to make",
+     "entregable": "Create the document, update the tracker, and prepare an HTML dashboard",
+     "control": "Propose Monday's meeting with the team, but don't send it without my approval",
+     "reutilizar": "Save it as a skill and schedule it every Monday at 8:00 a.m."
+    }
+   }
+  ],
+  "checks": [
+   {
+    "label": "Clear goal",
+    "fields": [
+     "objetivo"
+    ]
+   },
+   {
+    "label": "Sources named",
+    "fields": [
+     "fuentes"
+    ]
+   },
+   {
+    "label": "Concrete deliverable",
+    "fields": [
+     "entregable"
+    ]
+   },
+   {
+    "label": "Human control",
+    "fields": [
+     "control"
+    ]
+   }
+  ]
+ },
+ "challenge": {
+  "kicker": "The challenge · 09:30",
+  "title": "Now it's your turn: build with Cowork",
+  "intro": "You already have the idea: turn it into something that lasts.",
+  "people": [
+   "veronica"
+  ],
+  "cta": {
+   "label": "Let the challenge begin!",
+   "href": "#usecases-g"
+  },
+  "pitch": {
+   "title": "How the pitch works",
+   "parts": [
+    {
+     "value": "5 min",
+     "label": "Pitch of your use case"
+    },
+    {
+     "value": "2 min",
+     "label": "Q&A with the judges"
+    },
+    {
+     "value": "1 min",
+     "label": "Changeover"
+    }
+   ],
+   "slot": "15:00 – 16:35 · 12 teams · 8 min each",
+   "format": "Free format: you choose how to present. Video, slides, a demo… get creative!",
+   "focus": [
+    {
+     "title": "What it does",
+     "text": "The flow with Cowork",
+     "icon": "flow"
+    },
+    {
+     "title": "Who uses it",
+     "text": "Role and number of users",
+     "icon": "people"
+    },
+    {
+     "title": "Before and after",
+     "text": "How the process changes",
+     "icon": "arrow"
+    },
+    {
+     "title": "Impact",
+     "text": "Time and cost (credits)",
+     "icon": "chart"
+    }
+   ]
+  },
+  "criteria": [
+   {
+    "weight": 30,
+    "title": "Business impact",
+    "text": "Is the problem real and frequent? How many hours does it save, and how much does it improve quality or reduce risk? Are the benefits estimated credibly?"
+   },
+   {
+    "weight": 25,
+    "title": "Use of Cowork",
+    "text": "Does it really use Cowork's capabilities (multistep actions; Microsoft 365 data like mail, files, calendar, and Teams; skills; automations), or is it just a chat? Is the flow complete from start to finish?"
+   },
+   {
+    "weight": 20,
+    "title": "Feasibility and scalability",
+    "text": "Can it be adopted starting Monday? Can it extend to other teams or functions? Does it account for governance, data security, and human oversight?"
+   },
+   {
+    "weight": 15,
+    "title": "Innovation and originality",
+    "text": "Is it a new way of working or the usual case? Does it surprise?"
+   },
+   {
+    "weight": 10,
+    "title": "Demo and pitch quality",
+    "text": "Does the demo work live, is the story clear, and does the team stay on time?"
+   }
+  ],
+  "jury": [
+   "laura",
+   "dario",
+   "natalia",
+   "luca"
+  ],
+  "prize": {
+   "kicker": "The prize for the winning team",
+   "value": "2 days",
+   "title": "with a Cloud Solution Architect",
+   "text": "Two free days, on site at your organization"
+  }
+ },
+ "usecases": {
+  "title": "The teams' use cases",
+  "intro": "11 real use cases, without customer names · tap a card",
+  "areas": [
+   {
+    "id": "supply",
+    "label": "Supply chain",
+    "icon": "flow"
+   },
+   {
+    "id": "ops",
+    "label": "Operations",
+    "icon": "bot"
+   },
+   {
+    "id": "mkt",
+    "label": "Marketing and sales",
+    "icon": "chat"
+   },
+   {
+    "id": "com",
+    "label": "Communications",
+    "icon": "people"
+   },
+   {
+    "id": "fin",
+    "label": "Finance and procurement",
+    "icon": "chart"
+   },
+   {
+    "id": "it",
+    "label": "IT",
+    "icon": "chip"
+   },
+   {
+    "id": "hr",
+    "label": "HR",
+    "icon": "person"
+   },
+   {
+    "id": "gare",
+    "label": "Tenders and quotes",
+    "icon": "target"
+   }
+  ],
+  "items": [
+   {
+    "area": "supply",
+    "title": "Weekly OTIF Forecast report",
+    "summary": "Spot orders at risk of not shipping “On Time In Full” and estimate their financial impact, every week.",
+    "kpi": "From 8 to 3 hours a week",
+    "tags": [
+     "Excel",
+     "Email",
+     "SharePoint"
+    ],
+    "today": "Operations extracts data from the ERP, reworks it in Excel and shares the report with Supply Chain (4 hours a week). Supply Chain manually identifies orders at risk of missing OTIF and estimates their financial impact (another 4 hours).",
+    "steps": [
+     "Pulls the Excel files from SharePoint",
+     "Consolidates the data and calculates the OTIF Forecast and financial impact",
+     "Generates the detailed Excel file and the summary email"
+    ],
+    "inputs": [
+     "ERP export (SAP), preprocessed with Power Query and stored in Excel on SharePoint"
+    ],
+    "output": "Detailed Excel file and summary email ready to send",
+    "value": [
+     "Report: from 4 to 2 hours",
+     "Supply Chain analysis: from 4 hours to 1",
+     "Financial impact of at-risk orders",
+     "Adoption: 3 of 3 users"
+    ],
+    "risks": "Cowork license for 2 users · read-only access to ERP data",
+    "after": "Sponsor: head of the Shared Services Center · 4-week pilot with 3 users · target: −63% time, better accuracy and measurable financial impact"
+   },
+   {
+    "area": "ops",
+    "title": "Terminal Watch: attendance and canteen issues",
+    "summary": "From scattered emails to a tracked case and a complete vendor ticket, with a single human decision.",
+    "kpi": "From ~10 to ~2 hours a month",
+    "tags": [
+     "Outlook",
+     "SharePoint list",
+     "Databricks"
+    ],
+    "today": "Time clock issues arrive by email or through ServiceNow. The IT contact reads them, looks for similar cases, checks the clocking data, writes to the vendor and replies: about 10 hours a month, with no central tracking.",
+    "steps": [
+     "Captures incoming issues and routes them to canteen or attendance",
+     "Retrieves the procedure and similar cases",
+     "Creates or updates the case record in a SharePoint list",
+     "Checks the clocking data in Databricks",
+     "Proposes the action to take",
+     "Writes to the vendor mailbox, which opens the ticket"
+    ],
+    "inputs": [
+     "Outlook (dedicated folders) · SharePoint list of cases · clocking data in Databricks · vendor mailbox and ticketing system"
+    ],
+    "output": "Updated record in the SharePoint list · proposed action · email to the vendor that opens the ticket · log and follow-up",
+    "value": [
+     "Hours a month: from ~10 to ~2",
+     "From issue to ticket: from ~2.5 hours to under 30 minutes",
+     "Tickets complete on first submission: 100%",
+     "Duplicates: 0"
+    ],
+    "risks": "Cowork license and monthly credits · read access to clocking data · external emails only with approval · personal data (times and meals) kept to a minimum",
+    "after": "6-week pilot across 5 sites · target at 30/60/90 days: −40% / −60% / −80% time"
+   },
+   {
+    "area": "mkt",
+    "title": "NPS Insight Weekly",
+    "summary": "From the NPS report in Fabric to a weekly deck by brand, with a summary of customer reviews.",
+    "kpi": "A ready deck every week",
+    "tags": [
+     "Fabric plugin",
+     "PowerPoint",
+     "Scheduled task"
+    ],
+    "today": "NPS sits in a Fabric report and reviews are free text. Filtering by brand and period, summarizing and building the deck is manual, recurring work.",
+    "steps": [
+     "Queries the NPS report with the Fabric plugin",
+     "Summarizes reviews into key themes",
+     "Fills in the deck in the standard format",
+     "Sends the draft to reviewers as a weekly scheduled task"
+    ],
+    "inputs": [
+     "NPS report in Fabric (Fabric plugin) · customer reviews · Outlook for sending"
+    ],
+    "output": "NPS PowerPoint deck by brand and period · review summary · draft email to reviewers",
+    "value": [
+     "Hours per report: baseline and target to be set with the team",
+     "On-time delivery",
+     "Credits per run"
+    ],
+    "risks": "Cowork license and Fabric plugin enabled, with access to the report · check the filters applied to the report",
+    "after": "Sponsor: CRM lead · pilot and metrics to be defined"
+   },
+   {
+    "area": "com",
+    "title": "Strategic master deck for every audience",
+    "summary": "One approved corpus that feeds consistent versions for employees, partners, the market and management.",
+    "kpi": "From ~4 weeks to hours or days",
+    "tags": [
+     "PowerPoint",
+     "Video",
+     "Brand"
+    ],
+    "today": "The team gathers content from many sources and adapts decks by hand for each audience. It takes about 4 weeks, 3 people and many review rounds, with a high risk of inconsistencies when dates, venues, speakers or messages change.",
+    "steps": [
+     "Loads an approved corpus of strategic materials",
+     "Creates a master deck structured by stakeholder",
+     "Generates targeted versions for employees, the sales network, partners, the financial community, ESG and management",
+     "Updates information at the source and carries it into linked outputs",
+     "Reuses prompts, templates, tone of voice and brand guidelines"
+    ],
+    "inputs": [
+     "Corporate decks (~100–120 pages), existing presentations, Word and PDF files, images, infographics, podcasts and videos · about 80% in PowerPoint"
+    ],
+    "output": "Modular master deck with reusable sections · at the hackathon: a complete deck for one audience, a variant for a second one and a short internal video with voice-over",
+    "value": [
+     "Lead time: from ~4 weeks to a first draft in hours or days",
+     "Less manual work for the 3 people involved",
+     "Review rounds needed for usable quality",
+     "Consistency of messages, brand and data",
+     "Credits per output and cost compared with an agency"
+    ],
+    "risks": "Available credits and a folder with the selected sources · check sensitivity labels · risks: video cost, overly basic quality, inconsistent sources",
+    "after": "30-day pilot with 3 users, measured at 30/60/90 days · estimate with the Cowork Estimator and actual cost after generation"
+   },
+   {
+    "area": "fin",
+    "title": "Supplier claim-back",
+    "summary": "From warranty costs to the evidence needed to claim reimbursement from suppliers of defective components.",
+    "kpi": "Recoverable €, supplier by supplier",
+    "tags": [
+     "Dashboard",
+     "Contracts",
+     "Email"
+    ],
+    "today": "The team struggles to cross-reference warranty data, ERP bills of materials and serial numbers, contracts and Finance data.",
+    "steps": [
+     "Links each repair, serial number and bill of materials to the supplier",
+     "Checks the contract for the right to reimbursement",
+     "Calculates the recoverable amount and compares it with Finance data",
+     "Prepares the dashboard, supplier sheets and the draft claim-back email"
+    ],
+    "inputs": [
+     "Warranties (data platform) · ERP: bills of materials and serial numbers · contracts on SharePoint · credit and debit notes"
+    ],
+    "output": "Recoverable amount dashboard · deep-dive sheet per supplier · draft claim-back email",
+    "value": [
+     "Recoverable vs recovered €, by supplier",
+     "Time per claim",
+     "Claims initiated"
+    ],
+    "risks": "Cowork credits · ERP export scoped to 2 suppliers · missing data simulated with Cowork",
+    "after": "More suppliers · SAP connector · should costing to set negotiable target prices"
+   },
+   {
+    "area": "it",
+    "title": "IT Portfolio Governance",
+    "summary": "From demand files to a navigable platform that tracks requests, portfolio and project progress.",
+    "kpi": "~500 requests in a single view",
+    "tags": [
+     "Work IQ",
+     "Dashboard",
+     "Fabric"
+    ],
+    "today": "Excel exports from ServiceNow arrive by email and are cross-referenced by hand with meetings, emails and other data.",
+    "steps": [
+     "Tracks requests from selection to plan",
+     "Enriches them with emails and meetings through Work IQ",
+     "Creates and shares a navigable dashboard and an executive view",
+     "Next step: data in Fabric, queried with Cowork and skills"
+    ],
+    "inputs": [
+     "Excel exports from ServiceNow (about 500 requests) · emails, meetings and chats (Work IQ) · later, ServiceNow MCP or API"
+    ],
+    "output": "Up-to-date navigable dashboard · executive view for management · relational data layer in Fabric",
+    "value": [
+     "Execution time",
+     "Quality of insights",
+     "Improved KPIs and SLAs in ServiceNow"
+    ],
+    "risks": "Anonymized Excel files · Cowork credits · non-sensitive data only; direct ServiceNow integration is not feasible at a public event",
+    "after": "ServiceNow MCP instead of exports · scheduled runs and skills for standard outputs · dashboard publishing and Fabric integration"
+   },
+   {
+    "area": "mkt",
+    "title": "Sample requests from foreign subsidiaries",
+    "summary": "Validated data, a completed form, an updated tracker and ready drafts: sample requests handled end to end.",
+    "kpi": "First draft in 10–15 minutes",
+    "tags": [
+     "Outlook",
+     "Tracker",
+     "Emails IT/EN"
+    ],
+    "today": "Data is scattered across emails and attachments. Forms, follow-ups and trackers are filled in by hand, with a risk of missing data, errors and delays.",
+    "steps": [
+     "Reads the thread and extracts the data",
+     "Validates it and flags anything missing",
+     "Fills in the request form",
+     "Prepares the email drafts",
+     "Updates the tracker and follows the shipment"
+    ],
+    "inputs": [
+     "Dedicated Outlook folder · request form and tracker on OneDrive · threads and attachments · Customer Service replies with courier tracking"
+    ],
+    "output": "Completed form · updated tracker · email drafts in Italian and English · list of missing or inconsistent data · alerts on open requests · summary with tracking",
+    "value": [
+     "−50% time per request",
+     "First draft within 10–15 minutes",
+     "100% of required fields checked"
+    ],
+    "risks": "Access to Outlook and OneDrive · standard form and tracker · quality of incoming data · personal data protection · mandatory human approval",
+    "after": "4–6 week pilot with Marketing and Customer Service · review at 30/60/90 days on time, accuracy, adoption and requests without tracking"
+   },
+   {
+    "area": "hr",
+    "title": "Vacation planning monitoring",
+    "summary": "From a monthly check with pivot tables and emails to a flow that finds who has not planned and writes to each person.",
+    "kpi": "From 1 to 2 checks a month",
+    "tags": [
+     "Email",
+     "HTML dashboard",
+     "Cost scenarios"
+    ],
+    "today": "HR extracts data for thousands of employees from the HR system, uses pivot tables to compare days to plan with days planned, and sends emails from a template: a monthly check, all done by hand.",
+    "steps": [
+     "Reads the export and identifies who has not planned",
+     "Adds managers and history and calculates 3 cost scenarios",
+     "Generates personalized emails (reminder or escalation), a team presentation and an interactive dashboard"
+    ],
+    "inputs": [
+     "HR system export (Excel) · managers and history from previous years · anonymized or fictitious data"
+    ],
+    "output": "Personalized emails, with the manager copied · presentation with the 3 cost scenarios · interactive HTML dashboard",
+    "value": [
+     "Personalized emails for every employee, twice a month",
+     "3 cost scenarios: current, −50% and 100% planned",
+     "Values to be quantified"
+    ],
+    "risks": "No real data: anonymized or fictitious files · monthly credits, which reset on the 1st of the month · Anthropic models not yet enabled",
+    "after": "A repeatable skill to share across the team · extension to company data sources"
+   },
+   {
+    "area": "fin",
+    "title": "From revenue close to the SteerCo pack",
+    "summary": "Integrates and reconciles revenue and ARR data, flags anomalies, then prepares tables and charts for the SteerCo.",
+    "kpi": "ARR takes ~45 days today",
+    "tags": [
+     "Excel",
+     "PowerPoint",
+     "Reconciliations"
+    ],
+    "today": "Every month, data from entities outside the ERP is added to the datacube by hand, reclassified and reconciled with the consolidation system. Then come ARR, top movers and charts for the SteerCo. ARR takes about 45 days.",
+    "steps": [
+     "Integrates files from entities outside the ERP",
+     "Reconciles with the consolidated figures by entity, revenue line and business unit, and flags missing months",
+     "Analyzes ARR, top movers and anomalies",
+     "Prepares tables and charts for the SteerCo"
+    ],
+    "inputs": [
+     "Revenue datacube · consolidation system export · monthly files from entities outside the ERP · ARR and order backlog · sample files on SharePoint and OneDrive"
+    ],
+    "output": "Integrated, reconciled datacube · list of anomalies · ARR top movers · tables and charts for the SteerCo (Excel and PowerPoint)",
+    "value": [
+     "ARR delivery time: ~45 days today, target to be defined",
+     "Hours per monthly cycle: to be measured",
+     "Anomalies and missing months detected automatically"
+    ],
+    "risks": "Confidential financial data: labels and sample files · no direct connection to the ERP or consolidation system · broad scope to narrow down",
+    "after": "Phase 2: margin matrix by region and R&D, G&A and Sales allocations · scheduled monthly run"
+   },
+   {
+    "area": "hr",
+    "title": "Project Insights: from evidence to HR actions",
+    "summary": "From documents, interviews and surveys to proposed HR actions, with a report and dashboard updated every week.",
+    "kpi": "Report ready every Monday",
+    "tags": [
+     "Skill",
+     "HTML dashboard",
+     "Forms"
+    ],
+    "today": "4–6 people manually cross-reference documents, Teams interviews and Forms surveys. The trial is under way: analysis is slow and there is no baseline.",
+    "steps": [
+     "Uses the documents to prepare the context, interview guide and draft survey",
+     "Consolidates insights from interviews and anonymous surveys",
+     "The “People impact analysis” skill proposes actions from the HR catalog",
+     "Report and HTML dashboard, updated every Monday"
+    ],
+    "inputs": [
+     "Project documents on SharePoint and Teams · interview transcripts · Forms surveys (Excel) · HR action catalog (PowerPoint)"
+    ],
+    "output": "Word and PDF report · interactive HTML dashboard · action log in Excel",
+    "value": [
+     "Speed of document analysis",
+     "Time to identify corrective action",
+     "Baseline to be measured"
+    ],
+    "risks": "Surveys already anonymous · sensitive files excluded or anonymized via prompt",
+    "after": "Replicate on new projects · real data · metrics at 30/60/90 days"
+   },
+   {
+    "area": "gare",
+    "title": "First budgetary installation quote",
+    "summary": "From past projects' daily reports to a work plan, Gantt and cost estimate for a new tender.",
+    "kpi": "From hours or days to a few minutes",
+    "tags": [
+     "Excel",
+     "Gantt",
+     "Word"
+    ],
+    "today": "Productivity and downtime are extracted by hand from daily site reports, sources are standardized, and the plan, Gantt and estimate are built in Excel: hours or days per quote.",
+    "steps": [
+     "Reads the new project data",
+     "Derives productivity (P50/P80) and weather downtime from reports on similar campaigns",
+     "Builds the work plan and Gantt with stated assumptions",
+     "Calculates the cost estimate by phase and prepares the quote note"
+    ],
+    "inputs": [
+     "Structured database of daily reports from previous campaigns · tender project data · fictitious rates"
+    ],
+    "output": "Excel with work plan, Gantt by phase and cost estimate · assumptions note with links to the reports · Word summary",
+    "value": [
+     "Today: hours or days per quote",
+     "With Cowork: a few minutes plus review, with the cost in credits",
+     "To be measured: variance between estimate and actuals"
+    ],
+    "risks": "Accessible database · fictitious tender data and rates · Cowork credits · risk: campaigns that are hard to compare",
+    "after": "Skill for new tenders · add onshore projects and tender data · estimate vs actuals at 30/60/90 days"
+   }
+  ]
+ },
+ "qa": {
+  "kicker": "Audience Q&A",
+  "title": "Questions, answered",
+  "intro": "From the Milan transcript and the Madrid app.",
+  "topics": [
+   {
+    "id": "cw",
+    "label": "Cowork"
+   },
+   {
+    "id": "mod",
+    "label": "Models & data"
+   },
+   {
+    "id": "wiq",
+    "label": "Work IQ"
+   },
+   {
+    "id": "sk",
+    "label": "Skills & agents"
+   },
+   {
+    "id": "app",
+    "label": "Apps & data"
+   },
+   {
+    "id": "sec",
+    "label": "Security & governance"
+   },
+   {
+    "id": "cst",
+    "label": "Costs & licensing"
+   },
+   {
+    "id": "sf",
+    "label": "The challenge"
+   }
+  ],
+  "origins": [
+   {
+    "id": "mi",
+    "label": "Milan"
+   },
+   {
+    "id": "md",
+    "label": "Madrid"
+   }
+  ],
+  "items": [
+   {
+    "id": "mi-chat",
+    "topic": "cw",
+    "origin": "mi",
+    "q": "For a simple task, is Chat or Cowork better?",
+    "a": "There's no hard line: even a complex task can be done in Chat, step by step. Chat is for the instant answer (\"where am I sleeping tonight?\"); Cowork is for delegating a sequence of tasks towards a goal. Paolo, for example, has a dashboard refreshed every morning at 7, on a schedule, while he does something else.",
+    "who": "paolo",
+    "time": "10:05"
+   },
+   {
+    "id": "md-chat",
+    "topic": "cw",
+    "origin": "md",
+    "q": "Could everything we've seen with Cowork be done with Copilot Chat?",
+    "a": "The difference is effort. For a PowerPoint deck, Chat spends about 30 seconds and answers on the spot; Cowork spends about 7 minutes, reviews its work and self-corrects until it meets the goal. That's why you can hand it a set of tasks and step away."
+   },
+   {
+    "id": "md-ws",
+    "topic": "cw",
+    "origin": "md",
+    "q": "What is the difference between notebooks, workspaces and projects?",
+    "a": "Notebooks have evolved into workspaces, designed for collaborating with colleagues. Projects are individual and work with Cowork; workspaces don't yet, and there is no automatic hand-off between them. This area is changing very quickly."
+   },
+   {
+    "id": "md-wait",
+    "topic": "cw",
+    "origin": "md",
+    "q": "How long does Cowork wait if an approval is pending?",
+    "a": "It can stay pending for quite a long time; if you resume the task months later, it restarts its context window. While it waits, you get a notification in the Microsoft 365 Copilot mobile app."
+   },
+   {
+    "id": "md-team",
+    "topic": "cw",
+    "origin": "md",
+    "q": "Can a team work with Cowork and share what it produces?",
+    "a": "Cowork works with your user account and permissions and is designed for personal productivity. You can save outputs, such as an HTML dashboard, to SharePoint or a shared folder, or turn the process into a skill and share it; each person gets their own outputs."
+   },
+   {
+    "id": "mi-eudb",
+    "topic": "mod",
+    "origin": "mi",
+    "q": "Does data stay in Europe with Anthropic too? And from when?",
+    "a": "It depends on where the model runs: inside our platform or outside it. Today Anthropic runs outside, in the United States, which doesn't work for many banks and public bodies. The rollout into the EU Data Boundary starts in December, after the first week, and should reach tenants within the month, each with a notification. From then on, data won't leave the European perimeter.",
+    "who": "paolo",
+    "time": "10:03"
+   },
+   {
+    "id": "mi-own",
+    "topic": "mod",
+    "origin": "mi",
+    "q": "Will Microsoft have its own model in the platform?",
+    "a": "There's no public roadmap. Microsoft takes part in developing many models, so \"its own\" is relative: what matters is whether the model runs inside our context or outside it. And models evolve so fast that roadmaps are hard to give for any of them.",
+    "who": "paolo",
+    "time": "10:04"
+   },
+   {
+    "id": "mi-auto",
+    "topic": "mod",
+    "origin": "mi",
+    "q": "Should I pick the model or leave it on Auto?",
+    "a": "At Microsoft we all use Auto: it splits the job into sub-tasks and picks the most effective, lowest-cost model for each one, without hurting quality. If you already know which model works best for a task, pick it yourself: you're guaranteed it will be used.",
+    "who": "paolo",
+    "time": "09:51"
+   },
+   {
+    "id": "md-file",
+    "topic": "wiq",
+    "origin": "md",
+    "q": "If a file changes, does Cowork work with the updated information?",
+    "a": "It works with what is indexed: if the information is indexed at that moment, it reads the file as it stands. Files must be in the cloud, for example in OneDrive; an on-premises file server can't be reached."
+   },
+   {
+    "id": "md-where",
+    "topic": "wiq",
+    "origin": "md",
+    "q": "Do you need to tell Cowork where to look for information?",
+    "a": "It isn't required: Work IQ knows your context, who you collaborate with most and which SharePoint sites you visit. But naming the sources makes the search more efficient and improves the result; it starts there without ruling out anything else."
+   },
+   {
+    "id": "mi-autopilot",
+    "topic": "sk",
+    "origin": "mi",
+    "q": "When will Autopilot reach preview?",
+    "a": "It's starting in Frontier in the United States. February at the earliest, but there's no date yet: testing is still under way. The difference from Cowork will be proactivity: an agent that tells you \"I've already prepared tomorrow's meeting\".",
+    "who": "fernando",
+    "time": "10:17"
+   },
+   {
+    "id": "mi-agent",
+    "topic": "sk",
+    "origin": "mi",
+    "q": "Can Cowork replace an agent built with Agent Builder?",
+    "a": "For personal work, Fernando now does almost everything with Cowork and skills. When the process belongs to a team, you can share a skill or keep building an agent with Copilot Studio; plugins for building agents are on the way, today in GitHub Copilot. Agents aren't going away: it's simply easier now to create skills that handle several steps.",
+    "who": "fernando",
+    "time": "10:18"
+   },
+   {
+    "id": "mi-skill",
+    "topic": "sk",
+    "origin": "mi",
+    "q": "Is sharing a skill like sharing an agent?",
+    "a": "Yes, but more personal: the skill runs with the permissions and sign-in of whoever uses it, so each person sees only their own data. Fernando's team creates skills and shares them, and everyone then uses them their own way. Workspaces will bring more on collaboration.",
+    "who": "fernando",
+    "time": "10:19"
+   },
+   {
+    "id": "md-skill-alt",
+    "topic": "sk",
+    "origin": "md",
+    "q": "If I save the process as a skill, will it keep looking for the same person's email with another customer?",
+    "a": "You can add an alternative in the skill. Cowork also understands context: through Work IQ it knows who works with you and who sent each email, and it corrects itself; if it can't find something, it asks you. A skill is a text file you can edit anytime."
+   },
+   {
+    "id": "md-crm",
+    "topic": "sk",
+    "origin": "md",
+    "q": "Can it connect to on-premises or third-party services, such as another CRM?",
+    "a": "Yes, if there's an authenticated way to connect: connectors or MCP servers enabled by IT, or even the browser, as in the demo with the customer's CRM. It can do what the MCP server allows and see only what your user account can access."
+   },
+   {
+    "id": "mi-rec",
+    "topic": "app",
+    "origin": "mi",
+    "q": "Can every meeting be transcribed by default, without having to remember?",
+    "a": "A meeting that wasn't recorded can't be recovered afterwards. The good practice is to turn on automatic recording in the meeting options, for example on recurring meetings: you join, recording starts on its own, and Cowork can use the transcript.",
+    "who": "francesco",
+    "time": "10:40"
+   },
+   {
+    "id": "mi-html",
+    "topic": "app",
+    "origin": "mi",
+    "q": "Does an HTML dashboard built with Cowork work without Cowork?",
+    "a": "Yes: it's a web page published on SharePoint, so viewers need neither Copilot nor Cowork. But the updates depend on the creator's Cowork and credits: if it becomes a team asset, it's worth turning it into something else, such as an agent. That makes Cowork a very powerful prototyping tool.",
+    "who": "francesco",
+    "time": "10:42"
+   },
+   {
+    "id": "mi-data",
+    "topic": "app",
+    "origin": "mi",
+    "q": "If the data changes, how do you keep an app or dashboard up to date?",
+    "a": "By storing the data outside the HTML. After the first prompt, Cowork asked Francesco where to save it and offered Fabric (in Frontier), SharePoint lists or Dataverse. He chose Fabric: the data lives there and can be updated. He also added a button, just for himself, to clear the test votes.",
+    "who": "francesco",
+    "time": "10:44"
+   },
+   {
+    "id": "mi-sp",
+    "topic": "app",
+    "origin": "mi",
+    "q": "Can an app built with Cowork save data to a SharePoint list, like Power Apps with Power Automate?",
+    "a": "Yes, there are no particular limits: you can save it wherever you want, in SharePoint lists or Dataverse. Veronica added that they're already experimenting with managed apps that save their data in Dataverse.",
+    "who": "francesco",
+    "time": "10:45"
+   },
+   {
+    "id": "md-skill-upd",
+    "topic": "sec",
+    "origin": "md",
+    "q": "If I share a skill and later update it, do others get the new version?",
+    "a": "Not automatically. An admin can publish it as an official skill and, when it's republished, everyone gets the update. There are three catalogs (agents, connectors and skills), and each can be enabled for the whole organization, for groups or for specific users."
+   },
+   {
+    "id": "md-routing",
+    "topic": "sec",
+    "origin": "md",
+    "q": "Will admins be able to turn off automatic routing between Chat and Cowork?",
+    "a": "There won't be an admin switch: each user will choose between automatic routing (the default), Chat or Cowork. A fast, efficient in-house model decides which to use, as announced at Ignite. It has been raised and is being worked on; meanwhile, users will learn as they go."
+   },
+   {
+    "id": "mi-cost",
+    "topic": "cst",
+    "origin": "mi",
+    "q": "How much does Cowork cost compared with Chat?",
+    "a": "Chat, including inside Word, Excel, PowerPoint and Outlook, is included in the licence: a fixed cost. Cowork requires the licence and is consumption-based, in credits. The cost depends on the model, the context (how many sources it uses), the tools (emails, publishing…) and the cloud runtime. As a reference, one credit is worth about one cent, depending on the contract.",
+    "who": "paolo",
+    "time": "09:57"
+   },
+   {
+    "id": "mi-cost-before",
+    "topic": "cst",
+    "origin": "mi",
+    "q": "Can I know what a prompt will cost before running it?",
+    "a": "The /cost command tells you, but only after it runs. Paolo said the tables would show a way to find out beforehand. For an order of magnitude, try the credit estimator in this app's FinOps section.",
+    "who": "paolo",
+    "time": "09:58"
+   },
+   {
+    "id": "mi-app-cost",
+    "topic": "cst",
+    "origin": "mi",
+    "q": "How much did the judges' voting app cost?",
+    "a": "The bulk of the app cost about 800 credits: roughly 8 dollars, at the indicative value of one cent per credit. The cost then grew with images and polishing, especially the badges. For Francesco it's \"not an excessive cost\": it's sustainable for an app built in a few minutes of work.",
+    "who": "francesco",
+    "time": "10:38"
+   },
+   {
+    "id": "md-recur",
+    "topic": "cst",
+    "origin": "md",
+    "q": "Does a recurring task always use the same number of credits?",
+    "a": "It depends. It usually costs about the same unless the volume grows: a week with 100 emails costs more than one with 10. If it reuses what it already built, such as the same dashboard, it doesn't rebuild it. The first runs take some iteration."
+   },
+   {
+    "id": "md-prepaid",
+    "topic": "cst",
+    "origin": "md",
+    "q": "If I have both prepaid and pay-as-you-go credits, which are used first?",
+    "a": "Pay-as-you-go only kicks in if you configure it in the policy, and prepaid credits are always used first. Cowork draws on the tenant's Power Platform credit pool; work is underway to let you reserve credits for Cowork, as you already can for environments."
+   },
+   {
+    "id": "md-multi",
+    "topic": "cst",
+    "origin": "md",
+    "q": "In a multinational, how do you split and control each subsidiary's spending?",
+    "a": "Use one policy per company, ideally each with its own Azure subscription, and track them daily in Cost Management; Viva Insights lets you load your org structure. From December, each country can be delegated to view and manage its own policies. Today, purchased credits share one tenant-wide pool."
+   },
+   {
+    "id": "mi-vote",
+    "topic": "sf",
+    "origin": "mi",
+    "q": "How do the judges vote?",
+    "a": "Four judges score from 1 to 5 on five weighted criteria: business impact (30%), use of Cowork, feasibility and scalability, innovation and originality, and quality of the demo and pitch. They vote in an app built with Cowork, which also gives a special prize for each criterion and a badge to use on LinkedIn.",
+    "who": "francesco",
+    "time": "10:32"
+   },
+   {
+    "id": "mi-pitch",
+    "topic": "sf",
+    "origin": "mi",
+    "q": "What should a pitch cover?",
+    "a": "In 5 minutes, plus 2 for the judges' questions, in whatever format you like: demo, video or slides. What the solution does and who uses it; what the process looked like before Cowork and after; and above all the impact: time saved and the task's cost before and after, in credits too.",
+    "who": "veronica",
+    "time": "10:49"
+   }
+  ]
+ },
+ "voices": [
+  {
+   "id": "open",
+   "person": "veronica",
+   "time": "09:38",
+   "section": "agenda",
+   "verb": "opened the day",
+   "teaser": "Today's focus is Cowork: no longer just an assistant, but a tool for delegating work.",
+   "quote": "Today we're not the ones presenting: you're the ones doing the work.",
+   "points": [
+    "Until 10:30: Ignite news, what Cowork is and how it's different, and demos of solutions Microsoft uses every day.",
+    "Some are used today too, such as the app the jury uses to vote on the pitches.",
+    "Then two hours at the tables with Microsoft coaches on the use case prepared over the past weeks; lunch at 1 p.m. in the room, back at 1:45 p.m.",
+    "5-minute pitches on stage, in whatever format you like; then the judges pick the winner."
+   ],
+   "qa": []
+  },
+  {
+   "id": "plat",
+   "person": "paolo",
+   "time": "09:42",
+   "section": "platform",
+   "after": "plat-modes",
+   "verb": "explained",
+   "teaser": "Chat, Cowork, Code and Autopilot: and Cowork already uses a bit of each.",
+   "quote": "We now talk about a platform, not just a tool.",
+   "points": [
+    "Chat: the one almost everyone uses daily (plenty of hands went up in the room).",
+    "Cowork: the main course of the day.",
+    "Code: when you ask Cowork for a dashboard, it returns a static HTML site with pages and data. In practice, it used Code.",
+    "Autopilot: an agentic system that will act on its own when something happens. You can already do part of it with Cowork, by scheduling updates or triggering processes."
+   ],
+   "qa": []
+  },
+  {
+   "id": "cos",
+   "person": "paolo",
+   "time": "09:44",
+   "section": "cowork",
+   "after": "cw-cos-b",
+   "verb": "added",
+   "teaser": "Multiple steps, natively integrated components and your company's security.",
+   "quote": "Cowork is a system for delegating complex work.",
+   "points": [
+    "You hand it multi-step work: it uses each step's output for the next and picks the most relevant information.",
+    "Files in SharePoint and OneDrive, mail, Teams meeting notes: it reaches them natively, with no integrations to build.",
+    "It follows your company's security design and policies: you only see what you already have access to."
+   ],
+   "qa": []
+  },
+  {
+   "id": "chat",
+   "person": "paolo",
+   "time": "09:46",
+   "section": "cowork",
+   "after": "cw-chat-f",
+   "verb": "clarified",
+   "teaser": "Two examples from his week: the forgotten hotel and the deck for tomorrow's customer.",
+   "quote": "We're not retiring Chat, far from it.",
+   "points": [
+    "Chat: “where am I sleeping tonight?”. It finds the latest booking in your mail and answers instantly. Cowork could do it, but why? It's a single action.",
+    "Cowork: “prepare a 10-page deck for tomorrow's customer with the latest news from the web”, then “a draft email to colleagues with the document”. It finds the addresses itself.",
+    "Clear on the goal but not on every step? Delegate them and look at the final result.",
+    "When rolling out in your company, explaining this difference well is essential."
+   ],
+   "qa": [
+    "mi-chat",
+    "md-chat"
+   ]
+  },
+  {
+   "id": "tool",
+   "person": "fernando",
+   "time": "10:18",
+   "section": "cowork",
+   "after": "cw-tool-b",
+   "verb": "shared",
+   "teaser": "For personal work he now does almost everything with Cowork and skills; for teams, agents remain.",
+   "quote": "Now I do almost everything with skills.",
+   "points": [
+    "A skill handles several steps and can be shared: each person runs it with their own permissions and sign-in.",
+    "For a team process, you can share a skill or keep building an agent with Copilot Studio.",
+    "Plugins for building agents are on the way (today in GitHub Copilot). Workspaces will bring more on collaboration."
+   ],
+   "qa": [
+    "mi-agent",
+    "mi-skill",
+    "md-skill-upd"
+   ]
+  },
+  {
+   "id": "auto",
+   "person": "paolo",
+   "time": "09:51",
+   "section": "cowork",
+   "after": "cw-auto-b",
+   "verb": "revealed",
+   "teaser": "It splits the job into sub-tasks and picks the best, lowest-cost model for each.",
+   "quote": "Internally, we all use Auto mode.",
+   "points": [
+    "It doesn't pick one model for the whole job: it splits it into sub-tasks and picks the most effective and efficient model for each.",
+    "That way it spends as little as possible without hurting the quality of the result.",
+    "If you already know which model works best for a task, pick it yourself: you're guaranteed it will be used.",
+    "Francesco, later on: you don't need Opus 5.5 to send an email to a colleague."
+   ],
+   "qa": [
+    "mi-auto"
+   ]
+  },
+  {
+   "id": "model",
+   "person": "paolo",
+   "time": "09:53",
+   "section": "cowork",
+   "after": "cw-model-b",
+   "verb": "announced",
+   "teaser": "The answer to one of the room's most awaited questions: when data stays in Europe.",
+   "quote": "We're not betting on the model.",
+   "points": [
+    "Several models, added as new ones come out: some of today's didn't exist a year ago.",
+    "Today Anthropic runs outside the platform, in the United States, which doesn't work for many banks and public bodies.",
+    "Rollout into the EU Data Boundary after the first week of December, within the month, with a notification in the tenant.",
+    "A Microsoft model of its own? There's no public roadmap: what matters is whether a model runs inside our context or outside it."
+   ],
+   "qa": [
+    "mi-eudb",
+    "mi-own"
+   ]
+  },
+  {
+   "id": "road",
+   "person": "fernando",
+   "time": "10:17",
+   "section": "cowork",
+   "after": "cw-road-b",
+   "verb": "previewed",
+   "teaser": "What you do with Cowork today, an agent will do tomorrow before you even ask.",
+   "quote": "The difference is the proactivity we'll have with Autopilot.",
+   "points": [
+    "Autopilot is starting in Frontier in the United States: not before February, with the date still to be confirmed.",
+    "An agent that tells you on its own “I've already prepared tomorrow's meeting” or “here are the answers to the hackathon questions”.",
+    "The third act of his demo already previews it today, with Cowork and an automation."
+   ],
+   "qa": [
+    "mi-autopilot"
+   ]
+  },
+  {
+   "id": "wiq",
+   "person": "paolo",
+   "time": "09:54",
+   "section": "workiq",
+   "after": "wiq-src",
+   "verb": "stressed",
+   "teaser": "Work IQ has already indexed your day: that's why it's faster, more accurate and cheaper.",
+   "quote": "Context may matter even a little more than the model.",
+   "points": [
+    "Mail, Teams, SharePoint and OneDrive are indexed as they arrive: nothing to index at request time.",
+    "It's built into Cowork whatever the model, and optimised: speed, search quality and cost.",
+    "Recorded meetings become raw material: not just the minutes, but their content to enrich other things, like Francesco's dashboard."
+   ],
+   "qa": [
+    "md-file",
+    "md-where",
+    "mi-rec"
+   ]
+  },
+  {
+   "id": "six",
+   "person": "fernando",
+   "time": "10:07",
+   "section": "sameai",
+   "after": "sa-story",
+   "verb": "told the story",
+   "teaser": "From Madrid to Milan: his own week became the thread of the demo.",
+   "quote": "The model is the same, but the road isn't always the same.",
+   "points": [
+    "Every prompt hides six parts: what outcome I want, what content the AI sees, which model, whether it knows my work, whether it acts in my apps, and who's in control.",
+    "Path A, an AI outside Microsoft: connectors to enable and maintain one by one, a single model family, context via API, and orchestration that stops where the connector ends.",
+    "Path B, Microsoft Copilot: your content where you work, several models with Auto, Work IQ as the brain, orchestration in Outlook and Office, security and identity."
+   ],
+   "qa": []
+  },
+  {
+   "id": "acts",
+   "person": "fernando",
+   "time": "10:09",
+   "section": "sameai",
+   "after": "sa-acts",
+   "verb": "revealed",
+   "teaser": "Even the demo video was made by Cowork, from screenshots.",
+   "quote": "I'm the one who decides in the end.",
+   "points": [
+    "Act 1: “protect two hours of focus a day”, partly for a pizza and a good coffee. Work IQ found the Madrid–Milan flight, the prep and the people on its own, and offered to move a one-to-one: only after his OK.",
+    "Act 2: three tasks in one prompt, with deep reasoning: research in public sources, an Excel file with the quarterly trend, and the email left as a draft in Outlook.",
+    "Act 3: until 5 p.m. an automation reads every email with “Hackathon” in the subject and drafts a reply from the event documents, for approval. Tomorrow it'll be a job for Autopilot.",
+    "When to switch to Cowork? When the task is complex and has several steps."
+   ],
+   "qa": []
+  },
+  {
+   "id": "tok",
+   "person": "fernando",
+   "time": "10:15",
+   "section": "sameai",
+   "after": "sa-tok",
+   "verb": "warned",
+   "teaser": "A “cheaper” invoice often leaves everything else out.",
+   "quote": "You can have the best AI in the world, but if you don't know who uses it, what it costs and how it changes work, all you have is a cost.",
+   "points": [
+    "A token is the piece of a word other providers charge for.",
+    "A credit also adds up the calls to Work IQ, connectors and apps such as Outlook, which a per-token price doesn't show.",
+    "With Microsoft you can see how Copilot is used in your company, what it costs and how it affects work: that's where ROI is measured."
+   ],
+   "qa": []
+  },
+  {
+   "id": "ign",
+   "person": "francesco",
+   "time": "10:21",
+   "section": "ignite",
+   "after": "ign-tabs",
+   "verb": "walked through",
+   "teaser": "Yesterday he polished these slides with Cowork alongside, watching the edits in real time.",
+   "quote": "You don't need Opus 5.5 to email a colleague: it's like using a cannon to swat a fly.",
+   "points": [
+    "Home: Copilot and Cowork in one entry point, with a toggle. In future, an algorithm will suggest which to use based on the prompt.",
+    "Office apps inside Copilot: Cowork edits the PowerPoint in front of you, even with colleagues connected. AI becomes a colleague.",
+    "Brand kit in GA: reference it in the prompt and the slides follow fonts, style and tone of voice. It was one of customers' most frequent requests.",
+    "Costs: a single view of all consumption (agents and Cowork used to be separate) and a business view with the cost and ROI of each use case."
+   ],
+   "qa": []
+  },
+  {
+   "id": "dash",
+   "person": "francesco",
+   "time": "10:26",
+   "section": "ignite",
+   "after": "ign-d1",
+   "verb": "showed",
+   "teaser": "An hour of checking a day became 3 to 4 minutes.",
+   "quote": "It used to take me about an hour; now I see it in three or four minutes.",
+   "points": [
+    "For an extended team of about a hundred people: Power BI, CRM, shared Excel files and transcribed weekly meetings, in one HTML page.",
+    "It loads instantly: views by quarter and territory, week-on-week trends, top movers and a page for each customer.",
+    "On each customer page, Cowork automatically adds the notes from every transcribed meeting.",
+    "In the room: viewers need neither Copilot nor Cowork. But it updates through Francesco's Cowork and credits: for a team asset, it's worth turning it into something else, such as an agent."
+   ],
+   "qa": [
+    "mi-html",
+    "mi-rec"
+   ]
+  },
+  {
+   "id": "vote",
+   "person": "francesco",
+   "time": "10:31",
+   "section": "ignite",
+   "after": "ign-d2",
+   "verb": "confessed",
+   "teaser": "A screenshot of the criteria, two prompts and about 800 credits for the bulk of the work.",
+   "quote": "I spent more time on the badges than on the app itself.",
+   "points": [
+    "Monday, on a call with Veronica and Paolo: a screenshot of the criteria and a prompt that was “almost too basic”. First draft in about 20 minutes.",
+    "The second prompt changed everything: teams from the deck, a link for each judge, Microsoft styling, a results page and “a few winning ideas”.",
+    "Cowork suggested special prizes per criterion and the LinkedIn badge. It also asked where to store the data: Fabric, SharePoint lists or Dataverse. Francesco chose Fabric.",
+    "Cost of the bulk of the app: about 800 credits, roughly $8."
+   ],
+   "qa": [
+    "mi-data",
+    "mi-sp",
+    "mi-app-cost"
+   ]
+  },
+  {
+   "id": "fin1",
+   "person": "paolo",
+   "time": "09:57",
+   "section": "finops",
+   "after": "fin-ingr",
+   "verb": "did the maths",
+   "teaser": "Why it matters to know when to use Chat and when to use Cowork.",
+   "quote": "Use it: this part is included in the licence cost.",
+   "points": [
+    "Chat, also inside Word, Excel, PowerPoint and Outlook, is a subscription: a fixed cost, whatever the usage.",
+    "Cowork requires the licence and is then pay-per-use, in credits: one credit is worth about one cent as a guide, depending on contract, discounts and packs.",
+    "Cost depends on four things: the model, the context (how many sources), the tools (emails, publishing…) and the cloud runtime. Newer models tend to use less.",
+    "/cost tells you what it cost, but only afterwards: Paolo promised the tables a way to find out beforehand."
+   ],
+   "qa": [
+    "mi-cost",
+    "mi-cost-before",
+    "md-recur",
+    "md-prepaid"
+   ]
+  },
+  {
+   "id": "fin2",
+   "person": "paolo",
+   "time": "10:01",
+   "section": "finops",
+   "after": "fin-cyc",
+   "verb": "suggested",
+   "teaser": "In 30 days: use cases, credit estimate and ROI; then control and tuning.",
+   "quote": "Honestly, I couldn't do without it.",
+   "points": [
+    "The business brings the use cases and the budget; together with IT it estimates the credits needed. What's different from the past is the timing: all in about 30 days.",
+    "Then control: you release prompts, check what they cost and manage access. You can enable, disable, set limits and create groups.",
+    "After a couple of months, tuning: which data is really used, whether a newer model pays off.",
+    "And not just cost: what counts is the return on investment, meaning the time saved."
+   ],
+   "qa": [
+    "md-multi"
+   ]
+  },
+  {
+   "id": "lab",
+   "person": "fernando",
+   "time": "10:10",
+   "section": "lab",
+   "verb": "advised",
+   "teaser": "A tip from his demo to use right away in the prompt builder.",
+   "quote": "I'm not asking it for steps: I'm telling it the outcome I want.",
+   "points": [
+    "Describe the goal and the constraints: Cowork builds a plan and splits it into tasks.",
+    "Leave the model on Auto; for complex tasks, turn on deep reasoning.",
+    "Set the guardrails: “don't change anything without my OK”. You approve the actions that matter.",
+    "A task with several steps is your cue to use Cowork instead of Chat."
+   ],
+   "qa": []
+  },
+  {
+   "id": "pitch",
+   "person": "veronica",
+   "time": "10:47",
+   "section": "challenge",
+   "after": "pitch",
+   "verb": "reminded everyone",
+   "teaser": "Any format, but there are four things the jury wants to hear.",
+   "quote": "Room for creativity.",
+   "points": [
+    "Pitches from 3 p.m. sharp: 12 tables, 5 minutes per team plus 2 for the judges' questions.",
+    "Microsoft coaches help you at the tables, but you give the pitch. Demo, video or slides, with Cowork or Copilot.",
+    "To cover: what the solution does and who uses it; what the process looked like before Cowork and after.",
+    "And above all, the impact: time saved and the task's cost before and after, in credits too."
+   ],
+   "qa": [
+    "mi-pitch"
+   ]
+  },
+  {
+   "id": "crit",
+   "person": "francesco",
+   "time": "10:32",
+   "section": "challenge",
+   "after": "criteria",
+   "verb": "explained",
+   "teaser": "Four judges, five weighted criteria and a special prize for each.",
+   "quote": "Please pay attention, because this is really important.",
+   "points": [
+    "Each judge has their own link and scores from 1 to 5 on each criterion, in the app built with Cowork.",
+    "Business impact weighs most (30%), then use of Cowork, feasibility and scalability, innovation, and the quality of the demo and pitch.",
+    "Beyond the winner, a prize for each criterion: impact, best use of Cowork, most enterprise-ready, innovation and best pitch. With a countdown for the announcement and a badge you can also use on LinkedIn."
+   ],
+   "qa": [
+    "mi-vote"
+   ]
+  },
+  {
+   "id": "como",
+   "person": "fernando",
+   "time": "10:16",
+   "section": "how",
+   "verb": "launched",
+   "teaser": "Instead of sharing the slides, he wrote the prompt in front of everyone and left it working.",
+   "quote": "Today we won't share the presentation: we'll do something a bit more creative.",
+   "points": [
+    "He'd noticed many people in the room taking photos of the slides.",
+    "The prompt: review the deck and build an easy-to-share HTML web app instead of the PowerPoint, Microsoft-branded, visual and light on text, using Work IQ for the speakers' photos and roles.",
+    "Deck attached, Auto mode, send. Then the transcript of the day did the rest: it's what you're reading now."
+   ],
+   "qa": []
+  }
+ ],
+ "people": {
+  "kicker": "The people behind the day",
+  "title": "Speakers",
+  "groups": [
+   {
+    "id": "speakers",
+    "title": "Speakers"
+   },
+   {
+    "id": "jury",
+    "title": "Jury"
+   }
+  ],
+  "items": [
+   {
+    "id": "veronica",
+    "name": "Veronica Rosso",
+    "role": "AI Workforce GTM Lead",
+    "org": "Microsoft Italy",
+    "group": "speakers",
+    "photo": "img:p_veronica",
+    "color": 0,
+    "section": "challenge"
+   },
+   {
+    "id": "paolo",
+    "name": "Paolo Parmoli",
+    "role": "Sr. Manager, AI at Work Customer Success",
+    "org": "Microsoft",
+    "group": "speakers",
+    "photo": "img:p_paolo",
+    "color": 1,
+    "section": "platform"
+   },
+   {
+    "id": "daniele",
+    "name": "Daniele De Bruyn",
+    "role": "AI Workforce Sr Solution Engineer",
+    "org": "Microsoft Italy",
+    "group": "speakers",
+    "photo": "img:p_daniele",
+    "color": 4,
+    "section": "cowork"
+   },
+   {
+    "id": "fernando",
+    "name": "Fernando Berdugo",
+    "role": "AI Transformation Lead, South of Europe",
+    "org": "Microsoft",
+    "group": "speakers",
+    "photo": "img:p_fernando",
+    "color": 2,
+    "section": "sameai",
+    "linkedin": "https://www.linkedin.com/in/fernando-berdugo"
+   },
+   {
+    "id": "francesco",
+    "name": "Francesco Falco",
+    "role": "Sr. Manager, AI at Work Customer Success",
+    "org": "Microsoft",
+    "group": "speakers",
+    "photo": "img:p_francesco",
+    "color": 3,
+    "section": "ignite"
+   },
+   {
+    "id": "laura",
+    "name": "Laura D'Ambra",
+    "role": "Sr. Specialist Manager",
+    "org": "Microsoft Italy",
+    "group": "jury",
+    "photo": "img:p_laura",
+    "color": 0
+   },
+   {
+    "id": "dario",
+    "name": "Dario Iovane",
+    "role": "Director, CSA",
+    "org": "Microsoft Italy",
+    "group": "jury",
+    "photo": "img:p_dario",
+    "color": 1
+   },
+   {
+    "id": "natalia",
+    "name": "Natalia Valenti",
+    "role": "Sr. Specialist Manager",
+    "org": "Microsoft Italy",
+    "group": "jury",
+    "photo": "img:p_natalia",
+    "color": 2
+   },
+   {
+    "id": "luca",
+    "name": "Luca Romagnoli",
+    "role": "Sr. GTM Director, Europe South",
+    "org": "Microsoft",
+    "group": "jury",
+    "photo": "img:p_luca",
+    "color": 3
+   }
+  ]
+ },
+ "downloads": {
+  "kicker": "Take it with you",
+  "app": {
+   "image": "img:m3",
+   "bullets": [
+    "Opens in any browser, even offline",
+    "Includes the demo videos, in Italian and English",
+    "Share it by email, Teams or OneDrive like any file"
+   ]
+  },
+  "items": []
+ },
+ "how": {
+  "kicker": "Behind this app",
+  "title": "How it was made",
+  "intro": "A conversation with Cowork, today's deck and the Madrid app as a starting point. No hand-written code.",
+  "prompts": [
+   {
+    "title": "From the Madrid app to the Milan app",
+    "text": "We want to do the same for the Copilot hackathon we're running tomorrow in Milan. I'm attaching the presentation: build the app with the same structure as the Madrid one, adapted to the Milan content, in Italian and English."
+   },
+   {
+    "title": "After the event",
+    "text": "Here's the transcript of the day: add the best moments, the most frequent questions, and the team pitches to the app, without weighing it down."
+   },
+   {
+    "title": "Bonus · try it yourself",
+    "text": "Take the presentation for your next event and turn it into a web app in a single HTML file: Microsoft branding, minimal text, images and demo videos, in two languages. Add a section that updates with the transcript after the event."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Presentation",
+    "text": "The session slides and 4 videos",
+    "icon": "doc"
+   },
+   {
+    "title": "The Madrid app",
+    "text": "Structure, design, and features, reused",
+    "icon": "sparkle"
+   },
+   {
+    "title": "Madrid content",
+    "text": "Prompt builder, Work IQ, tips, and FAQ, adapted",
+    "icon": "bulb"
+   },
+   {
+    "title": "Transcript of the day",
+    "text": "After the event, with Work IQ",
+    "icon": "mic"
+   }
+  ],
+  "costs": {
+   "head": [
+    "Task",
+    "Credits"
+   ],
+   "rows": [
+    [
+     "Build this app from the Madrid one",
+     "To be measured with /cost"
+    ],
+    [
+     "Dropdown menu, use cases and canvas",
+     "To be measured with /cost"
+    ],
+    [
+     "Update the app with the recording and the Q&A",
+     "To be measured with /cost"
+    ],
+    [
+     "Speakers in every section and the recap after the agenda",
+     "To be measured with /cost"
+    ]
+   ]
+  },
+  "author": {
+   "person": "fernando",
+   "role": "AI Transformation Lead · Built with Copilot Cowork"
+  }
+ },
+ "footer": {
+  "organizer": "Organised by Microsoft Italy's AI Workforce team",
+  "note": "© Microsoft 2026 · Prices and figures are indicative"
+ }
+}

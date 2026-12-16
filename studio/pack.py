@@ -1,0 +1,30 @@
+"""Embed the skill kit into the studio HTML -> studio/index.html"""
+import base64, json, mimetypes, pathlib, sys
+
+HERE = pathlib.Path(__file__).resolve().parent
+SKILL = HERE.parent / "skill"
+TEXT_EXT = {".md", ".py", ".js", ".css", ".html", ".json", ".txt"}
+
+files, binf, defaults = {}, {}, {}
+for p in sorted(SKILL.rglob("*")):
+    if not p.is_file() or "__pycache__" in p.parts:
+        continue
+    rel = p.relative_to(SKILL).as_posix()
+    if p.suffix.lower() in TEXT_EXT:
+        files[rel] = p.read_text(encoding="utf-8")
+    else:
+        data = p.read_bytes()
+        binf[rel] = base64.b64encode(data).decode()
+        if rel.startswith("defaults/img/"):
+            mime = mimetypes.guess_type(p.name)[0] or "application/octet-stream"
+            defaults[p.stem] = f"data:{mime};base64,{binf[rel]}"
+
+kit = {"files": files, "bin": binf, "defaults": defaults}
+js = json.dumps(kit, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+src = (HERE / "index.src.html").read_text(encoding="utf-8")
+marker = "/*__KIT__*/null"
+if src.count(marker) != 1:
+    sys.exit(f"marker found {src.count(marker)} times")
+out = src.replace(marker, js)
+(HERE / "index.html").write_text(out, encoding="utf-8")
+print(f"files={len(files)} bin={len(binf)} defaults={len(defaults)} size={len(out.encode())/1024:.0f} KB")
