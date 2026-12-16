@@ -4,7 +4,7 @@
 
 A free web app for customers, partners and companies who want to run their own **Copilot Cowork hackathon or event** and give attendees an interactive event app — with the same structure and style as these examples: [Agentathon](https://aka.ms/agentathon-cowork-madrid) · [Hackathon](https://aka.ms/hackathon-cowork-milano) · [Sales & Service AI](https://aka.ms/ventas-servicio-ia-madrid).
 
-1. **Answer** a few questions by event type (hackathon, workshop, briefing, enablement, keynote…): name, date, brand and logo, cover, deck, speakers, videos, transcript, sections and **how much text** the app should have (in depth · balanced · straight to the point).
+1. **Answer** a few questions by event type (hackathon, workshop, briefing, enablement, keynote…): name, date, brand and logo, cover, deck, speakers, videos, transcript, sections (yours, or created by Cowork from the deck) and **how much text** the app should have (in depth · balanced · straight to the point).
 2. **Review** a live mock-up (desktop and mobile) of how the app will look.
 3. **Download** a personalised skill (`.zip`) and upload it to **Copilot Cowork › Plugins › Add › Upload**. Then paste the kickoff prompt in a new chat.
 
@@ -18,7 +18,7 @@ Everything runs in the browser: no answer, logo or image is sent to any server.
 
 ## Cost
 
-Building an app costs **between about 500 and 5,000 Cowork credits**, depending on what you include (sections, languages, videos, transcript, amount of text). It is always an estimate: the real cost depends on the model and on what actually runs. **To control the cost**, run the [precost skill](https://github.com/Fepilot/cowork-precost-skill) before the prompt to gauge what you can spend. We recommend the **Auto – High** model for the best result.
+Building an app costs **between about 1,000 and 15,000 Cowork credits**, depending on what you include (sections, languages, videos, transcript, amount of text). It is always an estimate: the real cost depends on the model and on what actually runs. **To control the cost**, run the [precost skill](https://github.com/Fepilot/cowork-precost-skill) before the prompt to gauge what you can spend. We recommend the **Auto – High** model for the best result.
 
 ## Repository
 
