@@ -1,4 +1,4 @@
-"""Embed the skill kit into the studio HTML -> studio/index.html"""
+"""Embed the skill kit and the example thumbnails into the Builder HTML -> studio/index.html"""
 import base64, json, mimetypes, pathlib, sys
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -26,5 +26,9 @@ marker = "/*__KIT__*/null"
 if src.count(marker) != 1:
     sys.exit(f"marker found {src.count(marker)} times")
 out = src.replace(marker, js)
+ex = {f.stem[3:]: "data:image/jpeg;base64," + base64.b64encode(f.read_bytes()).decode() for f in sorted((HERE / "img").glob("ex-*.jpg"))}
+if out.count("/*__EX__*/null") != 1:
+    sys.exit("EX marker missing")
+out = out.replace("/*__EX__*/null", json.dumps(ex))
 (HERE / "index.html").write_text(out, encoding="utf-8")
-print(f"files={len(files)} bin={len(binf)} defaults={len(defaults)} size={len(out.encode())/1024:.0f} KB")
+print(f"files={len(files)} bin={len(binf)} examples={len(ex)} defaults={len(defaults)} size={len(out.encode())/1024:.0f} KB")

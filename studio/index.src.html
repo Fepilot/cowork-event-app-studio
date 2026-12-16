@@ -3,115 +3,225 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cowork Event App Studio</title>
-<meta name="description" content="Crea la app de tu hackathon o evento con Copilot Cowork: responde unas preguntas, mira la vista previa y descarga tu skill personalizada.">
-<meta name="generator" content="Cowork Event App Studio · idea: Fer Berdugo">
+<title>Cowork App Event Builder</title>
+<meta name="description" content="Crea la app interactiva de tu hackathon o evento con Copilot Cowork: responde unas preguntas, mira la vista previa en directo y descarga tu skill personalizada.">
+<meta name="generator" content="Cowork App Event Builder · idea: Fer Berdugo">
+<meta name="theme-color" content="#0B1222">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2350E6FF'/%3E%3Cstop offset='.55' stop-color='%232F6FEB'/%3E%3Cstop offset='1' stop-color='%237B61FF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cpath d='M9 11h14M9 16h9M9 21h11' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
-:root{--ink:#14213D;--ink2:#44506A;--mut:#6B7489;--line:#E3E7EF;--bg:#F4F6FA;--card:#fff;--navy:#0B1F3F;--navy2:#13305E;--blue:#0F6CBD;--blue-d:#0B5394;--blue-l:#E8F1FB;--cyan:#50E6FF;--ok:#107C10;--warn:#8A5300;--r:14px;font-family:"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
-*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.45}
-a{color:var(--blue)}button,input,select,textarea{font:inherit;color:inherit}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.top{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;display:flex;align-items:center;gap:14px;padding:10px 22px;box-shadow:0 2px 10px rgba(0,0,0,.18)}
-.top .mk{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#50E6FF,#0F6CBD 55%,#7B61FF);display:grid;place-items:center}
-.top .mk svg{width:18px;height:18px;stroke:#fff;fill:none;stroke-width:2}
-.top h1{font-size:16px;margin:0;font-weight:600;letter-spacing:.2px}.top h1 small{display:block;font-weight:400;font-size:12px;color:#B9C6DE}
-.top .sp{flex:1}.top .pill{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:5px 12px;font-size:13px;white-space:nowrap}
-.top .pill b{color:var(--cyan)}
-.lg{display:flex;border:1px solid rgba(255,255,255,.3);border-radius:8px;overflow:hidden}.lg button{background:none;border:0;color:#fff;padding:4px 10px;cursor:pointer;font-size:13px}.lg button[aria-pressed=true]{background:#fff;color:var(--navy);font-weight:600}
-.intro{background:linear-gradient(120deg,var(--navy) 0%,var(--navy2) 60%,#1B4F8A 100%);color:#fff;padding:34px 22px 30px}
-.intro .w{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center}
-.intro h2{font-size:30px;line-height:1.15;margin:0 0 10px;font-weight:650}.intro p{margin:0;color:#D5DEEE;font-size:16px;max-width:640px}
-.how3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.how3 div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px}
-.how3 b{display:block;color:var(--cyan);font-size:12px;letter-spacing:.6px;text-transform:uppercase;margin-bottom:4px}.how3 span{font-size:13px;color:#E6ECF7}
-.main{max-width:1320px;margin:0 auto;padding:20px 22px 30px;display:grid;grid-template-columns:minmax(380px,560px) 1fr;gap:22px;align-items:start}
-.steps{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;padding:0;list-style:none}
-.steps button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 11px;font-size:13px;cursor:pointer;color:var(--ink2);display:flex;gap:6px;align-items:center}
-.steps button i{font-style:normal;width:20px;height:20px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-size:11px;font-weight:700}
-.steps button[aria-current=step]{border-color:var(--blue);color:var(--blue);background:var(--blue-l);font-weight:600}.steps button[aria-current=step] i{background:var(--blue);color:#fff}
-.steps button.done i{background:#DFF3DF;color:var(--ok)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 20px 16px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
-.card h3{margin:0 0 2px;font-size:19px}.card .lead{margin:0 0 16px;color:var(--mut);font-size:14px}
-.f{margin:0 0 14px}.f>label,.f>.lb{display:block;font-weight:600;font-size:13.5px;margin:0 0 5px}.f small{display:block;color:var(--mut);font-size:12.5px;margin-top:4px}
-.f input[type=text],.f input[type=url],.f input[type=email],.f input[type=date],.f input[type=time],.f input[type=number],.f input[type=datetime-local],.f select,.f textarea{width:100%;border:1px solid #CBD2DE;border-radius:9px;padding:8px 10px;background:#fff}
-.f textarea{min-height:76px;resize:vertical}.f input:focus,.f select:focus,.f textarea:focus,button:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
-.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
-.opt{position:relative;border:1px solid #CBD2DE;border-radius:11px;padding:10px 11px;cursor:pointer;background:#fff;display:block}
-.opt input{position:absolute;opacity:0;pointer-events:none}.opt b{display:block;font-size:13.5px}.opt span{display:block;font-size:12px;color:var(--mut);margin-top:2px}
-.opt:has(input:checked){border-color:var(--blue);background:var(--blue-l);box-shadow:inset 0 0 0 1px var(--blue)}
-.opt:has(input:focus-visible){outline:2px solid var(--blue)}
-.chk{display:flex;gap:9px;align-items:flex-start;margin:6px 0;font-size:14px;cursor:pointer}.chk input{margin-top:3px;width:16px;height:16px;accent-color:var(--blue)}
-.chk span small{display:block;color:var(--mut);font-size:12px}
-.chips{display:flex;flex-wrap:wrap;gap:6px}.chips label{border:1px solid #CBD2DE;border-radius:999px;padding:5px 11px;font-size:13px;cursor:pointer;background:#fff}
-.chips label:has(input:checked){background:var(--blue);border-color:var(--blue);color:#fff}.chips input{position:absolute;opacity:0;pointer-events:none}
-.note{background:#FFF7E6;border:1px solid #F3D9A4;color:#5C3B00;border-radius:10px;padding:10px 12px;font-size:13px;margin:6px 0 14px}
-.note.i{background:var(--blue-l);border-color:#C3DBF4;color:#0B3A66}.note.ok{background:#EAF6EA;border-color:#BFE3BF;color:#0B4F0B}
-.note b{font-weight:650}
-.up{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.up .th{display:flex;gap:6px;flex-wrap:wrap}.up img{height:46px;border-radius:7px;border:1px solid var(--line);background:#fff;object-fit:cover}
-.up img.lo{object-fit:contain;padding:3px;min-width:46px}
-.btn{display:inline-flex;align-items:center;gap:7px;border-radius:9px;border:1px solid var(--blue);background:var(--blue);color:#fff;padding:8px 14px;font-weight:600;cursor:pointer;font-size:14px;text-decoration:none}
-.btn:hover{background:var(--blue-d)}.btn.s{background:#fff;color:var(--blue)}.btn.s:hover{background:var(--blue-l)}.btn.g{background:none;border-color:transparent;color:var(--ink2)}.btn.lg2{padding:12px 20px;font-size:16px}
-.btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.nav{display:flex;justify-content:space-between;gap:10px;margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
-.secl{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:6px}.secl li{display:flex;gap:6px;align-items:center}
-.secl li i{font-style:normal;color:var(--mut);font-size:12px;width:18px;text-align:right}.secl input{flex:1;border:1px solid #CBD2DE;border-radius:8px;padding:6px 9px}
-.secl button{border:1px solid var(--line);background:#fff;border-radius:7px;width:30px;height:30px;cursor:pointer;color:var(--ink2)}
-.cost{border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:0 0 12px}
-.cost .h{background:var(--navy);color:#fff;padding:14px 16px;display:flex;justify-content:space-between;gap:10px;align-items:flex-end;flex-wrap:wrap}
-.cost .h small{display:block;color:#B9C6DE;font-size:12px;text-transform:uppercase;letter-spacing:.6px}.cost .h b{font-size:24px}.cost .h span{color:#D5DEEE;font-size:13px}
-.cost table{width:100%;border-collapse:collapse;font-size:13.5px}.cost td{padding:7px 16px;border-top:1px solid var(--line)}.cost td:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-.cost tr.min td{color:var(--mut);font-style:italic}.cost tr.later td{background:#F7F9FC}
-.badge{display:inline-block;background:#DDEBFA;color:#0B3A66;font-size:11px;font-weight:700;border-radius:6px;padding:2px 7px;letter-spacing:.4px;vertical-align:middle}
-.files{font-family:ui-monospace,Consolas,monospace;font-size:12.5px;background:#0E1B30;color:#CFE0F7;border-radius:10px;padding:12px 14px;max-height:220px;overflow:auto;white-space:pre;line-height:1.5}
-ol.go{padding-left:20px;margin:6px 0 14px}ol.go li{margin:0 0 7px}
-.prompt{display:flex;gap:8px;align-items:stretch}.prompt textarea{flex:1;min-height:64px;border:1px solid #CBD2DE;border-radius:9px;padding:8px 10px;font-size:13.5px}
-.pv{position:sticky;top:64px}
-.pvbar{display:flex;align-items:center;gap:10px;margin:0 0 10px;flex-wrap:wrap}.pvbar h3{margin:0;font-size:15px;flex:1}
-.seg{display:flex;border:1px solid #CBD2DE;border-radius:9px;overflow:hidden;background:#fff}.seg button{border:0;background:none;padding:6px 12px;cursor:pointer;font-size:13px;color:var(--ink2)}.seg button[aria-pressed=true]{background:var(--navy);color:#fff}
-.frame{background:#DDE3EC;border-radius:var(--r);padding:12px;height:calc(100vh - 150px);min-height:520px;display:flex;justify-content:center;align-items:flex-start;overflow:hidden;position:relative}
-.frame .scr{position:absolute;top:12px;left:12px;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 8px 30px rgba(16,24,40,.18);transform-origin:top left}.main>*{min-width:0}
+:root{--bg:#F4F6FA;--sf:#fff;--sf2:#F8FAFC;--line:#E3E8EF;--line2:#CFD7E3;--ink:#0F172A;--ink2:#334155;--mut:#64748B;--mut2:#94A3B8;
+--pri:#2F5BEA;--pri-d:#2347C5;--pri-l:#EEF3FF;--pri-l2:#DCE6FF;--side:#0B1222;--side2:#111B30;--sline:rgba(255,255,255,.08);--cy:#50E6FF;--vi:#7B61FF;
+--ok:#0E8A4F;--ok-l:#E7F6EE;--warn:#9A5B00;--warn-l:#FFF6E5;--r:12px;--r2:16px;--sh:0 1px 2px rgba(15,23,42,.05),0 1px 1px rgba(15,23,42,.03);--sh2:0 12px 32px -12px rgba(15,23,42,.25);
+font-family:"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,"Inter",Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}html,body{margin:0;height:100%}body{background:var(--bg);color:var(--ink);font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:var(--pri);text-decoration:none}a:hover{text-decoration:underline}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+h1,h2,h3,h4{font-family:"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;letter-spacing:-.01em}
+[hidden]{display:none!important}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+/* ---------- shell ---------- */
+.app{display:grid;grid-template-columns:272px minmax(0,1fr);height:100vh}
+.side{background:var(--side);color:#CBD5E1;display:flex;flex-direction:column;min-height:0;border-right:1px solid #000}
+.brand{display:flex;gap:11px;align-items:center;padding:18px 18px 16px;border-bottom:1px solid var(--sline)}
+.mk{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--cy),#2F6FEB 55%,var(--vi));display:grid;place-items:center;flex:none;box-shadow:0 4px 14px -4px rgba(80,230,255,.5)}
+.mk svg{width:18px;height:18px;stroke:#fff;fill:none;stroke-width:2.4;stroke-linecap:round}
+.brand b{display:block;color:#fff;font-size:14.5px;font-weight:650;line-height:1.2}.brand small{display:block;color:#8A99B4;font-size:12px}
+.nav{flex:1;overflow:auto;padding:12px 10px}.nav ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.nav .sep{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#64748B;padding:12px 10px 6px;font-weight:600}
+.st{width:100%;display:flex;gap:11px;align-items:center;border:0;background:none;color:#B8C4D8;text-align:left;padding:8px 10px;border-radius:9px;position:relative}
+.st:hover{background:rgba(255,255,255,.04);color:#fff}
+.st .dot{width:26px;height:26px;border-radius:50%;border:1.5px solid #334155;display:grid;place-items:center;font-size:11.5px;font-weight:650;color:#94A3B8;flex:none;background:var(--side)}
+.st .dot svg{width:14px;height:14px;stroke-width:2.2}
+.st .tx{min-width:0}.st b{display:block;font-weight:550;font-size:13.5px;line-height:1.25}.st small{display:block;color:#6B7A93;font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:180px}
+.st.done .dot{background:rgba(14,138,79,.16);border-color:rgba(52,211,153,.45);color:#6EE7B7}
+.st[aria-current=step]{background:rgba(80,140,255,.12);color:#fff}.st[aria-current=step] .dot{background:var(--pri);border-color:var(--pri);color:#fff;box-shadow:0 0 0 4px rgba(47,91,234,.25)}
+.st[aria-current=step]::before{content:"";position:absolute;left:-10px;top:8px;bottom:8px;width:3px;border-radius:0 3px 3px 0;background:var(--cy)}
+.est{margin:0 12px 12px;border:1px solid var(--sline);background:linear-gradient(180deg,var(--side2),#0D1628);border-radius:12px;padding:12px 13px}
+.est small{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#7D8BA5;font-weight:600}
+.est b{display:block;color:#fff;font-size:19px;font-weight:650;margin:2px 0 0;font-variant-numeric:tabular-nums}.est span{display:block;font-size:12px;color:#94A3B8}
+.est hr{border:0;border-top:1px dashed #263248;margin:10px 0}.est .t{font-size:16px;color:#E2E8F0}
+.est .sv{margin-top:9px;display:inline-flex;gap:6px;align-items:center;background:rgba(80,230,255,.1);color:var(--cy);border-radius:999px;padding:3px 9px;font-size:11.5px;font-weight:600}
+.sfoot{border-top:1px solid var(--sline);padding:11px 14px;display:flex;align-items:center;gap:10px;font-size:12px;color:#7D8BA5}
+.sfoot .sp{flex:1}.lnk{background:none;border:0;color:#94A3B8;padding:0;font-size:12px}.lnk:hover{color:#fff;text-decoration:underline}
+.lg{display:flex;background:#0F192C;border:1px solid #233049;border-radius:8px;padding:2px}.lg button{background:none;border:0;color:#94A3B8;padding:2px 9px;font-size:12px;border-radius:6px;font-weight:600}.lg button[aria-pressed=true]{background:#24324D;color:#fff}
+.work{display:flex;flex-direction:column;min-width:0;min-height:0}
+.bar{height:58px;flex:none;display:flex;align-items:center;gap:12px;padding:0 20px;background:var(--sf);border-bottom:1px solid var(--line)}
+.crumb{font-size:13px;color:var(--mut);display:flex;gap:7px;align-items:center;white-space:nowrap;overflow:hidden}.crumb b{color:var(--ink);font-weight:600}.crumb i{font-style:normal;color:var(--mut2)}
+.bar .sp{flex:1}.saved{font-size:12px;color:var(--mut);display:flex;gap:6px;align-items:center;white-space:nowrap}.saved::before{content:"";width:7px;height:7px;border-radius:50%;background:#22C55E}
+.saved:empty{display:none}
+.view{flex:1;min-height:0;position:relative}
+.panes{position:absolute;inset:0;display:grid;grid-template-columns:minmax(420px,600px) minmax(0,1fr)}
+.pform{display:flex;flex-direction:column;min-height:0;background:var(--sf);border-right:1px solid var(--line)}
+.pscroll{flex:1;overflow:auto;padding:26px 28px 18px}
+.actions{flex:none;display:flex;align-items:center;gap:12px;padding:12px 28px;border-top:1px solid var(--line);background:rgba(255,255,255,.96)}
+.actions .pg{flex:1;display:flex;flex-direction:column;gap:5px;align-items:center;font-size:12px;color:var(--mut)}
+.actions .pb{width:100%;max-width:200px;height:4px;border-radius:4px;background:#E8EDF5;overflow:hidden}.actions .pb i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),var(--vi));border-radius:4px;transition:width .3s}
+.ppv{display:flex;flex-direction:column;min-height:0;padding:18px 22px 14px;background:radial-gradient(1200px 600px at 100% 0,#E9EEFA 0,transparent 60%),var(--bg)}
+.pvbar{display:flex;align-items:center;gap:12px;margin:0 0 12px}.pvbar>div:first-child{flex:1;min-width:0}.pvbar b{display:block;font-size:14px}.pvbar small{display:block;color:var(--mut);font-size:12px}
+.win{flex:1;min-height:0;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--sh2)}
+.chrome{height:38px;flex:none;display:flex;align-items:center;gap:7px;padding:0 12px;background:#F1F4F9;border-bottom:1px solid var(--line)}
+.chrome i{width:11px;height:11px;border-radius:50%;background:#E2E6EE}.chrome i:nth-child(1){background:#FF5F57}.chrome i:nth-child(2){background:#FEBC2E}.chrome i:nth-child(3){background:#28C840}
+.chrome .url{margin-left:10px;flex:1;max-width:460px;background:#fff;border:1px solid var(--line);border-radius:7px;height:24px;display:flex;align-items:center;gap:6px;padding:0 10px;font-size:12px;color:var(--mut);overflow:hidden;white-space:nowrap}
+.chrome .url svg{width:12px;height:12px}
+.frame{flex:1;min-height:0;position:relative;overflow:hidden;background:#fff}
+.frame .scr{position:absolute;top:0;left:0;background:#fff;overflow:hidden;transform-origin:top left}
 .frame iframe{border:0;display:block;background:#fff}
-.frame.mob .scr{border-radius:28px;border:10px solid #111;box-shadow:0 10px 30px rgba(0,0,0,.3)}
-.frame .ld{position:absolute;inset:auto 0 18px 0;text-align:center;font-size:12px;color:var(--mut)}
-.pvnote{font-size:12px;color:var(--mut);margin:8px 2px 0}
-.legal{background:#0B1830;color:#AEBBD3;font-size:12.5px;padding:20px 22px 26px;margin-top:10px}
-.legal .w{max-width:1320px;margin:0 auto}.legal a{color:#fff}.legal b{color:#fff}.legal p{margin:0 0 6px}
-.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(30px);opacity:0;background:var(--navy);color:#fff;border-radius:10px;padding:10px 16px;font-size:14px;transition:.25s;pointer-events:none;z-index:50}
+.win.mob{background:linear-gradient(180deg,#E7ECF5,#DCE3EF)}.win.mob .chrome{display:none}.win.mob .frame{background:transparent}
+.win.mob .scr{border-radius:34px;border:10px solid #0F172A;box-shadow:0 20px 40px -12px rgba(15,23,42,.45)}
+.frame .ld{position:absolute;right:12px;bottom:10px;font-size:11.5px;color:var(--mut);background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:999px;padding:3px 10px}.frame .ld:empty{display:none}
+.pvnote{font-size:12px;color:var(--mut);margin:10px 2px 0}
+/* ---------- controls ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:9px;border:1px solid var(--pri);background:var(--pri);color:#fff;height:36px;padding:0 14px;font-weight:600;font-size:13.5px;white-space:nowrap;text-decoration:none;transition:background .15s,box-shadow .15s}
+.btn:hover{background:var(--pri-d);text-decoration:none}.btn:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
+.btn.s{background:#fff;color:var(--ink2);border-color:var(--line2)}.btn.s:hover{background:var(--sf2);border-color:#B8C2D2}
+.btn.g{background:none;border-color:transparent;color:var(--mut)}.btn.g:hover{background:var(--sf2);color:var(--ink)}
+.btn.lg2{height:44px;padding:0 20px;font-size:15px;border-radius:11px}.btn.w{background:#fff;color:var(--ink);border-color:#fff}.btn.w:hover{background:#EEF2FF}
+.btn.gh{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.22);color:#fff}.btn.gh:hover{background:rgba(255,255,255,.16)}
+.btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.seg{display:inline-flex;background:#E9EDF4;border-radius:9px;padding:3px;gap:2px}.seg button{border:0;background:none;padding:5px 12px;font-size:12.5px;color:var(--ink2);border-radius:7px;font-weight:550;display:flex;gap:6px;align-items:center}
+.seg button svg{width:14px;height:14px}.seg button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(15,23,42,.12)}
+.hd{margin:0 0 22px}.hd .k{display:inline-flex;gap:6px;align-items:center;font-size:11.5px;font-weight:650;letter-spacing:.07em;text-transform:uppercase;color:var(--pri);margin:0 0 6px}
+.hd h2{margin:0;font-size:22px;font-weight:650;line-height:1.25}.hd p{margin:6px 0 0;color:var(--mut);font-size:14px}
+.grp{border-top:1px solid var(--line);padding:18px 0 4px;margin-top:4px}.hd+.grp{border-top:0;padding-top:0}
+.grp>h4{margin:0 0 12px;font-size:13px;font-weight:650;color:var(--ink)}
+.f{margin:0 0 15px}.f>label,.f>.lb{display:block;font-weight:600;font-size:13px;margin:0 0 6px;color:var(--ink)}.f small,.hint{display:block;color:var(--mut);font-size:12px;margin-top:5px}
+.f input[type=text],.f input[type=url],.f input[type=email],.f input[type=date],.f input[type=time],.f input[type=number],.f input[type=datetime-local],.f select,.f textarea{width:100%;border:1px solid var(--line2);border-radius:9px;height:38px;padding:0 11px;background:#fff;transition:border .15s,box-shadow .15s}
+.f textarea{height:auto;min-height:84px;padding:9px 11px;resize:vertical}
+.f input:hover,.f select:hover,.f textarea:hover{border-color:#B4BFD0}
+.f input:focus,.f select:focus,.f textarea:focus{outline:0;border-color:var(--pri);box-shadow:0 0 0 3px rgba(47,91,234,.15)}
+button:focus-visible,.opt:has(input:focus-visible),.sw:has(input:focus-visible) .tr{outline:2px solid var(--pri);outline-offset:2px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.row3{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:12px}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}.opts.c2{grid-template-columns:1fr 1fr}.opts.c3{grid-template-columns:repeat(3,1fr)}
+.opt{position:relative;border:1px solid var(--line2);border-radius:11px;padding:11px 12px;cursor:pointer;background:#fff;display:flex;gap:10px;align-items:flex-start;transition:border .15s,background .15s,box-shadow .15s}
+.opt:hover{border-color:#AEB9CB;background:var(--sf2)}
+.opt input{position:absolute;opacity:0;pointer-events:none}.opt .oi{width:30px;height:30px;border-radius:8px;background:var(--sf2);border:1px solid var(--line);display:grid;place-items:center;color:var(--ink2);flex:none}
+.opt .oi svg{width:16px;height:16px}.opt .ot{min-width:0}.opt b{display:block;font-size:13.5px;font-weight:600;line-height:1.3;color:var(--ink)}.opt .ot>span{display:block;font-size:12px;color:var(--mut);margin-top:2px;line-height:1.35}
+.opt .rec{font-style:normal;display:inline-block;margin-left:4px;font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ok);background:var(--ok-l);border-radius:5px;padding:1px 5px;vertical-align:1px}
+.opt:has(input:checked){border-color:var(--pri);background:var(--pri-l);box-shadow:inset 0 0 0 1px var(--pri)}.opt:has(input:checked) .oi{background:var(--pri);border-color:var(--pri);color:#fff}
+.sw{display:flex;gap:12px;align-items:flex-start;padding:10px 0;cursor:pointer;border-bottom:1px solid #EEF1F6}.sw:last-child{border-bottom:0}
+.sw input{position:absolute;opacity:0;pointer-events:none}.sw .tr{width:36px;height:20px;border-radius:999px;background:#CBD3DF;position:relative;flex:none;margin-top:1px;transition:background .2s}
+.sw .tr::after{content:"";position:absolute;left:2px;top:2px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.2);transition:transform .2s}
+.sw input:checked+.tr{background:var(--pri)}.sw input:checked+.tr::after{transform:translateX(16px)}
+.sw .tx{font-size:13.5px;font-weight:550}.sw .tx small{display:block;font-weight:400;color:var(--mut);font-size:12px;margin-top:1px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips label{border:1px solid var(--line2);border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer;background:#fff;display:inline-flex;gap:6px;align-items:center}
+.chips label:hover{border-color:#AEB9CB}.chips label:has(input:checked){background:var(--ink);border-color:var(--ink);color:#fff}.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips label:has(input:focus-visible){outline:2px solid var(--pri);outline-offset:2px}
+.note{display:flex;gap:10px;background:var(--warn-l);border:1px solid #F2DBAE;color:#5C3B00;border-radius:10px;padding:11px 13px;font-size:12.8px;margin:6px 0 16px;line-height:1.5}
+.note svg{width:16px;height:16px;flex:none;margin-top:2px}.note.i{background:var(--pri-l);border-color:var(--pri-l2);color:#1E3A8A}.note.ok{background:var(--ok-l);border-color:#BFE6D0;color:#065F46}
+.note b{font-weight:650}
+.up{display:flex;gap:10px;align-items:center;flex-wrap:wrap;border:1.5px dashed var(--line2);border-radius:11px;padding:12px;background:var(--sf2)}
+.up .th{display:flex;gap:6px;flex-wrap:wrap}.up img{height:44px;border-radius:7px;border:1px solid var(--line);background:#fff;object-fit:cover}.up img.lo{object-fit:contain;padding:3px;min-width:44px}
+.up .ph{font-size:12px;color:var(--mut)}
+.secl{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:6px}
+.secl li{display:flex;gap:6px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:4px 4px 4px 10px}
+.secl li:focus-within{border-color:var(--pri);box-shadow:0 0 0 3px rgba(47,91,234,.12)}
+.secl li i{font-style:normal;color:var(--mut2);font-size:12px;font-weight:650;width:16px;font-variant-numeric:tabular-nums}
+.secl input{flex:1;border:0;padding:6px 4px;background:none;min-width:0}.secl input:focus{outline:0}
+.secl button{border:0;background:none;border-radius:7px;width:30px;height:30px;color:var(--mut);display:grid;place-items:center}.secl button:hover{background:var(--sf2);color:var(--ink)}
+.secl button svg{width:15px;height:15px}
+/* cost */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 12px}
+.cbox{border:1px solid var(--line);border-radius:14px;padding:14px 15px;background:#fff;position:relative;overflow:hidden}
+.cbox small{display:flex;gap:6px;align-items:center;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);font-weight:650}
+.cbox b{display:block;font-size:23px;font-weight:700;margin:4px 0 0;font-variant-numeric:tabular-nums;line-height:1.15}.cbox span{display:block;font-size:12.5px;color:var(--mut);margin-top:2px}
+.cbox.cw{background:linear-gradient(140deg,#0B1222,#16244A 70%,#1C2F63);border-color:#0B1222;color:#fff}.cbox.cw small{color:#8FB4FF}.cbox.cw span{color:#AEBBD3}
+.cbox.cw::after{content:"";position:absolute;right:-30px;top:-30px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(80,230,255,.35),transparent 70%)}
+.save{display:flex;gap:12px;align-items:center;background:linear-gradient(90deg,#ECFDF5,#EFF6FF);border:1px solid #CDEBDD;border-radius:12px;padding:11px 14px;margin:0 0 14px;font-size:13px;color:#064E3B}
+.save b{font-size:20px;color:var(--ok);font-variant-numeric:tabular-nums}.save svg{width:22px;height:22px;color:var(--ok)}
+.tbl{border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:0 0 12px;background:#fff}
+.tbl table{width:100%;border-collapse:collapse;font-size:13px}.tbl th{text-align:left;font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--mut);font-weight:650;background:var(--sf2);padding:8px 14px;border-bottom:1px solid var(--line)}
+.tbl td{padding:8px 14px;border-top:1px solid #EEF1F6;vertical-align:top}.tbl tr:first-child td{border-top:0}
+.tbl td.n,.tbl th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.tbl tr.min td{color:var(--mut);font-style:italic;background:#FCFDFE}.tbl tr.later td{background:#F8FAFC;color:var(--ink2)}
+.tbl tr.tot td{font-weight:700;background:var(--sf2);border-top:1px solid var(--line)}
+.roles{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}.roles span{background:var(--sf2);border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:12px;color:var(--ink2)}.roles b{font-variant-numeric:tabular-nums}
+.badge{display:inline-flex;align-items:center;background:var(--pri-l2);color:#1E3A8A;font-size:10.5px;font-weight:700;border-radius:6px;padding:2px 7px;letter-spacing:.05em;vertical-align:middle}
+/* download */
+.dlcard{border:1px solid var(--line);border-radius:14px;padding:16px;background:linear-gradient(180deg,#fff,#FAFBFE);display:flex;gap:14px;align-items:center;margin:0 0 18px}
+.dlcard .ic{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,var(--cy),#2F6FEB 55%,var(--vi));display:grid;place-items:center;color:#fff;flex:none}.dlcard .ic svg{width:22px;height:22px;stroke:#fff}
+.dlcard div{flex:1;min-width:0}.dlcard b{display:block;font-size:14.5px;word-break:break-all}.dlcard span{font-size:12.5px;color:var(--mut)}
+.files{font-family:ui-monospace,"Cascadia Code",Consolas,monospace;font-size:12px;background:#0B1222;color:#C7D5EE;border-radius:10px;padding:12px 14px;max-height:200px;overflow:auto;white-space:pre;line-height:1.55}
+ol.go{list-style:none;counter-reset:g;padding:0;margin:0 0 16px;display:grid;gap:10px}ol.go li{counter-increment:g;display:flex;gap:11px;font-size:13.5px}
+ol.go li::before{content:counter(g);width:24px;height:24px;border-radius:50%;background:var(--pri-l);color:var(--pri);font-weight:700;font-size:12px;display:grid;place-items:center;flex:none}
+.prompt{position:relative}.prompt textarea{width:100%;min-height:78px;border:1px solid var(--line2);border-radius:10px;padding:10px 12px 40px;font-size:13px;background:var(--sf2);resize:vertical}
+.prompt .btn{position:absolute;right:8px;bottom:10px;height:30px;font-size:12.5px}
+.mini{margin:22px 0 0;font-size:11.5px;color:var(--mut2);display:flex;flex-wrap:wrap;gap:4px 10px}.mini a,.mini button{color:var(--mut);background:none;border:0;padding:0;font-size:11.5px;text-decoration:underline}
+.err{color:#B3261E;font-size:12.5px;margin-top:4px}.err:empty{display:none}
+/* ---------- home ---------- */
+.home{position:absolute;inset:0;overflow:auto;padding:26px 30px 0}
+.home .w{max-width:1180px;margin:0 auto}
+.hero{position:relative;overflow:hidden;border-radius:22px;background:radial-gradient(900px 420px at 85% -10%,rgba(123,97,255,.45),transparent 60%),radial-gradient(700px 400px at 10% 120%,rgba(80,230,255,.25),transparent 60%),linear-gradient(135deg,#0B1222,#13204A);color:#fff;padding:44px 44px 40px;display:grid;grid-template-columns:1.05fr 1fr;gap:34px;align-items:center}
+.hero .k{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:4px 12px 4px 6px;font-size:12.5px;color:#CFE0FF}
+.hero .k i{font-style:normal;background:linear-gradient(90deg,var(--cy),#8FA8FF);color:#0B1222;font-weight:700;border-radius:999px;padding:1px 8px;font-size:11px}
+.hero h1{font-size:40px;line-height:1.08;margin:16px 0 12px;font-weight:700;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--cy),#A5B4FF 60%,#C4B5FD);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{margin:0 0 24px;color:#C5D0E6;font-size:15.5px;max-width:560px}.hero .cta{display:flex;gap:10px;flex-wrap:wrap}
+.hero .meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:12.5px;color:#9FB0CF}.hero .meta span{display:flex;gap:6px;align-items:center}.hero .meta svg{width:15px;height:15px;color:var(--cy)}
+.shot{position:relative;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.12);background:#0B1222;transform:perspective(1400px) rotateY(-7deg) rotateX(2deg)}
+.shot .chrome{background:#18233D;border-color:#24314F;height:30px}.shot .chrome .url{background:#0F192C;border-color:#24314F;color:#8A99B4;height:20px;font-size:11px}
+.shot img{display:block;width:100%;height:auto}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 0}
+.feat div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--sh)}
+.feat .fi{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;background:var(--pri-l);color:var(--pri);margin:0 0 10px}.feat .fi svg{width:18px;height:18px}
+.feat b{display:block;font-size:14px;margin:0 0 3px}.feat span{font-size:12.8px;color:var(--mut)}
+.hs{margin:34px 0 0}.hs>h3{font-size:19px;margin:0 0 4px}.hs>p{margin:0 0 16px;color:var(--mut)}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.how div{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 16px 16px 60px}
+.how i{position:absolute;left:16px;top:16px;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;font-style:normal;font-weight:700;display:grid;place-items:center;font-size:13px}
+.how b{display:block;font-size:14px}.how span{font-size:12.8px;color:var(--mut)}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ex{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;color:var(--ink);transition:transform .2s,box-shadow .2s}
+.ex:hover{transform:translateY(-3px);box-shadow:var(--sh2);text-decoration:none}
+.ex .im{aspect-ratio:16/10;overflow:hidden;background:#0B1222;border-bottom:1px solid var(--line)}.ex img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .4s}.ex:hover img{transform:scale(1.03)}
+.ex .bd{padding:12px 14px 14px}.ex .tg{display:flex;gap:6px;margin:0 0 6px}.ex .tg span{font-size:11px;font-weight:650;color:var(--ink2);background:var(--sf2);border:1px solid var(--line);border-radius:6px;padding:1px 7px}
+.ex b{display:block;font-size:14px}.ex .go2{display:flex;gap:6px;align-items:center;font-size:12.5px;color:var(--pri);font-weight:600;margin-top:6px}.ex .go2 svg{width:14px;height:14px}
+.hfoot{margin:40px -30px 0;background:#0B1222;color:#94A3B8;font-size:12.5px;padding:24px 30px 30px}.hfoot .w{display:grid;grid-template-columns:1fr auto;gap:20px}.hfoot p{margin:0 0 6px}.hfoot b,.hfoot a{color:#fff}
+/* ---------- modal / toast ---------- */
+.modal{position:fixed;inset:0;z-index:60;background:rgba(11,18,34,.55);backdrop-filter:blur(3px);display:grid;place-items:center;padding:20px}.modal[hidden]{display:none}
+.modal .box{background:#fff;border-radius:16px;max-width:620px;width:100%;max-height:85vh;overflow:auto;padding:24px 26px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.modal h3{margin:0 0 10px;font-size:18px}.modal p{margin:0 0 10px;color:var(--ink2);font-size:13.5px}.modal .x{float:right;border:0;background:var(--sf2);width:32px;height:32px;border-radius:8px;color:var(--mut)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(30px);opacity:0;background:var(--ink);color:#fff;border-radius:10px;padding:10px 16px;font-size:13.5px;transition:.25s;pointer-events:none;z-index:70;box-shadow:var(--sh2)}
 .toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
-.err{color:#B3261E;font-size:12.5px;margin-top:4px}
-@media (max-width:1020px){.main{grid-template-columns:1fr}.pv{position:static}.frame{height:640px}.intro .w{grid-template-columns:1fr}.how3{grid-template-columns:1fr}}
-@media (max-width:560px){.row,.row3{grid-template-columns:1fr}.top .pill{display:none}.intro h2{font-size:24px}}
+/* ---------- responsive ---------- */
+@media (max-width:1280px){.panes{grid-template-columns:minmax(400px,520px) minmax(0,1fr)}.feat{grid-template-columns:1fr 1fr}}
+@media (max-width:1100px){.app{height:auto;min-height:100vh}.panes{position:static;grid-template-columns:minmax(0,1fr)}.pform{border-right:0}.pscroll{overflow:visible}
+ .actions{position:sticky;bottom:0;z-index:5}.ppv{height:720px}.home{position:static;overflow:visible}.view{min-height:0}.work{min-height:100vh}
+ .hero{grid-template-columns:1fr;padding:34px 28px}.shot{transform:none}.gal,.how{grid-template-columns:1fr 1fr}}
+@media (max-width:820px){.app{grid-template-columns:minmax(0,1fr)}.side{position:sticky;top:0;z-index:30;border-right:0;min-width:0}.brand{padding:12px 16px}.nav{padding:0 8px 10px;overflow-x:auto}
+ .nav ol{display:flex;gap:4px}.nav .sep{display:none}.st{padding:6px 10px 6px 6px;white-space:nowrap}.st small{display:none}.st[aria-current=step]::before{display:none}
+ .est,.sfoot .lnk{display:none}.sfoot{position:absolute;right:12px;top:14px;border:0;padding:0}.bar{display:none}.side{position:relative}
+ .pscroll{padding:20px 18px}.actions{padding:10px 18px}.home{padding:16px 16px 0}.hfoot{margin:30px -16px 0;padding:20px 16px 26px}.hfoot .w{grid-template-columns:1fr}
+ .hero h1{font-size:30px}.feat,.gal,.how,.cmp{grid-template-columns:1fr}.ppv{height:640px;padding:14px}}
+@media (max-width:560px){.tbl{overflow-x:auto}.tbl table{min-width:420px}.row,.row3,.opts.c2,.opts.c3{grid-template-columns:1fr}.brand small{display:none}}
 </style>
 </head>
 <body>
-<header class="top">
-  <span class="mk" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.2 5.3L20 9l-4.4 3.8L17 19l-5-3-5 3 1.4-6.2L4 9l5.8-.7z"/></svg></span>
-  <h1>Cowork Event App Studio<small data-t="sub"></small></h1>
-  <span class="sp"></span>
-  <span class="pill" id="pill"></span>
-  <div class="lg" role="group" aria-label="Idioma / Language"><button type="button" data-ui="es">ES</button><button type="button" data-ui="en">EN</button></div>
-</header>
-<section class="intro"><div class="w">
-  <div><h2 data-t="h2"></h2><p data-t="hp"></p></div>
-  <div class="how3"><div><b data-t="i1t"></b><span data-t="i1"></span></div><div><b data-t="i2t"></b><span data-t="i2"></span></div><div><b data-t="i3t"></b><span data-t="i3"></span></div></div>
-</div></section>
-<div class="main">
-  <div>
-    <ol class="steps" id="steps"></ol>
-    <form class="card" id="form" autocomplete="off" onsubmit="return false"></form>
-  </div>
-  <aside class="pv" aria-labelledby="pv-h">
-    <div class="pvbar"><h3 id="pv-h" data-t="pvT"></h3>
-      <div class="seg" role="group"><button type="button" data-dev="d" aria-pressed="true" data-t="desk"></button><button type="button" data-dev="m" aria-pressed="false" data-t="mob"></button></div>
-      <button type="button" class="btn s" id="pvdl"><svg viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg><span data-t="pvDl"></span></button>
+<div class="app">
+<aside class="side" aria-label="Cowork App Event Builder">
+  <div class="brand"><span class="mk" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 8h12M6 12h8M6 16h10"/></svg></span><div><b>Cowork App Event Builder</b><small data-t="sub"></small></div></div>
+  <nav class="nav" aria-label="Steps"><ol id="steps"></ol></nav>
+  <div class="est" id="est" aria-live="polite"></div>
+  <div class="sfoot"><div class="lg" role="group" aria-label="Idioma / Language"><button type="button" data-ui="es">ES</button><button type="button" data-ui="en">EN</button></div><span class="sp"></span><button type="button" class="lnk" id="reset" data-t="reset"></button></div>
+</aside>
+<main class="work">
+  <header class="bar"><div class="crumb" id="crumb"></div><span class="sp"></span><span class="saved" id="saved"></span>
+    <button type="button" class="btn s" id="pvdl"><svg viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg><span data-t="pvDl"></span></button>
+    <button type="button" class="btn" id="topdl"><svg viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5 9 5 9-5zM3 8v8l9 5 9-5V8M12 13v8"/></svg><span data-t="exp"></span></button></header>
+  <div class="view">
+    <div class="home" id="home"></div>
+    <div class="panes" id="panes">
+      <section class="pform"><div class="pscroll" id="pscroll"><form id="form" autocomplete="off" onsubmit="return false"></form><p class="mini" id="mini"></p></div><div class="actions" id="actions"></div></section>
+      <section class="ppv" aria-labelledby="pv-h">
+        <div class="pvbar"><div><b id="pv-h" data-t="pvT"></b><small data-t="pvS"></small></div>
+          <div class="seg" role="group"><button type="button" data-dev="d" aria-pressed="true"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><span data-t="desk"></span></button><button type="button" data-dev="m" aria-pressed="false"><svg class="i" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg><span data-t="mob"></span></button></div></div>
+        <div class="win" id="win"><div class="chrome"><i></i><i></i><i></i><span class="url"><svg class="i" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg><span id="url"></span></span></div>
+          <div class="frame" id="frame"><div class="scr" id="scr"><iframe id="pvf" title="Preview"></iframe></div><div class="ld" id="ld"></div></div></div>
+        <p class="pvnote" data-t="pvN"></p>
+      </section>
     </div>
-    <div class="frame" id="frame"><div class="scr" id="scr"><iframe id="pvf" title="Preview"></iframe></div><div class="ld" id="ld"></div></div>
-    <p class="pvnote" data-t="pvN"></p>
-  </aside>
+  </div>
+</main>
 </div>
-<footer class="legal"><div class="w" id="legal"></div></footer>
+<div class="modal" id="legalM" hidden role="dialog" aria-modal="true" aria-labelledby="legal-h"><div class="box"><button type="button" class="x" id="legalX" aria-label="Close">✕</button><h3 id="legal-h" data-t="legalT"></h3><div id="legalB"></div></div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script>const KIT=/*__KIT__*/null;</script>
+<script>const KIT=/*__KIT__*/null;const EX=/*__EX__*/null;</script>
 <script>
 (function(){
 'use strict';
@@ -120,106 +230,149 @@ function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){retur
 var FBL='https://www.linkedin.com/in/fernando-berdugo/';
 var LANGS={en:'English',es:'Español',it:'Italiano',fr:'Français',de:'Deutsch',pt:'Português'};
 var RESERVED=['home','agenda','recap','lab','challenge','usecases','qa','people','download','how','status','stats','main','hdr','ftr','modal','sections','toast','mbox','mbody'];
+var EXAMPLES=[{id:'madrid',url:'https://aka.ms/agentathon-cowork-madrid',name:'Agentathon Cowork',tags:{es:['Hackathon','Madrid','Reto + jurado'],en:['Hackathon','Madrid','Challenge + jury']}},{id:'milano',url:'https://aka.ms/hackathon-cowork-milano',name:'Copilot Cowork in Action',tags:{es:['Hackathon','Milán','IT · EN'],en:['Hackathon','Milan','IT · EN']}},{id:'ventas',url:'https://aka.ms/ventas-servicio-ia-madrid',name:'Ventas y Servicio en la era de la IA',tags:{es:['Evento de cliente','Madrid','Vídeos'],en:['Customer event','Madrid','Videos']}}];
 
-/* ---------------- Studio UI strings ---------------- */
+/* ---------------- UI strings ---------------- */
 var S={
-es:{sub:'Crea la app de tu evento con Copilot Cowork',h2:'La app de tu hackathon o evento, con el estilo de las apps de Madrid, Milán y Ventas',hp:'Responde unas preguntas, mira en directo cómo quedará y descarga una skill personalizada. Súbela a Copilot Cowork y Cowork construirá la app a partir de tu deck, tu transcripción y tus vídeos.',
-i1t:'1 · Responde',i1:'Tipo de evento, marca, fuentes, transcripción y secciones.',i2t:'2 · Revisa',i2:'Vista previa real en escritorio y móvil, y coste orientativo en créditos.',i3t:'3 · Descarga',i3:'Una skill (.zip) lista para subir a Cowork › Plugins › Subir.',
-pvT:'Vista previa (maqueta)',desk:'Escritorio',mob:'Móvil',pvDl:'Maqueta HTML',pvN:'Maqueta con textos de ejemplo: Cowork la llenará con el contenido real del deck y de la transcripción. La estructura y el estilo serán los mismos.',rendering:'Actualizando vista previa…',
-pill:function(a,b){return 'Coste estimado <b>≈ '+a+'–'+b+'</b> créditos'},
-st:['Evento','Marca y portada','Fuentes y vídeos','Transcripción','Secciones','Coste','Descargar'],
-next:'Siguiente',prev:'Atrás',
+es:{sub:'para Copilot Cowork',estK:'Coste estimado · Cowork',estTeam:'Con un equipo humano',estLess:'menos',reset:'Empezar de cero',resetQ:'¿Borrar todas las respuestas y empezar de cero?',saved:'Borrador guardado',exp:'Exportar skill',pvDl:'Maqueta HTML',
+crumb:'Builder',stepOf:function(a,b){return 'Paso '+a+' de '+b},
+pvT:'Vista previa en directo',pvS:'Así se verá la app de tu evento',desk:'Escritorio',mob:'Móvil',pvN:'Maqueta con textos de ejemplo: Cowork la llenará con el contenido real del deck y de la transcripción. La estructura y el estilo serán los mismos.',rendering:'Actualizando…',
+st:['Inicio','Evento','Marca y portada','Fuentes y vídeos','Transcripción','Contenido','Coste','Descargar'],stIcon:['home','cal','brush','doc','mic','layers','coin','pkg'],sep:'Configura tu app',
+next:'Continuar',prev:'Atrás',startCta:'Crear mi app',seeEx:'Ver ejemplos',finish:'Descargar skill',
+homeK:'Nuevo',homeKt:'Para hackathons y eventos con Copilot Cowork',homeH:'La app interactiva de tu evento, <em>creada por Cowork</em>',homeP:'Responde unas preguntas, mira en directo cómo queda y descarga una skill personalizada. Cowork construye la app con tu deck, tu transcripción y tus vídeos: un solo archivo HTML que los asistentes abren en el móvil.',
+homeM:['Sin código','Todo en tu navegador','Gratis'],
+feat:[['spark','Mismo estilo, tu marca','Estructura probada en eventos reales, con tu logo, tu color y tu portada.'],['coin','Coste claro antes de empezar','Créditos estimados y lo que costaría con un equipo humano.'],['mic','Lo que se dijo en la sala','Con la transcripción, cada sección muestra los highlights de cada ponente.'],['play','Vídeos y demos','Vídeos con ventana emergente y descripción en su sección.']],
+howH:'Cómo funciona',howS:'Tres pasos y tu app está en marcha.',howI:[['Responde','Tipo de evento, marca, fuentes, transcripción y contenido. Unos 10 minutos.'],['Revisa','Vista previa real en escritorio y móvil, y el coste estimado.'],['Descarga y sube a Cowork','Un .zip que subes en Cowork › Plugins › Subir. Cowork hace el resto.']],
+exH:'Apps creadas con esta plantilla',exS:'Inspírate con apps reales hechas con Copilot Cowork.',exOpen:'Abrir app',
 e_h:'El evento',e_l:'Lo básico. Todo se puede completar o corregir después en Cowork.',type:'Tipo de evento',
-types:{hackathon:['Hackathon','Reto por equipos, pitch y jurado'],workshop:['Taller','Hands-on guiado'],briefing:['Briefing cliente / partner','Visión, soluciones y casos'],enablement:['Formación interna','Enablement de equipos'],keynote:['Keynote / conferencia','Ponencias y anuncios'],other:['Otro','Estructura libre']},
-name:'Nombre del evento',nameP:'p. ej. Agentathon Cowork Madrid',short:'Nombre corto (cabecera)',shortP:'p. ej. Agentathon Madrid',tagline:'Lema',taglineP:'Una frase que resuma el día',date:'Fecha',start:'Inicio',end:'Fin',place:'Lugar',placeP:'p. ej. Microsoft La Finca, Madrid · o «Online (Teams)»',organizer:'Organiza',organizerP:'Empresa o equipo organizador',contact:'Email de contacto',audience:'Público',audienceP:'p. ej. 120 personas de ventas y operaciones',
+types:{hackathon:['Hackathon','Reto por equipos, pitch y jurado'],workshop:['Taller','Hands-on guiado'],briefing:['Evento de cliente / partner','Visión, soluciones y casos'],enablement:['Formación interna','Enablement de equipos'],keynote:['Keynote / conferencia','Ponencias y anuncios'],other:['Otro','Estructura libre']},
+typeIcon:{hackathon:'trophy',workshop:'tool',briefing:'brief',enablement:'cap',keynote:'mic',other:'grid'},
+gEv:'Datos del evento',gWhen:'Cuándo y dónde',gLang:'Idiomas',
+name:'Nombre del evento',nameP:'p. ej. Hackathon de IA 2027',short:'Nombre corto (cabecera)',shortP:'p. ej. Hackathon IA',tagline:'Lema',taglineP:'Una frase que resuma el día',date:'Fecha',start:'Inicio',end:'Fin',place:'Lugar',placeP:'p. ej. Auditorio central, Madrid · o «Online (Teams)»',organizer:'Organiza',organizerP:'Empresa o equipo organizador',contact:'Email de contacto',audience:'Público',audienceP:'p. ej. 120 personas de ventas y operaciones',
 langs:'Idiomas de la app',deflang:'Idioma principal',langsN:'Cada idioma extra suma coste (traducción completa con la misma estructura).',
-b_h:'Marca y portada',b_l:'La estructura y el estilo son siempre los de las apps de referencia. Aquí eliges logo, color y portada.',
-ms:'¿El organizador es Microsoft o tiene permiso escrito de Microsoft para usar su marca?',msY:['Sí','Se muestra el logo de Microsoft (como Madrid y Milán)'],msN:['No','Se muestra tu logo o el nombre del evento'],
+b_h:'Marca y portada',b_l:'La estructura y el estilo son siempre los de la plantilla. Aquí eliges logo, color y portada.',
+ms:'¿El organizador es Microsoft o tiene permiso escrito de Microsoft para usar su marca?',msY:['Sí','Se muestra el logo de Microsoft'],msN:['No','Se muestra tu logo o el nombre del evento'],
 msNote:'El logo de Microsoft solo puede usarse si el organizador es Microsoft o cuenta con su consentimiento por escrito.',
-logo:'Logo de tu empresa o evento',logoN:'PNG o SVG con fondo transparente, horizontal. Aparece en la cabecera, en la portada y en el pie.',brandName:'Nombre de marca (si no hay logo)',
-style:'Color',styles:{'ms-event':['Azul evento','El de Madrid, Milán y Ventas'],copilot:['Copilot','Morado Copilot Glow'],cobrand:['Tu color','Color de acento propio']},accent:'Color de acento',accentN:'Se oscurece automáticamente si hace falta para que se lea bien (WCAG AA).',
-cover:'Portada',coverD:['La de siempre','El mosaico de personas de Madrid y Ventas'],coverU:['Subir la mía','1 foto (portada a sangre) o 3–9 (mosaico)'],coverF:'Imágenes de portada',
+logo:'Logo de tu empresa o evento',logoN:'PNG o SVG horizontal con fondo transparente. Aparece en la cabecera, la portada y el pie.',logoPh:'Arrastra o elige un archivo',brandName:'Nombre de marca (si no hay logo)',
+style:'Color',styles:{'ms-event':['Azul evento','Azul marino con brillo cian'],copilot:['Copilot','Morado con brillo'],cobrand:['Tu color','Color de acento propio']},styleIcon:{'ms-event':'drop','copilot':'spark','cobrand':'brush'},accent:'Color de acento',accentN:'Se oscurece automáticamente si hace falta para que se lea bien (WCAG AA).',
+cover:'Portada',coverD:['Predeterminada','Mosaico de personas y tecnología'],coverU:['Subir la mía','1 foto (a sangre) o 3–9 (mosaico)'],coverF:'Imágenes de portada',
 upload:'Subir',remove:'Quitar',
-s_h:'Fuentes y vídeos',s_l:'Cowork lee el deck completo (texto, notas e imágenes) y, con Work IQ, la invitación, correos y chats del evento.',
-deck:'Deck del evento',deckL:['Tengo un enlace','SharePoint u OneDrive'],deckC:['Lo subiré en el chat','Adjúntalo al pedirle la app a Cowork'],deckU:'Enlace al deck',deckUP:'https://…sharepoint.com/…',
-slides:'Tamaño del deck',slidesO:{s:'Hasta 20 diapositivas',m:'21–40',l:'Más de 40'},docs:'Otros documentos (opcional, uno por línea)',docsP:'Enlaces a agenda, guía del reto, casos de uso…',
-speakers:'Ponentes (uno por línea: Nombre — Cargo — Empresa)',speakersP:'Ana García — Directora de Innovación — Contoso\nLuis Pérez — Cloud Solution Architect — Microsoft',
+s_h:'Fuentes y vídeos',s_l:'Cowork lee el deck completo (texto, notas e imágenes) y, con Work IQ, la invitación, los correos y los chats del evento.',
+gDeck:'Deck y documentos',gSpk:'Ponentes',gVid:'Vídeos',
+deck:'Deck del evento',deckL:['Tengo un enlace','SharePoint u OneDrive'],deckC:['Lo subiré en el chat','Lo adjuntas al pedirle la app a Cowork'],deckU:'Enlace al deck',deckUP:'https://…sharepoint.com/…',
+slides:'Tamaño del deck',slidesO:{s:'Hasta 20 diapositivas',m:'21–40',l:'Más de 40'},docs:'Otros documentos (opcional, uno por línea)',docsP:'Enlaces a la agenda, la guía del reto, casos de uso…',
+speakers:'Ponentes (uno por línea: Nombre — Cargo — Empresa)',speakersP:'Ana García — Directora de Innovación — Contoso\nLuis Pérez — Cloud Solution Architect — Fabrikam',
 workiq:'Usar Work IQ para completar el contexto',workiqN:'Invitación, Teams, correos y chats del evento; cargos y fotos de los ponentes.',anon:'Anonimizar nombres de clientes',anonN:'Recomendado: «una aseguradora», «un retailer»…',
-videos:'Vídeos de demo',vNone:['Sin vídeos',''],vCw:['Pocos (hasta 6)','En el deck o en OneDrive: se hace en Cowork'],vGh:['Muchos o en mi ordenador','Esta parte se hace con GitHub Copilot'],vCount:'¿Cuántos vídeos?',
+videos:'Vídeos de demo',vNone:['Sin vídeos','Solo el contenido del deck'],vCw:['Pocos (hasta 6)','En el deck o en OneDrive: se hace en Cowork'],vGh:['Muchos o en mi ordenador','Esta parte se hace con GitHub Copilot'],vCount:'¿Cuántos vídeos?',
 vGhN:'<b>Los vídeos se añaden desde GitHub Copilot.</b> Cowork no puede subir muchos vídeos ni archivos grandes del ordenador. Cowork construirá la app sin ellos y te dará un prompt listo para pegar en GitHub Copilot (app o CLI), que los recorta, los añade a su sección con su ventana emergente y su descripción, y vuelve a generar la app.',
 vCwN:'Cowork recorta cada vídeo (≤ 90 s), crea su póster y lo coloca en su sección con ventana emergente y descripción. Pocos y no muy pesados: el HTML final debe quedar por debajo de 25 MB.',
 t_h:'Transcripción',t_l:'Con la transcripción, cada sección muestra los highlights de lo que dijo cada ponente, y la app incluye el resumen y las preguntas del público.',
 tr:'¿Cuándo tendrás la transcripción?',trS:['Antes del evento: automatizar','Doy el enlace de Teams y Cowork actualiza la app sola al acabar'],trH:['Ya la tengo','Enlace o archivo (.vtt, .docx)'],trL:['La añadiré después','Vuelvo a Cowork cuando la tenga'],trN:['Sin transcripción','Solo el contenido del deck'],
-teams:'Enlace de la reunión de Teams',teamsP:'https://teams.microsoft.com/l/meetup-join/…',runAt:'Fin de la reunión',delay:'Actualizar … horas después',tz:'Zona horaria',
-trLink:'Enlace a la transcripción (opcional)',trLinkN:'Si no hay enlace, adjunta el archivo en el chat de Cowork.',
+trIcon:{scheduled:'clock',have:'doc',later:'cal',none:'x'},
+teams:'Enlace de la reunión de Teams',teamsP:'https://teams.microsoft.com/l/meetup-join/…',runAt:'Fin de la reunión',delay:'Horas después',tz:'Zona horaria',
+trLink:'Enlace a la transcripción (opcional)',trLinkN:'Si no hay enlace, adjunta el archivo en el chat de Cowork.',gTrO:'Qué añadir',
 voices:'Highlights de ponentes en cada sección',voicesN:'1–3 por sección: qué dijo cada uno, con cita, puntos clave y preguntas relacionadas.',chatQA:'Incluir las preguntas escritas en el chat de la reunión',
-trSN:'<b>Automático:</b> Cowork crea una tarea programada única a esa hora: lee la transcripción de Teams y añade resumen, highlights por sección y preguntas. Si aún no está, reintenta una hora después y si no, te avisa por correo. Requisitos: transcripción activada en la reunión y acceso a ella (organizador o asistente).',
-x_h:'Secciones y módulos',x_l:'Una sección por capítulo del deck. Cowork las ajustará al deck real.',sections:'Secciones',addSec:'Añadir sección',mods:'Módulos',
+trSN:'<b>Automático:</b> Cowork crea una tarea programada única a esa hora: lee la transcripción de Teams y añade el resumen, los highlights por sección y las preguntas. Si aún no está, reintenta una hora después y, si no, te avisa por correo. Requisitos: transcripción activada en la reunión y acceso a ella (organizador o asistente).',
+x_h:'Contenido y secciones',x_l:'Cuánto texto quieres, qué secciones tendrá y qué módulos incluir. Cowork lo ajustará al deck real.',
+depth:'¿Cuánto texto quieres en la app?',depthO:{deep:['A fondo','Todo explicado con ejemplos y detalle. Para consultar después del evento'],balanced:['Equilibrado','Lo importante de cada diapositiva, con contexto'],light:['Al grano','Mensajes cortos y visuales. Ideal para el móvil']},depthIcon:{deep:'book',balanced:'scale',light:'bolt'},rec:'Recomendado',
+depthN:{deep:'Más bloques por sección (5–8), textos completos y detalle al pulsar. Sube algo el coste.',balanced:'3–5 bloques por sección con textos de longitud media. La opción de las apps de ejemplo.',light:'3 bloques por sección y frases de una línea. Algo más barato.'},
+sections:'Secciones',addSec:'Añadir sección',mods:'Módulos',
 modL:{lab:['Laboratorio de prompts','Construye un prompt paso a paso'],challenge:['Reto + casos de uso + jurado','Formato del pitch, criterios con peso, puntuación'],qa:['Preguntas del público','Desde la transcripción y el chat'],people:['Ponentes','Tarjetas con cargo, foto y LinkedIn'],downloads:['Descargas','La app en HTML y materiales'],how:['Cómo se hizo','Prompts y fuentes usadas con Cowork']},
-c_h:'Coste orientativo',c_l:'Así lo estimará también la skill en Cowork antes de empezar. Allí podrás aceptarlo o acotarlo: quitar o añadir cosas y ver cómo cambia.',
+c_h:'Coste estimado',c_l:'La skill lo estimará igual en Cowork antes de empezar. Allí podrás aceptarlo o acotarlo: quitar o añadir cosas y ver cómo cambia.',
+cCw:'Con Copilot Cowork',cTeam:'Con un equipo humano',cCwT:'≈ 1–3 h de Cowork + tu revisión',cDiff:function(p){return '<b>≈ '+p+'%</b> menos que con un equipo humano'},cDiffS:'Y en horas en lugar de semanas.',
 cNow:'Construir la app ahora',cLater:'Después (el día del evento)',credits:'créditos',min:'Mínimo para una app completa: 1.000 créditos',
+thItem:'Concepto',thCw:'Cowork (créditos)',thTeam:'Equipo (horas)',total:'Total',
+profile:'Perfil del equipo para comparar',profO:{freelance:['Freelance','Tarifas ≈ 40–60 US$/h'],agency:['Agencia','Tarifas ≈ 55–90 US$/h'],consultancy:['Consultora','Tarifas ≈ 85–135 US$/h']},profIcon:{freelance:'user',agency:'users',consultancy:'brief'},
+roles:{pm:'Coordinación',content:'Contenido y redacción',design:'Diseño UX/UI',dev:'Desarrollo web',trans:'Traducción',video:'Edición de vídeo',qa:'QA y accesibilidad'},
+teamTime:function(d,n){return '≈ '+d+' días laborables · '+n+' perfiles'},hours:'h',days:'días',
 cNote:'<b>Es una estimación, no la factura.</b> Depende del modelo, del tamaño del deck y de la transcripción y de lo que realmente se ejecute. Asume el modelo en <b>Auto</b> (recomendado): un modelo premium elegido a mano puede costar hasta el doble. El coste real lo ves con <b>/cost</b> al terminar. 1 crédito ≈ 0,01 US$.',
-cLean:'Para abaratar: empieza con un idioma, menos secciones, los vídeos con GitHub Copilot y los highlights después del evento.',
-cItems:{base:'App base: 1 idioma, hasta 3 secciones, portada, agenda, KPIs, pie, descarga HTML, validación',sec:'Secciones extra',lang:'Idiomas extra',deck:'Deck grande (.pptx)',lab:'Laboratorio de prompts',challenge:'Reto + casos de uso + jurado',qa:'Preguntas del público',people:'Ponentes con Work IQ',downloads:'Descargas',how:'Cómo se hizo',video:'Vídeos en Cowork',tr:'Actualización con la transcripción (resumen + preguntas)',voices:'Highlights de ponentes por sección',auto:'Programar la actualización automática',gh:'Vídeos en GitHub Copilot (no consume créditos de Cowork)'},
-d_h:'Descarga tu skill',d_l:'Un .zip con la skill personalizada de tu evento: tus respuestas, la plantilla de las apps de referencia, el generador, el validador y las guías.',
-dl:'Descargar skill (.zip)',dlBrief:'Solo el brief (.md)',
-go:['En Copilot Cowork: <b>Plugins › Añadir › Subir</b> y elige el .zip (no hace falta descomprimirlo).','Abre un chat nuevo y pega el prompt de abajo (adjunta el deck si no diste enlace).','Cowork te enseña el <b>coste estimado</b>: acéptalo o acótalo (mínimo 1.000 créditos).','Cowork lee el deck y Work IQ, construye la app, la valida y te la entrega en un solo HTML (y la versión para GitHub Pages si la pides).'],
-goV:'Vídeos: cuando Cowork termine, abre GitHub Copilot y pega el prompt que te dará Cowork.',goT:'Transcripción: Cowork programará la actualización automática al final de la reunión.',goL:'Transcripción: cuando la tengas, dile a Cowork «actualiza la app con la transcripción».',
+cTeamN:'El equipo humano es orientativo: horas típicas de coordinación, contenido, diseño, desarrollo, traducción, vídeo y QA para una app equivalente, con tarifas medias de mercado. No incluye crear el deck ni el evento.',
+cLean:'Para abaratar: empieza con un idioma, menos secciones, «Al grano», los vídeos con GitHub Copilot y los highlights después del evento.',
+cItems:{base:'App base: 1 idioma, hasta 3 secciones, portada, agenda, KPIs, pie, descarga HTML, validación',sec:'Secciones extra',lang:'Idiomas extra',deck:'Deck grande (.pptx)',depth:'Nivel de texto',lab:'Laboratorio de prompts',challenge:'Reto + casos de uso + jurado',qa:'Preguntas del público',people:'Ponentes',downloads:'Descargas',how:'Cómo se hizo',video:'Vídeos en Cowork',vgh:'Vídeos con GitHub Copilot',tr:'Actualización con la transcripción (resumen + preguntas)',voices:'Highlights de ponentes por sección',auto:'Programar la actualización automática',gh:'Vídeos en GitHub Copilot (no consume créditos de Cowork)'},
+d_h:'Descarga tu skill',d_l:'Un .zip con la skill personalizada de tu evento: tus respuestas, la plantilla, el generador, el validador y las guías.',
+dl:'Descargar skill (.zip)',dlBrief:'Solo el brief (.md)',dlS:function(n){return n+' archivos · listo para subir a Cowork'},
+go:['En Copilot Cowork: <b>Plugins › Añadir › Subir</b> y elige el .zip (no hace falta descomprimirlo).','Abre un chat nuevo y pega el prompt de abajo (adjunta el deck si no diste enlace).','Cowork te enseña el <b>coste estimado</b> y la comparación con un equipo humano: acéptalo o acótalo (mínimo 1.000 créditos).','Cowork lee el deck y Work IQ, construye la app, la valida y te la entrega en un solo HTML (y la versión para GitHub Pages si la pides).'],
+goH:'Siguientes pasos',goV:'Vídeos: cuando Cowork termine, abre GitHub Copilot y pega el prompt que te dará Cowork.',goT:'Transcripción: Cowork programará la actualización automática al final de la reunión.',goL:'Transcripción: cuando la tengas, dile a Cowork «actualiza la app con la transcripción».',
 kick:'Prompt para empezar',copy:'Copiar',copied:'Copiado',inzip:'Contenido del .zip',need:'Falta el nombre del evento (paso 1).',
 kickTxt:function(sk,n,d){return 'Usa la skill '+sk+' para crear la app del evento «'+n+'». '+(d?'El deck está aquí: '+d+'.':'Te adjunto el deck.')+' Empieza por el coste estimado.'},
-legal1:'Idea y plantilla de',legal2:'(Microsoft). Cowork Event App Studio no es un producto oficial de Microsoft ni está respaldado por Microsoft. Microsoft, Microsoft 365, Copilot, Teams y sus logotipos son marcas comerciales del grupo de empresas Microsoft. No está permitido copiar ni reproducir el formato, el diseño ni los logotipos de Microsoft sin consentimiento previo. Las apps generadas incluyen siempre esta atribución y este aviso en el pie.',legal3:'Todo se procesa en tu navegador: ninguna respuesta, logo ni imagen se envía a ningún servidor.',
+legalT:'Aviso legal',legalS:'Aviso legal',idea:'Idea de',notOff:'No es un producto oficial de Microsoft',
+legal1:'Idea y plantilla de',legal2:'(Microsoft). Cowork App Event Builder no es un producto oficial de Microsoft ni está respaldado por Microsoft. Microsoft, Microsoft 365, Copilot, Teams y sus logotipos son marcas comerciales del grupo de empresas Microsoft. No está permitido copiar ni reproducir el formato, el diseño ni los logotipos de Microsoft sin consentimiento previo. Las apps generadas incluyen siempre esta atribución y este aviso en el pie.',legal3:'Todo se procesa en tu navegador: ninguna respuesta, logo ni imagen se envía a ningún servidor. El borrador se guarda solo en este navegador.',legal4:'Las estimaciones de coste (créditos y equipo humano) son orientativas y no constituyen una oferta ni un compromiso.',
 tooBig:'La imagen es demasiado grande (máx. 8 MB).',sizeOk:'Tamaño del .zip',secMax:'Máximo 10 secciones'},
-en:{sub:'Build your event app with Copilot Cowork',h2:'Your hackathon or event app, in the style of the Madrid, Milan and Ventas apps',hp:'Answer a few questions, watch a live preview and download a personalised skill. Upload it to Copilot Cowork and Cowork builds the app from your deck, your transcript and your videos.',
-i1t:'1 · Answer',i1:'Event type, brand, sources, transcript and sections.',i2t:'2 · Review',i2:'Real preview on desktop and mobile, and an indicative cost in credits.',i3t:'3 · Download',i3:'A skill (.zip) ready to upload in Cowork › Plugins › Upload.',
-pvT:'Preview (mock-up)',desk:'Desktop',mob:'Mobile',pvDl:'Mock-up HTML',pvN:'Mock-up with sample texts: Cowork fills it with the real content of the deck and the transcript. The structure and the style stay the same.',rendering:'Updating preview…',
-pill:function(a,b){return 'Estimated cost <b>≈ '+a+'–'+b+'</b> credits'},
-st:['Event','Brand & cover','Sources & videos','Transcript','Sections','Cost','Download'],
-next:'Next',prev:'Back',
+en:{estK:'Estimated cost · Cowork',estTeam:'With a human team',estLess:'less',sub:'for Copilot Cowork',reset:'Start over',resetQ:'Delete all your answers and start over?',saved:'Draft saved',exp:'Export skill',pvDl:'Mock-up HTML',
+crumb:'Builder',stepOf:function(a,b){return 'Step '+a+' of '+b},
+pvT:'Live preview',pvS:'This is how your event app will look',desk:'Desktop',mob:'Mobile',pvN:'Mock-up with sample texts: Cowork fills it with the real content of the deck and the transcript. The structure and the style stay the same.',rendering:'Updating…',
+st:['Home','Event','Brand & cover','Sources & videos','Transcript','Content','Cost','Download'],stIcon:['home','cal','brush','doc','mic','layers','coin','pkg'],sep:'Set up your app',
+next:'Continue',prev:'Back',startCta:'Create my app',seeEx:'See examples',finish:'Download skill',
+homeK:'New',homeKt:'For hackathons and events with Copilot Cowork',homeH:'Your event\u2019s interactive app, <em>built by Cowork</em>',homeP:'Answer a few questions, watch a live preview and download a personalised skill. Cowork builds the app from your deck, your transcript and your videos: one HTML file attendees open on their phone.',
+homeM:['No code','Runs in your browser','Free'],
+feat:[['spark','Same style, your brand','A structure proven at real events, with your logo, your colour and your cover.'],['coin','Clear cost before you start','Estimated credits, and what a human team would cost.'],['mic','What was said in the room','With the transcript, each section shows every speaker\u2019s highlights.'],['play','Videos and demos','Videos with a pop-up and a description in their section.']],
+howH:'How it works',howS:'Three steps and your app is on its way.',howI:[['Answer','Event type, brand, sources, transcript and content. About 10 minutes.'],['Review','Real preview on desktop and mobile, and the estimated cost.'],['Download and upload to Cowork','A .zip you upload in Cowork › Plugins › Upload. Cowork does the rest.']],
+exH:'Apps built with this template',exS:'Get inspired by real apps made with Copilot Cowork.',exOpen:'Open app',
 e_h:'The event',e_l:'The basics. Everything can be completed or fixed later in Cowork.',type:'Event type',
-types:{hackathon:['Hackathon','Team challenge, pitch and jury'],workshop:['Workshop','Guided hands-on'],briefing:['Customer / partner briefing','Vision, solutions and cases'],enablement:['Internal enablement','Team training'],keynote:['Keynote / conference','Talks and announcements'],other:['Other','Free structure']},
-name:'Event name',nameP:'e.g. Hackathon Cowork Milano',short:'Short name (header)',shortP:'e.g. Hackathon Milano',tagline:'Tagline',taglineP:'One line that sums up the day',date:'Date',start:'Start',end:'End',place:'Venue',placeP:'e.g. Microsoft House, Milan · or “Online (Teams)”',organizer:'Organiser',organizerP:'Organising company or team',contact:'Contact email',audience:'Audience',audienceP:'e.g. 120 people from sales and operations',
+types:{hackathon:['Hackathon','Team challenge, pitch and jury'],workshop:['Workshop','Guided hands-on'],briefing:['Customer / partner event','Vision, solutions and cases'],enablement:['Internal enablement','Team training'],keynote:['Keynote / conference','Talks and announcements'],other:['Other','Free structure']},
+typeIcon:{hackathon:'trophy',workshop:'tool',briefing:'brief',enablement:'cap',keynote:'mic',other:'grid'},
+gEv:'Event details',gWhen:'When and where',gLang:'Languages',
+name:'Event name',nameP:'e.g. AI Hackathon 2027',short:'Short name (header)',shortP:'e.g. AI Hackathon',tagline:'Tagline',taglineP:'One line that sums up the day',date:'Date',start:'Start',end:'End',place:'Venue',placeP:'e.g. Main auditorium, Milan · or “Online (Teams)”',organizer:'Organiser',organizerP:'Organising company or team',contact:'Contact email',audience:'Audience',audienceP:'e.g. 120 people from sales and operations',
 langs:'App languages',deflang:'Main language',langsN:'Each extra language adds cost (full translation, same structure).',
-b_h:'Brand & cover',b_l:'Structure and style are always those of the reference apps. Here you choose the logo, the colour and the cover.',
-ms:'Is the organiser Microsoft, or does it have Microsoft\u2019s written permission to use its brand?',msY:['Yes','The Microsoft logo is shown (like Madrid and Milan)'],msN:['No','Your logo or the event name is shown'],
+b_h:'Brand & cover',b_l:'Structure and style always come from the template. Here you choose the logo, the colour and the cover.',
+ms:'Is the organiser Microsoft, or does it have Microsoft\u2019s written permission to use its brand?',msY:['Yes','The Microsoft logo is shown'],msN:['No','Your logo or the event name is shown'],
 msNote:'The Microsoft logo can only be used when the organiser is Microsoft or has its written consent.',
-logo:'Your company or event logo',logoN:'Horizontal PNG or SVG with a transparent background. Shown in the header, the cover and the footer.',brandName:'Brand name (if there is no logo)',
-style:'Colour',styles:{'ms-event':['Event blue','Madrid, Milan and Ventas'],copilot:['Copilot','Copilot Glow purple'],cobrand:['Your colour','Your own accent colour']},accent:'Accent colour',accentN:'Darkened automatically when needed to stay readable (WCAG AA).',
-cover:'Cover',coverD:['The usual one','The people mosaic of Madrid and Ventas'],coverU:['Upload my own','1 photo (full-bleed) or 3–9 (mosaic)'],coverF:'Cover images',
+logo:'Your company or event logo',logoN:'Horizontal PNG or SVG with a transparent background. Shown in the header, the cover and the footer.',logoPh:'Drop or choose a file',brandName:'Brand name (if there is no logo)',
+style:'Colour',styles:{'ms-event':['Event blue','Navy with a cyan glow'],copilot:['Copilot','Purple with a glow'],cobrand:['Your colour','Your own accent colour']},styleIcon:{'ms-event':'drop','copilot':'spark','cobrand':'brush'},accent:'Accent colour',accentN:'Darkened automatically when needed to stay readable (WCAG AA).',
+cover:'Cover',coverD:['Default','People and technology mosaic'],coverU:['Upload my own','1 photo (full-bleed) or 3–9 (mosaic)'],coverF:'Cover images',
 upload:'Upload',remove:'Remove',
 s_h:'Sources & videos',s_l:'Cowork reads the whole deck (text, notes and images) and, with Work IQ, the event invitation, mails and chats.',
+gDeck:'Deck and documents',gSpk:'Speakers',gVid:'Videos',
 deck:'Event deck',deckL:['I have a link','SharePoint or OneDrive'],deckC:['I\u2019ll upload it in the chat','Attach it when you ask Cowork for the app'],deckU:'Deck link',deckUP:'https://…sharepoint.com/…',
 slides:'Deck size',slidesO:{s:'Up to 20 slides',m:'21–40',l:'More than 40'},docs:'Other documents (optional, one per line)',docsP:'Links to the agenda, challenge guide, use cases…',
-speakers:'Speakers (one per line: Name — Role — Company)',speakersP:'Anna Rossi — Head of Innovation — Contoso\nLuca Bianchi — Cloud Solution Architect — Microsoft',
+speakers:'Speakers (one per line: Name — Role — Company)',speakersP:'Anna Rossi — Head of Innovation — Contoso\nLuca Bianchi — Cloud Solution Architect — Fabrikam',
 workiq:'Use Work IQ to complete the context',workiqN:'Invitation, Teams, mails and chats of the event; speakers\u2019 roles and photos.',anon:'Anonymise customer names',anonN:'Recommended: “an insurer”, “a retailer”…',
-videos:'Demo videos',vNone:['No videos',''],vCw:['A few (up to 6)','In the deck or OneDrive: done in Cowork'],vGh:['Many, or on my computer','This part is done with GitHub Copilot'],vCount:'How many videos?',
+videos:'Demo videos',vNone:['No videos','Deck content only'],vCw:['A few (up to 6)','In the deck or OneDrive: done in Cowork'],vGh:['Many, or on my computer','This part is done with GitHub Copilot'],vCount:'How many videos?',
 vGhN:'<b>The videos are added from GitHub Copilot.</b> Cowork cannot upload many videos or large files from your computer. Cowork builds the app without them and gives you a ready-to-paste prompt for GitHub Copilot (app or CLI), which trims them, adds each one to its section with its pop-up and description, and rebuilds the app.',
 vCwN:'Cowork trims each video (≤ 90 s), creates its poster and places it in its section with a pop-up and description. Keep them few and light: the final HTML must stay under 25 MB.',
 t_h:'Transcript',t_l:'With the transcript, each section shows the highlights of what each speaker said, and the app adds the recap and the audience questions.',
 tr:'When will you have the transcript?',trS:['Before the event: automate','I give the Teams link and Cowork updates the app on its own'],trH:['I already have it','Link or file (.vtt, .docx)'],trL:['I\u2019ll add it later','I come back to Cowork when I have it'],trN:['No transcript','Deck content only'],
-teams:'Teams meeting link',teamsP:'https://teams.microsoft.com/l/meetup-join/…',runAt:'Meeting end',delay:'Update … hours later',tz:'Time zone',
-trLink:'Transcript link (optional)',trLinkN:'If there is no link, attach the file in the Cowork chat.',
+trIcon:{scheduled:'clock',have:'doc',later:'cal',none:'x'},
+teams:'Teams meeting link',teamsP:'https://teams.microsoft.com/l/meetup-join/…',runAt:'Meeting end',delay:'Hours later',tz:'Time zone',
+trLink:'Transcript link (optional)',trLinkN:'If there is no link, attach the file in the Cowork chat.',gTrO:'What to add',
 voices:'Speaker highlights in every section',voicesN:'1–3 per section: what each person said, with a quote, key points and related questions.',chatQA:'Include the questions written in the meeting chat',
 trSN:'<b>Automatic:</b> Cowork creates a one-time scheduled task at that time: it reads the Teams transcript and adds the recap, the highlights per section and the questions. If it is not ready yet, it retries an hour later and otherwise emails you. Requirements: transcription on in the meeting, and access to it (organiser or attendee).',
-x_h:'Sections & modules',x_l:'One section per chapter of the deck. Cowork adjusts them to the real deck.',sections:'Sections',addSec:'Add section',mods:'Modules',
+x_h:'Content & sections',x_l:'How much text you want, which sections it has and which modules to include. Cowork adjusts it to the real deck.',
+depth:'How much text do you want in the app?',depthO:{deep:['In depth','Everything explained with examples and detail. For reading after the event'],balanced:['Balanced','What matters on each slide, with context'],light:['At a glance','Short, visual messages. Ideal on a phone']},depthIcon:{deep:'book',balanced:'scale',light:'bolt'},rec:'Recommended',
+depthN:{deep:'More blocks per section (5–8), full texts and detail on tap. Costs a little more.',balanced:'3–5 blocks per section with medium-length texts. What the example apps use.',light:'3 blocks per section and one-line sentences. A little cheaper.'},
+sections:'Sections',addSec:'Add section',mods:'Modules',
 modL:{lab:['Prompt lab','Build a prompt step by step'],challenge:['Challenge + use cases + jury','Pitch format, weighted criteria, scoring'],qa:['Audience Q&A','From the transcript and the chat'],people:['Speakers','Cards with role, photo and LinkedIn'],downloads:['Downloads','The app as HTML and materials'],how:['How it was made','Prompts and sources used with Cowork']},
-c_h:'Indicative cost',c_l:'The skill estimates it the same way in Cowork before starting. There you can accept it or narrow it: remove or add items and see how it changes.',
+c_h:'Estimated cost',c_l:'The skill estimates it the same way in Cowork before starting. There you can accept it or narrow it: remove or add items and see how it changes.',
+cCw:'With Copilot Cowork',cTeam:'With a human team',cCwT:'≈ 1–3 h of Cowork + your review',cDiff:function(p){return '<b>≈ '+p+'%</b> less than with a human team'},cDiffS:'And in hours instead of weeks.',
 cNow:'Build the app now',cLater:'Later (on the event day)',credits:'credits',min:'Minimum for a complete app: 1,000 credits',
+thItem:'Item',thCw:'Cowork (credits)',thTeam:'Team (hours)',total:'Total',
+profile:'Team profile to compare with',profO:{freelance:['Freelance','Rates ≈ US$40–60/h'],agency:['Agency','Rates ≈ US$55–90/h'],consultancy:['Consultancy','Rates ≈ US$85–135/h']},profIcon:{freelance:'user',agency:'users',consultancy:'brief'},
+roles:{pm:'Coordination',content:'Content & copy',design:'UX/UI design',dev:'Web development',trans:'Translation',video:'Video editing',qa:'QA & accessibility'},
+teamTime:function(d,n){return '≈ '+d+' working days · '+n+' roles'},hours:'h',days:'days',
 cNote:'<b>This is an estimate, not the bill.</b> It depends on the model, the size of the deck and the transcript, and what actually runs. It assumes the model on <b>Auto</b> (recommended): a premium model picked by hand can cost up to twice as much. You see the real cost with <b>/cost</b> at the end. 1 credit ≈ US$0.01.',
-cLean:'To make it cheaper: start with one language, fewer sections, videos with GitHub Copilot and the highlights after the event.',
-cItems:{base:'Base app: 1 language, up to 3 sections, cover, agenda, KPIs, footer, HTML download, validation',sec:'Extra sections',lang:'Extra languages',deck:'Large deck (.pptx)',lab:'Prompt lab',challenge:'Challenge + use cases + jury',qa:'Audience Q&A',people:'Speakers with Work IQ',downloads:'Downloads',how:'How it was made',video:'Videos in Cowork',tr:'Transcript update (recap + questions)',voices:'Speaker highlights per section',auto:'Schedule the automatic update',gh:'Videos in GitHub Copilot (no Cowork credits)'},
-d_h:'Download your skill',d_l:'A .zip with your event\u2019s personalised skill: your answers, the template of the reference apps, the builder, the validator and the guides.',
-dl:'Download skill (.zip)',dlBrief:'Brief only (.md)',
-go:['In Copilot Cowork: <b>Plugins › Add › Upload</b> and pick the .zip (no need to unzip it).','Open a new chat and paste the prompt below (attach the deck if you gave no link).','Cowork shows the <b>estimated cost</b>: accept it or narrow it (minimum 1,000 credits).','Cowork reads the deck and Work IQ, builds the app, validates it and delivers it as one HTML file (and the GitHub Pages version if you ask).'],
-goV:'Videos: when Cowork is done, open GitHub Copilot and paste the prompt Cowork gives you.',goT:'Transcript: Cowork schedules the automatic update at the end of the meeting.',goL:'Transcript: when you have it, tell Cowork “update the app with the transcript”.',
+cTeamN:'The human team is indicative: typical hours of coordination, content, design, development, translation, video and QA for an equivalent app, at average market rates. It does not include creating the deck or the event.',
+cLean:'To make it cheaper: start with one language, fewer sections, “At a glance”, videos with GitHub Copilot and the highlights after the event.',
+cItems:{base:'Base app: 1 language, up to 3 sections, cover, agenda, KPIs, footer, HTML download, validation',sec:'Extra sections',lang:'Extra languages',deck:'Large deck (.pptx)',depth:'Amount of text',lab:'Prompt lab',challenge:'Challenge + use cases + jury',qa:'Audience Q&A',people:'Speakers',downloads:'Downloads',how:'How it was made',video:'Videos in Cowork',vgh:'Videos with GitHub Copilot',tr:'Transcript update (recap + questions)',voices:'Speaker highlights per section',auto:'Schedule the automatic update',gh:'Videos in GitHub Copilot (no Cowork credits)'},
+d_h:'Download your skill',d_l:'A .zip with your event\u2019s personalised skill: your answers, the template, the builder, the validator and the guides.',
+dl:'Download skill (.zip)',dlBrief:'Brief only (.md)',dlS:function(n){return n+' files · ready to upload to Cowork'},
+go:['In Copilot Cowork: <b>Plugins › Add › Upload</b> and pick the .zip (no need to unzip it).','Open a new chat and paste the prompt below (attach the deck if you gave no link).','Cowork shows the <b>estimated cost</b> and the comparison with a human team: accept it or narrow it (minimum 1,000 credits).','Cowork reads the deck and Work IQ, builds the app, validates it and delivers it as one HTML file (and the GitHub Pages version if you ask).'],
+goH:'Next steps',goV:'Videos: when Cowork is done, open GitHub Copilot and paste the prompt Cowork gives you.',goT:'Transcript: Cowork schedules the automatic update at the end of the meeting.',goL:'Transcript: when you have it, tell Cowork “update the app with the transcript”.',
 kick:'Prompt to start',copy:'Copy',copied:'Copied',inzip:'What is in the .zip',need:'The event name is missing (step 1).',
 kickTxt:function(sk,n,d){return 'Use the '+sk+' skill to build the app for the event “'+n+'”. '+(d?'The deck is here: '+d+'.':'The deck is attached.')+' Start with the cost estimate.'},
-legal1:'Idea and template by',legal2:'(Microsoft). Cowork Event App Studio is not an official Microsoft product and is not endorsed by Microsoft. Microsoft, Microsoft 365, Copilot, Teams and their logos are trademarks of the Microsoft group of companies. The format, the design and the Microsoft logos may not be copied or reproduced without prior consent. The generated apps always carry this attribution and notice in their footer.',legal3:'Everything runs in your browser: no answer, logo or image is sent to any server.',
+legalT:'Legal notice',legalS:'Legal notice',idea:'Idea by',notOff:'Not an official Microsoft product',
+legal1:'Idea and template by',legal2:'(Microsoft). Cowork App Event Builder is not an official Microsoft product and is not endorsed by Microsoft. Microsoft, Microsoft 365, Copilot, Teams and their logos are trademarks of the Microsoft group of companies. The format, the design and the Microsoft logos may not be copied or reproduced without prior consent. The generated apps always carry this attribution and notice in their footer.',legal3:'Everything runs in your browser: no answer, logo or image is sent to any server. The draft is only saved in this browser.',legal4:'Cost estimates (credits and human team) are indicative and are not an offer or a commitment.',
 tooBig:'The image is too large (max 8 MB).',sizeOk:'Size of the .zip',secMax:'Up to 10 sections'}
 };
 var UI=(navigator.language||'es').slice(0,2)==='es'?'es':'en';
 try{var q=/[?&]lang=(es|en)/.exec(location.search);if(q)UI=q[1];}catch(e){}
 function t(k){return S[UI][k]}
-
+var NSTEP=8;
+var IC={home:'<path d="M3 11l9-7 9 7v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/>',cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',brush:'<path d="M14 4l6 6-8.5 8.5a3 3 0 01-4.2 0l-1.8-1.8a3 3 0 010-4.2z"/><path d="M4 20c1-3 2-4 4-4"/>',doc:'<path d="M14 3H6a1 1 0 00-1 1v16a1 1 0 001 1h12a1 1 0 001-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/>',mic:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/>',layers:'<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>',coin:'<circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v2M12 16v2"/>',pkg:'<path d="M21 8l-9-5-9 5 9 5 9-5zM3 8v8l9 5 9-5V8M12 13v8"/>',check:'<path d="M5 12l5 5 9-10"/>',
+trophy:'<path d="M8 4h8v5a4 4 0 01-8 0zM8 6H4a3 3 0 003 4M16 6h4a3 3 0 01-3 4M12 13v4M8 21h8M9 17h6"/>',tool:'<path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/>',brief:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 011-1h4a1 1 0 011 1v2M3 13h18"/>',cap:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>',grid:'<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>',
+drop:'<path d="M12 3s6 6.5 6 11a6 6 0 01-12 0c0-4.5 6-11 6-11z"/>',spark:'<path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',x:'<path d="M6 6l12 12M18 6L6 18"/>',book:'<path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2z"/><path d="M4 21V5M9 7h6"/>',scale:'<path d="M12 4v16M5 8h14M5 8l-3 6a3 3 0 006 0zM19 8l-3 6a3 3 0 006 0zM8 20h8"/>',bolt:'<path d="M13 3L5 14h6l-1 7 8-11h-6z"/>',
+user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/>',users:'<circle cx="9" cy="8" r="3.5"/><path d="M2 20a7 7 0 0114 0M16 4.5a3.5 3.5 0 010 7M18 14a6 6 0 014 6"/>',play:'<circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/>',info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.5"/>',warn:'<path d="M12 3l10 18H2z"/><path d="M12 10v4M12 17v.5"/>',ext:'<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"/>',up:'<path d="M12 20V9m0 0l-4 4m4-4l4 4M5 4h14"/>',dl:'<path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/>',cp:'<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 00-1-1H5a1 1 0 00-1 1v10a1 1 0 001 1h3"/>',
+arr:'<path d="M5 12h14M13 6l6 6-6 6"/>',arrl:'<path d="M19 12H5M11 6l-6 6 6 6"/>',trash:'<path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/>',upc:'<path d="M12 19V5M6 11l6-6 6 6"/>',lock:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/>',leaf:'<path d="M5 19c0-9 5-14 15-14 0 10-5 15-14 15M5 19l7-7"/>',shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>',save:'<path d="M3 17l6-6 4 4 8-8M14 7h7v7"/>'};
+function ic(k,cls){return '<svg class="i'+(cls?' '+cls:'')+'" viewBox="0 0 24 24" aria-hidden="true">'+(IC[k]||'')+'</svg>'}
 /* ---------------- Event type defaults ---------------- */
 var TYPES={
  hackathon:{sec:{es:['Bienvenida y contexto','Copilot Cowork en acción','Casos de uso','Buenas prácticas'],en:['Welcome and context','Copilot Cowork in action','Use cases','Best practices']},mods:{lab:1,challenge:1,qa:1,people:1,downloads:1,how:1},time:['09:00','17:00']},
@@ -234,7 +387,7 @@ var TYPES={
 var A={type:'hackathon',name:'',short:'',tagline:'',date:'',start:'09:00',end:'17:00',place:'',organizer:'',contact:'',audience:'',langs:[UI],deflang:UI,
  ms:'no',logo:null,brandName:'',style:'ms-event',accent:'#0F6CBD',coverMode:'default',covers:[],
  deckMode:'link',deck:'',slides:'m',docs:'',speakers:'',workiq:true,anon:true,videos:'none',videoCount:3,
- tr:'scheduled',teams:'',runAt:'',delay:2,tz:'',trLink:'',voices:true,chatQA:true,
+ depth:'balanced',profile:'agency',tr:'scheduled',teams:'',runAt:'',delay:2,tz:'',trLink:'',voices:true,chatQA:true,
  sections:TYPES.hackathon.sec[UI].slice(),mods:Object.assign({},TYPES.hackathon.mods)};
 try{A.tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
 var STEP=0;
@@ -255,8 +408,8 @@ function shortDate(lang){if(!A.date)return '';try{return new Date(A.date+'T12:00
 
 /* ---------------- Sample / skeleton texts (content languages) ---------------- */
 var P={
-es:{sample:'Texto de ejemplo',ev:'Nombre del evento',tag:'El lema del evento en una frase',place:'Lugar del evento',org:'Organiza',ctaA:'Ver la agenda',ctaS:'Empezar',
- welcome:'Bienvenida',brk:'Pausa café',lunch:'Comida',close:'Cierre y próximos pasos',work:'Trabajo por equipos',pitch:'Pitches',award:'Fallo del jurado y premios',
+es:{sample:'Texto de ejemplo',more:'Y una segunda frase con contexto, un ejemplo concreto y por qué importa para tu equipo.',ev:'Nombre del evento',tag:'El lema del evento en una frase',place:'Lugar del evento',org:'Organiza',ctaA:'Ver la agenda',ctaS:'Empezar',
+ welcome:'Bienvenida',brk:'Pausa café',lunch:'Comida',close:'Cierre y próximos pasos',work:'Trabajo por equipos',pitchA:'Pitches',award:'Fallo del jurado y premios',
  kSec:function(i){return 'Sección '+i},intro:'Una frase con la idea principal de esta sección.',
  card:['Idea clave','Lo que cambia','El resultado'],cardT:'Un mensaje breve del deck, en menos de 25 palabras.',
  flipF:['Mito','Antes','Concepto'],flipB:'La realidad, contada en una frase clara.',flipL:'Realidad',
@@ -286,10 +439,10 @@ es:{sample:'Texto de ejemplo',ev:'Nombre del evento',tag:'El lema del evento en 
  dl:['Funciona sin conexión','Todo el contenido en un solo archivo','Se puede compartir por correo o Teams'],
  howK:'Detrás de esta app',howT:'Cómo se hizo',howI:'Una conversación con Copilot Cowork, el deck del evento y esta skill. Sin escribir código.',howP:'1 · La petición',
  src:{deck:['Deck del evento','Mensajes e imágenes'],inv:['Invitación','Fecha, hora y lugar'],chat:['Chats y correos','Ponentes y logística'],tr:['Transcripción','Resumen y highlights'],vid:['Vídeos','Demos de cada sección']},
- timeC:'≈ 1–2 h',timeM:'≈ 3 días',timeN:'Estimación manual: leer el deck, escribir en varios idiomas, preparar imágenes y vídeos, y maquetar.',
+ timeC:'≈ 1–2 h',timeM:'≈ 3 días',timeN:'Estimación con un equipo humano (coordinación, contenido, diseño, desarrollo, traducción, vídeo y QA): leer el deck, escribir en varios idiomas, preparar imágenes y vídeos, y maquetar.',
  agK:function(d){return d||'Agenda'}},
-en:{sample:'Sample text',ev:'Event name',tag:'The event tagline in one sentence',place:'Event venue',org:'Organised by',ctaA:'See the agenda',ctaS:'Get started',
- welcome:'Welcome',brk:'Coffee break',lunch:'Lunch',close:'Wrap-up and next steps',work:'Team work',pitch:'Pitches',award:'Jury decision and awards',
+en:{sample:'Sample text',more:'And a second sentence with context, a concrete example and why it matters for your team.',ev:'Event name',tag:'The event tagline in one sentence',place:'Event venue',org:'Organised by',ctaA:'See the agenda',ctaS:'Get started',
+ welcome:'Welcome',brk:'Coffee break',lunch:'Lunch',close:'Wrap-up and next steps',work:'Team work',pitchA:'Pitches',award:'Jury decision and awards',
  kSec:function(i){return 'Section '+i},intro:'One sentence with the main idea of this section.',
  card:['Key idea','What changes','The result'],cardT:'A short message from the deck, under 25 words.',
  flipF:['Myth','Before','Concept'],flipB:'The reality, told in one clear sentence.',flipL:'Reality',
@@ -319,7 +472,7 @@ en:{sample:'Sample text',ev:'Event name',tag:'The event tagline in one sentence'
  dl:['Works offline','All the content in one file','Share it by mail or Teams'],
  howK:'Behind this app',howT:'How it was made',howI:'A conversation with Copilot Cowork, the event deck and this skill. No hand-written code.',howP:'1 · The request',
  src:{deck:['Event deck','Messages and images'],inv:['Invitation','Date, time and venue'],chat:['Chats and mails','Speakers and logistics'],tr:['Transcript','Recap and highlights'],vid:['Videos','Demos for each section']},
- timeC:'≈ 1–2 h',timeM:'≈ 3 days',timeN:'Manual estimate: reading the deck, writing in several languages, preparing images and videos, and layout.',
+ timeC:'≈ 1–2 h',timeM:'≈ 3 days',timeN:'Estimate with a human team (coordination, content, design, development, translation, video and QA): reading the deck, writing in several languages, preparing images and videos, and layout.',
  agK:function(d){return d||'Agenda'}}
 };
 
@@ -350,15 +503,15 @@ function buildContent(lang,mode){
  var nS=ids.length,fixed=15+15+(dur>=240?(dur>=420?60:30):0)+(hack?Math.min(150,dur*0.3)+30:0),per=Math.max(15,(dur-fixed)/Math.max(1,nS));
  slot(15,p.welcome,'talk',ids[0],[spk[0].id]);
  ids.forEach(function(id,i){slot(per,A.sections[i]||p.kSec(i+1),'talk',id,[spk[i%spk.length].id]);if(dur>=240&&i===Math.floor((nS-1)/2)){slot(dur>=420?60:30,dur>=420?p.lunch:p.brk,'break')}});
- if(hack){slot(Math.round(Math.min(150,dur*0.3)*0.6),p.work,'work');slot(Math.round(Math.min(150,dur*0.3)*0.4),p.pitch,'pitch');slot(30,p.award,'award')}
+ if(hack){slot(Math.round(Math.min(150,dur*0.3)*0.6),p.work,'work');slot(Math.round(Math.min(150,dur*0.3)*0.4),p.pitchA,'pitch');slot(30,p.award,'award')}
  cur=Math.max(cur,t1-15);slot(15,p.close,'talk');
  c.agenda={kicker:p.agK(dateText(lang)),items:items};
  if(Z)c.agenda.items.forEach(function(x){x.title=x.section?x.title:x.title});
  if(A.tr!=='none')c.recap={pending:true};
  /* sections */
- c.sections=ids.map(function(id,i){var cy=CYCLE[i%CYCLE.length],bi=0;
+ c.sections=ids.map(function(id,i){var nb={deep:5,balanced:4,light:3}[A.depth]||4,cy=CYCLE[i%5].concat(CYCLE[(i+1)%5]).slice(0,nb),bi=0;
   var s={id:id,nav:(A.sections[i]||p.kSec(i+1)).slice(0,22),kicker:p.kSec(i+1)+(items.filter(function(x){return x.section===id&&x.kind==='talk'})[1]?' · '+items.filter(function(x){return x.section===id})[1].start:''),title:A.sections[i]||p.kSec(i+1),intro:F(p.intro),people:[spk[i%spk.length].id]};
-  s.blocks=cy.map(function(ty){bi++;var b=block(ty,p,F,i);b.id=id+'-b'+bi;return b});
+  s.blocks=cy.map(function(ty){bi++;var b=block(ty,p,F,i);b.id=id+'-b'+bi;return b});if(!Z)dens(s,p);
   return s});
  /* voices: preview shows how the speaker highlights will look */
  c.voices=[];
@@ -374,7 +527,7 @@ function buildContent(lang,mode){
  if(A.mods.people){c.people={kicker:p.peopleK,title:p.peopleT,groups:[{id:'speakers',title:p.spkG}],items:spk.map(function(x,i){var o={id:x.id,name:x.name,role:x.role||(Z?'TO FILL: role':''),org:x.org||'',group:'speakers',color:i%5};var si=i%Math.max(1,ids.length);if(ids[si]){o.section=ids[si];o.topic=A.sections[si]}return o})}}
  if(A.mods.downloads){c.downloads={app:{bullets:p.dl.slice()},items:[]}}
  if(A.mods.how){var src=[{icon:'doc',title:p.src.deck[0],text:p.src.deck[1]}];if(A.workiq){src.push({icon:'calendar',title:p.src.inv[0],text:p.src.inv[1]},{icon:'chat',title:p.src.chat[0],text:p.src.chat[1]})}if(A.videos!=='none')src.push({icon:'play',title:p.src.vid[0],text:p.src.vid[1]});if(A.tr!=='none')src.push({icon:'mic',title:p.src.tr[0],text:p.src.tr[1]});
-  c.how={kicker:p.howK,title:p.howT,intro:p.howI,prompts:[{title:p.howP,text:S[UI].kickTxt(skillName(),A.name||p.ev,A.deckMode==='link'?(A.deck?'…':''):'')}],sources:src,time:{cowork:p.timeC,manual:p.timeM,note:F(p.timeN)}}}
+  c.how={kicker:p.howK,title:p.howT,intro:p.howI,prompts:[{title:p.howP,text:S[UI].kickTxt(skillName(),A.name||p.ev,A.deckMode==='link'?(A.deck?'…':''):'')}],sources:src,time:{cowork:p.timeC,manual:'≈ '+team().days+' '+(lang==='es'?'días · equipo de ':'days · team of ')+team().roles,note:F(p.timeN)}}}
  c.footer={organizer:A.organizer?p.org+' '+A.organizer:'',contact:A.contact||''};
  return c;
 }
@@ -427,107 +580,180 @@ function renderApp(){
 }
 var pvT=null,pvBusy=false;
 function preview(now){clearTimeout(pvT);$('#ld').textContent=t('rendering');pvT=setTimeout(function(){var f=$('#pvf');var y=0;try{y=f.contentWindow.scrollY}catch(e){}f.srcdoc=renderApp();f.onload=function(){$('#ld').textContent='';try{if(y)f.contentWindow.scrollTo(0,y)}catch(e){}}},now?0:650)}
+function dens(s,p){var d=A.depth;if(d==='balanced')return;var K={text:1,back:1,detail:1,explain:1};
+ function cut(x){var w=String(x).split(/\s+/);return w.length>7?w.slice(0,7).join(' ')+'…':x}
+ function f(x){return d==='deep'?x+' '+p.more:cut(x)}
+ function walk(o){if(Array.isArray(o)){o.forEach(walk);return}if(o&&typeof o==='object')Object.keys(o).forEach(function(k){var v=o[k];if(typeof v==='string'&&K[k])o[k]=f(v);else if(v&&typeof v==='object')walk(v)})}
+ if(d==='deep')s.intro+=' '+p.more;else s.intro=cut(s.intro);walk(s.blocks)}
+
 var DEV='d';
-function fit(){var fr=$('#frame'),sc=$('#scr'),f=$('#pvf');var W=fr.clientWidth-24,H=fr.clientHeight-24;fr.classList.toggle('mob',DEV==='m');
- var w,h,k,bw=0;if(DEV==='m'){w=390;h=780;bw=20;k=Math.min(1,H/(h+bw),W/(w+bw))}else{w=1366;k=Math.min(1,W/w);h=Math.round(H/k)}
- f.style.width=w+'px';f.style.height=h+'px';sc.style.transform='scale('+k+')';sc.style.left=Math.round(12+(W-(w+bw)*k)/2)+'px';}
+function fit(){var fr=$('#frame'),sc=$('#scr'),f=$('#pvf'),win=$('#win');if(!fr)return;var W=fr.clientWidth,H=fr.clientHeight;if(W<=0||H<=0)return;win.classList.toggle('mob',DEV==='m');
+ var w,h,k,bw=0,top=0,left=0;if(DEV==='m'){w=390;h=800;bw=20;k=Math.min(1,(H-28)/(h+bw),(W-28)/(w+bw));left=(W-(w+bw)*k)/2;top=(H-(h+bw)*k)/2}else{w=1366;k=Math.min(1,W/w);h=Math.ceil(H/k);left=Math.max(0,(W-w*k)/2)}
+ f.style.width=w+'px';f.style.height=h+'px';sc.style.transform='scale('+k+')';sc.style.left=Math.round(left)+'px';sc.style.top=Math.round(top)+'px'}
 
 /* ---------------- Cost model (same as references/cost-estimate.md) ---------------- */
-function cost(){var L=S[UI].cItems,now=[],later=[];function add(arr,k,c,n){arr.push({id:k,label:L[k]+(n?' · '+n:''),credits:c})}
- add(now,'base',1000);var xs=Math.max(0,A.sections.length-3);if(xs)add(now,'sec',xs*120,'×'+xs);var xl=A.langs.length-1;if(xl>0)add(now,'lang',xl*200,'×'+xl);
- if(A.slides==='m')add(now,'deck',150,'21–40');if(A.slides==='l')add(now,'deck',300,'>40');
- if(A.mods.lab)add(now,'lab',150);if(A.mods.challenge&&A.type==='hackathon')add(now,'challenge',250);if(A.mods.qa)add(now,'qa',100);if(A.mods.people&&A.workiq)add(now,'people',150);if(A.mods.downloads)add(now,'downloads',50);if(A.mods.how)add(now,'how',50);
- if(A.videos==='cowork'){var n=Math.max(1,Math.min(12,+A.videoCount||1));add(now,'video',n*60,'×'+n)}
- if(A.tr!=='none'){var tgt=A.tr==='have'?now:later;add(tgt,'tr',400);if(A.voices)add(tgt,'voices',200);if(A.tr==='scheduled')add(now,'auto',100)}
+var RATES={pm:85,content:65,design:80,dev:90,trans:55,video:70,qa:60},PROF={freelance:0.7,agency:1,consultancy:1.4},ROLES=['pm','content','design','dev','trans','video','qa'];
+function vidN(){return Math.max(1,Math.min(A.videos==='cowork'?6:30,+A.videoCount||1))}
+function hsum(h){return ROLES.reduce(function(a,r){return a+(h[r]||0)},0)}
+function cost(){var L=S[UI].cItems,now=[],later=[],ns=A.sections.length;function add(arr,k,c,n,h){arr.push({id:k,label:L[k]+(n?' · '+n:''),credits:c,h:h||{}})}
+ add(now,'base',1000,'',{pm:10,content:16,design:20,dev:32,qa:8});
+ var xs=Math.max(0,ns-3);if(xs)add(now,'sec',xs*120,'×'+xs,{content:3*xs,design:2*xs,dev:3*xs,qa:xs});
+ var xl=A.langs.length-1;if(xl>0)add(now,'lang',xl*200,'×'+xl,{trans:(4+1.5*ns)*xl,qa:2*xl});
+ if(A.slides==='m')add(now,'deck',150,'21–40',{content:4});if(A.slides==='l')add(now,'deck',300,'>40',{content:8});
+ if(A.mods.lab)add(now,'lab',150,'',{content:2,design:3,dev:8,qa:1});
+ if(A.mods.challenge&&A.type==='hackathon')add(now,'challenge',250,'',{content:4,design:4,dev:12,qa:2});
+ if(A.mods.qa)add(now,'qa',100,'',{content:4,dev:3});
+ if(A.mods.people)add(now,'people',A.workiq?150:0,A.workiq?'Work IQ':'',{content:5,design:2,dev:1});
+ if(A.mods.downloads)add(now,'downloads',50,'',{dev:3});if(A.mods.how)add(now,'how',50,'',{content:2,dev:2});
+ if(A.videos==='cowork'){var n=vidN();add(now,'video',n*60,'×'+n,{video:1.5*n,dev:0.5*n})}
+ if(A.videos==='github-copilot'){var m=vidN();add(now,'gh',0,'×'+m,{video:1.5*m,dev:0.5*m})}
+ if(A.tr!=='none'){var tgt=A.tr==='have'?now:later;add(tgt,'tr',400,'',{content:8,dev:2});if(A.voices)add(tgt,'voices',200,'',{content:1.5*ns,dev:1});if(A.tr==='scheduled')add(now,'auto',100,'',{pm:2})}
+ if(A.depth==='deep'||A.depth==='light'){var all=now.concat(later),ct=all.reduce(function(a,x){return a+(x.h.content||0)},0),dz=all.reduce(function(a,x){return a+(x.h.design||0)},0);
+  add(now,'depth',A.depth==='deep'?80*ns:-40*ns,S[UI].depthO[A.depth][0],A.depth==='deep'?{content:ct*0.4,design:dz*0.15}:{content:-ct*0.2})}
  var tn=Math.max(1000,now.reduce(function(a,x){return a+x.credits},0)),tl=later.reduce(function(a,x){return a+x.credits},0);
  return {now:now,later:later,total:tn,lo:r50(tn*0.85)<1000?1000:r50(tn*0.85),hi:r50(tn*1.3),laterTotal:tl,laterLo:r50(tl*0.85),laterHi:r50(tl*1.3),gh:A.videos==='github-copilot'}}
-function pill(){var c=cost();$('#pill').innerHTML=S[UI].pill(fmt(c.lo),fmt(c.hi))}
+function team(c){c=c||cost();var hr={},mult=PROF[A.profile]||1;ROLES.forEach(function(r){hr[r]=0});c.now.concat(c.later).forEach(function(x){ROLES.forEach(function(r){hr[r]+=x.h[r]||0})});
+ ROLES.forEach(function(r){hr[r]=Math.max(0,Math.round(hr[r]*2)/2)});
+ var hours=Math.round(hsum(hr)),usd=ROLES.reduce(function(a,r){return a+hr[r]*RATES[r]*mult},0),roles=ROLES.filter(function(r){return hr[r]>0}).length,
+  days=Math.ceil(hours/(Math.min(4,roles)*6))+2,cw=(c.total+c.laterTotal)/100,save=Math.min(99,Math.floor((1-cw/usd)*100));
+ return {hours:hours,byRole:hr,usd:Math.round(usd/100)*100,lo:Math.round(usd*0.8/100)*100,hi:Math.round(usd*1.2/100)*100,days:days,roles:roles,profile:A.profile,cwUSD:cw,save:save}}
+function usd(n){return 'US$ '+fmt(Math.round(n))}
+function est(){var c=cost(),tm=team(c),s=S[UI];$('#est').innerHTML='<small>'+s.estK+'</small><b>≈ '+fmt(c.lo)+'–'+fmt(c.hi)+'</b><span>'+s.credits+' · ≈ '+usd(c.lo/100)+'–'+fmt(Math.round(c.hi/100))+' · Auto</span><hr><small>'+s.estTeam+'</small><b class="t">≈ '+usd(tm.lo)+'–'+fmt(tm.hi)+'</b><span>'+s.teamTime(tm.days,tm.roles)+'</span><span class="sv">'+ic('save')+' ≈ '+tm.save+'% '+s.estLess+'</span>'}
+var pill=est;
 
 /* ---------------- Wizard ---------------- */
-function radio(name,val,opts){return '<div class="opts">'+opts.map(function(o){return '<label class="opt"><input type="radio" name="'+name+'" value="'+esc(o[0])+'"'+(String(val)===String(o[0])?' checked':'')+'><b>'+esc(o[1][0])+'</b>'+(o[1][1]?'<span>'+esc(o[1][1])+'</span>':'')+'</label>'}).join('')+'</div>'}
+function radio(name,val,opts,icons,cls,rec){return '<div class="opts'+(cls?' '+cls:'')+'" role="radiogroup">'+opts.map(function(o){return '<label class="opt"><input type="radio" name="'+name+'" value="'+esc(o[0])+'"'+(String(val)===String(o[0])?' checked':'')+'>'+(icons&&icons[o[0]]?'<span class="oi">'+ic(icons[o[0]])+'</span>':'')+'<span class="ot"><b>'+esc(o[1][0])+(rec===o[0]?' <em class="rec">'+esc(t('rec'))+'</em>':'')+'</b>'+(o[1][1]?'<span>'+esc(o[1][1])+'</span>':'')+'</span></label>'}).join('')+'</div>'}
 function inp(k,type,ph,extra){return '<input type="'+(type||'text')+'" id="f-'+k+'" data-k="'+k+'" value="'+esc(A[k])+'"'+(ph?' placeholder="'+esc(ph)+'"':'')+(extra||'')+'>'}
 function fld(k,label,html,small){return '<div class="f"><label for="f-'+k+'">'+esc(label)+'</label>'+html+(small?'<small>'+small+'</small>':'')+'</div>'}
-function chk(k,label,small,val){return '<label class="chk"><input type="checkbox" data-k="'+k+'"'+(val?' checked':'')+'><span>'+esc(label)+(small?'<small>'+esc(small)+'</small>':'')+'</span></label>'}
-var ICO={dl:'<svg viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg>',up:'<svg viewBox="0 0 24 24"><path d="M12 20V9m0 0l-4 4m4-4l4 4M5 4h14"/></svg>',cp:'<svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 00-1-1H5a1 1 0 00-1 1v10a1 1 0 001 1h3"/></svg>'};
+function lb(label,html,small){return '<div class="f"><span class="lb">'+esc(label)+'</span>'+html+(small?'<small>'+small+'</small>':'')+'</div>'}
+function sw(attr,label,small,val){return '<label class="sw"><input type="checkbox" '+attr+(val?' checked':'')+'><span class="tr"></span><span class="tx">'+esc(label)+(small?'<small>'+esc(small)+'</small>':'')+'</span></label>'}
+function grp(title,html){return '<div class="grp">'+(title?'<h4>'+esc(title)+'</h4>':'')+html+'</div>'}
+function note(html,cls){return '<div class="note'+(cls?' '+cls:'')+'">'+ic(cls==='i'?'info':cls==='ok'?'check':'warn')+'<div>'+html+'</div></div>'}
+function hd(title,lead,badge){return '<div class="hd"><span class="k">'+ic(S[UI].stIcon[STEP])+esc(t('stepOf')(STEP,NSTEP-1))+'</span><h2>'+esc(title)+(badge?' <span class="badge">'+badge+'</span>':'')+'</h2><p>'+esc(lead)+'</p></div>'}
+function upl(id,multi,accept,imgs,rmKey,ph,logo){return '<div class="up"><label class="btn s">'+ic('up')+esc(t('upload'))+'<input type="file" class="sr" accept="'+accept+'"'+(multi?' multiple':'')+' id="'+id+'"></label>'+(imgs.length?'<span class="th">'+imgs.map(function(u){return '<img'+(logo?' class="lo"':'')+' src="'+u+'" alt="">'}).join('')+'</span><button type="button" class="btn g" data-rm="'+rmKey+'">'+ic('trash')+esc(t('remove'))+'</button>':'<span class="ph">'+esc(ph)+'</span>')+'</div>'}
+function pairs(o){return Object.keys(o).map(function(k){return [k,o[k]]})}
 function stepHTML(){var s=S[UI],h='';
- if(STEP===0){h='<h3>'+s.e_h+'</h3><p class="lead">'+s.e_l+'</p><div class="f"><span class="lb">'+s.type+'</span>'+radio('type',A.type,Object.keys(s.types).map(function(k){return [k,s.types[k]]}))+'</div>'+
-  fld('name',s.name,inp('name','text',s.nameP,' maxlength="90"'))+'<div class="row">'+fld('short',s.short,inp('short','text',s.shortP,' maxlength="32"'))+fld('organizer',s.organizer,inp('organizer','text',s.organizerP,' maxlength="80"'))+'</div>'+
-  fld('tagline',s.tagline,inp('tagline','text',s.taglineP,' maxlength="120"'))+'<div class="row3">'+fld('date',s.date,inp('date','date'))+fld('start',s.start,inp('start','time'))+fld('end',s.end,inp('end','time'))+'</div>'+
-  fld('place',s.place,inp('place','text',s.placeP,' maxlength="90"'))+'<div class="row">'+fld('audience',s.audience,inp('audience','text',s.audienceP,' maxlength="120"'))+fld('contact',s.contact,inp('contact','email','name@company.com'))+'</div>'+
-  '<div class="f"><span class="lb">'+s.langs+'</span><div class="chips">'+Object.keys(LANGS).map(function(l){return '<label><input type="checkbox" data-lang="'+l+'"'+(A.langs.indexOf(l)>-1?' checked':'')+'>'+LANGS[l]+'</label>'}).join('')+'</div><small>'+s.langsN+'</small></div>'+
-  fld('deflang',s.deflang,'<select id="f-deflang" data-k="deflang">'+A.langs.map(function(l){return '<option value="'+l+'"'+(l===A.deflang?' selected':'')+'>'+LANGS[l]+'</option>'}).join('')+'</select>')}
- if(STEP===1){h='<h3>'+s.b_h+'</h3><p class="lead">'+s.b_l+'</p><div class="f"><span class="lb">'+s.ms+'</span>'+radio('ms',A.ms,[['yes',s.msY],['no',s.msN]])+'<small>'+s.msNote+'</small></div>'+
-  '<div class="f"><span class="lb">'+s.logo+'</span><div class="up"><label class="btn s">'+ICO.up+s.upload+'<input type="file" accept="image/png,image/jpeg,image/svg+xml,image/webp" id="up-logo" hidden></label><span class="th">'+(A.logo?'<img class="lo" src="'+A.logo.url+'" alt="logo">':'')+'</span>'+(A.logo?'<button type="button" class="btn g" data-rm="logo">'+s.remove+'</button>':'')+'</div><small>'+s.logoN+'</small><div class="err" id="err-logo"></div></div>'+
-  (A.logo?'':fld('brandName',s.brandName,inp('brandName','text',A.organizer||'',' maxlength="40"')))+
-  '<div class="f"><span class="lb">'+s.style+'</span>'+radio('style',A.style,Object.keys(s.styles).map(function(k){return [k,s.styles[k]]}))+'</div>'+
-  (A.style==='cobrand'?fld('accent',s.accent,'<input type="color" id="f-accent" data-k="accent" value="'+esc(A.accent)+'" style="width:64px;height:38px;border:1px solid #CBD2DE;border-radius:8px;padding:2px">',s.accentN):'')+
-  '<div class="f"><span class="lb">'+s.cover+'</span>'+radio('coverMode',A.coverMode,[['default',s.coverD],['upload',s.coverU]])+'</div>'+
-  (A.coverMode==='upload'?'<div class="f"><span class="lb">'+s.coverF+'</span><div class="up"><label class="btn s">'+ICO.up+s.upload+'<input type="file" accept="image/png,image/jpeg,image/webp" multiple id="up-cover" hidden></label><span class="th">'+A.covers.map(function(c){return '<img src="'+c.url+'" alt="">'}).join('')+'</span>'+(A.covers.length?'<button type="button" class="btn g" data-rm="covers">'+s.remove+'</button>':'')+'</div><div class="err" id="err-cover"></div></div>':'')}
- if(STEP===2){h='<h3>'+s.s_h+'</h3><p class="lead">'+s.s_l+'</p><div class="f"><span class="lb">'+s.deck+'</span>'+radio('deckMode',A.deckMode,[['link',s.deckL],['chat',s.deckC]])+'</div>'+
-  (A.deckMode==='link'?fld('deck',s.deckU,inp('deck','url',s.deckUP)):'')+
-  '<div class="f"><span class="lb">'+s.slides+'</span>'+radio('slides',A.slides,Object.keys(s.slidesO).map(function(k){return [k,[s.slidesO[k],'']]}))+'</div>'+
-  '<div class="f"><label for="f-docs">'+s.docs+'</label><textarea id="f-docs" data-k="docs" placeholder="'+esc(s.docsP)+'">'+esc(A.docs)+'</textarea></div>'+
-  '<div class="f"><label for="f-speakers">'+s.speakers+'</label><textarea id="f-speakers" data-k="speakers" placeholder="'+esc(s.speakersP)+'">'+esc(A.speakers)+'</textarea></div>'+
-  chk('workiq',s.workiq,s.workiqN,A.workiq)+chk('anon',s.anon,s.anonN,A.anon)+
-  '<div class="f" style="margin-top:12px"><span class="lb">'+s.videos+'</span>'+radio('videos',A.videos,[['none',s.vNone],['cowork',s.vCw],['github-copilot',s.vGh]])+'</div>'+
-  (A.videos==='cowork'?fld('videoCount',s.vCount,inp('videoCount','number','',' min="1" max="6" style="width:90px"'))+'<div class="note i">'+s.vCwN+'</div>':'')+
-  (A.videos==='github-copilot'?'<div class="note">'+s.vGhN+'</div>':'')}
- if(STEP===3){h='<h3>'+s.t_h+'</h3><p class="lead">'+s.t_l+'</p><div class="f"><span class="lb">'+s.tr+'</span>'+radio('tr',A.tr,[['scheduled',s.trS],['have',s.trH],['later',s.trL],['none',s.trN]])+'</div>'+
-  (A.tr==='scheduled'?fld('teams',s.teams,inp('teams','url',s.teamsP))+'<div class="row3">'+fld('runAt',s.runAt,inp('runAt','datetime-local'))+fld('delay',s.delay,inp('delay','number','',' min="1" max="48"'))+fld('tz',s.tz,inp('tz','text'))+'</div><div class="note i">'+s.trSN+'</div>':'')+
-  (A.tr==='have'?fld('trLink',s.trLink,inp('trLink','url','https://…'),esc(s.trLinkN)):'')+
-  (A.tr!=='none'?chk('voices',s.voices,s.voicesN,A.voices)+chk('chatQA',s.chatQA,'',A.chatQA):'')}
- if(STEP===4){h='<h3>'+s.x_h+'</h3><p class="lead">'+s.x_l+'</p><div class="f"><span class="lb">'+s.sections+'</span><ol class="secl">'+A.sections.map(function(x,i){return '<li><i>'+(i+1)+'</i><input type="text" data-sec="'+i+'" value="'+esc(x)+'" maxlength="60" aria-label="'+esc(s.sections+' '+(i+1))+'"><button type="button" data-mv="'+i+'" title="↑" aria-label="↑">↑</button><button type="button" data-del="'+i+'" title="×" aria-label="'+esc(s.remove)+'">×</button></li>'}).join('')+'</ol>'+
-  (A.sections.length<10?'<button type="button" class="btn s" id="addsec">+ '+s.addSec+'</button>':'<small>'+s.secMax+'</small>')+'</div>'+
-  '<div class="f"><span class="lb">'+s.mods+'</span>'+Object.keys(s.modL).filter(function(k){return k!=='challenge'||A.type==='hackathon'}).map(function(k){return '<label class="chk"><input type="checkbox" data-mod="'+k+'"'+(A.mods[k]?' checked':'')+'><span>'+esc(s.modL[k][0])+'<small>'+esc(s.modL[k][1])+'</small></span></label>'}).join('')+'</div>'}
- if(STEP===5){var c=cost();h='<h3>'+s.c_h+' <span class="badge">ESTIMATE</span></h3><p class="lead">'+s.c_l+'</p><div class="cost"><div class="h"><div><small>'+s.cNow+'</small><b>≈ '+fmt(c.lo)+'–'+fmt(c.hi)+'</b> <span>'+s.credits+' · ≈ $'+Math.round(c.lo/100)+'–'+Math.round(c.hi/100)+'</span></div><span>Auto</span></div><table>'+
-  c.now.map(function(x){return '<tr><td>'+esc(x.label)+'</td><td>'+(x.id==='base'?'':'+')+fmt(x.credits)+'</td></tr>'}).join('')+'<tr class="min"><td colspan="2">'+s.min+'</td></tr>'+
-  (c.later.length?c.later.map(function(x){return '<tr class="later"><td>'+esc(s.cLater)+' · '+esc(x.label)+'</td><td>≈ '+fmt(x.credits)+'</td></tr>'}).join(''):'')+(c.gh?'<tr class="later"><td>'+esc(s.cItems.gh)+'</td><td>—</td></tr>':'')+'</table></div>'+
-  '<div class="note i">'+s.cNote+'</div><p style="font-size:13px;color:var(--mut)">'+s.cLean+'</p>'}
- if(STEP===6){var k=S[UI].kickTxt(skillName(),A.name||'…',A.deckMode==='link'?A.deck:''),list=zipList().map(function(f){return f.name}).join('\n');
-  h='<h3>'+s.d_h+'</h3><p class="lead">'+s.d_l+'</p>'+(A.name?'':'<div class="note">'+s.need+'</div>')+
-  '<p style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" class="btn lg2" id="dlzip">'+ICO.dl+s.dl+'</button><button type="button" class="btn s" id="dlbrief">'+ICO.dl+s.dlBrief+'</button></p>'+
-  '<ol class="go">'+s.go.map(function(x){return '<li>'+x+'</li>'}).join('')+(A.videos==='github-copilot'?'<li>'+s.goV+'</li>':'')+(A.tr==='scheduled'?'<li>'+s.goT+'</li>':'')+(A.tr==='later'?'<li>'+s.goL+'</li>':'')+'</ol>'+
-  '<div class="f"><label for="kick">'+s.kick+'</label><div class="prompt"><textarea id="kick" readonly>'+esc(k)+'</textarea><button type="button" class="btn s" id="cpk">'+ICO.cp+s.copy+'</button></div></div>'+
-  '<div class="f"><span class="lb">'+s.inzip+' · <code>'+esc(skillName())+'.zip</code></span><div class="files">'+esc(list)+'</div></div>'}
- h+='<div class="nav">'+(STEP?'<button type="button" class="btn s" data-go="'+(STEP-1)+'">← '+s.prev+'</button>':'<span></span>')+(STEP<6?'<button type="button" class="btn" data-go="'+(STEP+1)+'">'+s.next+' →</button>':'<span></span>')+'</div>';
+ if(STEP===1){h=hd(s.e_h,s.e_l)+
+  grp(s.type,radio('type',A.type,pairs(s.types),s.typeIcon))+
+  grp(s.gEv,fld('name',s.name,inp('name','text',s.nameP,' maxlength="90" required'))+'<div class="row">'+fld('short',s.short,inp('short','text',s.shortP,' maxlength="32"'))+fld('organizer',s.organizer,inp('organizer','text',s.organizerP,' maxlength="80"'))+'</div>'+
+   fld('tagline',s.tagline,inp('tagline','text',s.taglineP,' maxlength="120"'))+'<div class="row">'+fld('audience',s.audience,inp('audience','text',s.audienceP,' maxlength="120"'))+fld('contact',s.contact,inp('contact','email','name@company.com'))+'</div>')+
+  grp(s.gWhen,'<div class="row3">'+fld('date',s.date,inp('date','date'))+fld('start',s.start,inp('start','time'))+fld('end',s.end,inp('end','time'))+'</div>'+fld('place',s.place,inp('place','text',s.placeP,' maxlength="90"')))+
+  grp(s.gLang,lb(s.langs,'<div class="chips">'+Object.keys(LANGS).map(function(l){return '<label><input type="checkbox" data-lang="'+l+'"'+(A.langs.indexOf(l)>-1?' checked':'')+'>'+LANGS[l]+'</label>'}).join('')+'</div>',esc(s.langsN))+
+   (A.langs.length>1?fld('deflang',s.deflang,'<select id="f-deflang" data-k="deflang">'+A.langs.map(function(l){return '<option value="'+l+'"'+(l===A.deflang?' selected':'')+'>'+LANGS[l]+'</option>'}).join('')+'</select>'):''))}
+ if(STEP===2){h=hd(s.b_h,s.b_l)+
+  grp(s.ms,radio('ms',A.ms,[['no',s.msN],['yes',s.msY]],{no:'brief',yes:'shield'},'c2')+'<small class="hint">'+esc(s.msNote)+'</small>')+
+  grp(s.logo,'<div class="f">'+upl('up-logo',false,'image/png,image/jpeg,image/svg+xml,image/webp',A.logo?[A.logo.url]:[],'logo',s.logoPh,true)+'<small>'+esc(s.logoN)+'</small><div class="err" id="err-logo"></div></div>'+(A.logo?'':fld('brandName',s.brandName,inp('brandName','text',A.organizer||'',' maxlength="40"'))))+
+  grp(s.style,radio('style',A.style,pairs(s.styles),s.styleIcon,'c3')+(A.style==='cobrand'?'<div class="f" style="margin-top:12px"><label for="f-accent">'+esc(s.accent)+'</label><input type="color" id="f-accent" data-k="accent" value="'+esc(A.accent)+'" style="width:64px;height:38px;border:1px solid var(--line2);border-radius:9px;padding:3px;background:#fff"><small>'+esc(s.accentN)+'</small></div>':''))+
+  grp(s.cover,radio('coverMode',A.coverMode,[['default',s.coverD],['upload',s.coverU]],{'default':'grid',upload:'up'},'c2')+(A.coverMode==='upload'?'<div class="f" style="margin-top:12px"><span class="lb">'+esc(s.coverF)+'</span>'+upl('up-cover',true,'image/png,image/jpeg,image/webp',A.covers.map(function(c){return c.url}),'covers',s.logoPh)+'<div class="err" id="err-cover"></div></div>':''))}
+ if(STEP===3){h=hd(s.s_h,s.s_l)+
+  grp(s.gDeck,lb(s.deck,radio('deckMode',A.deckMode,[['link',s.deckL],['chat',s.deckC]],{link:'ext',chat:'up'},'c2'))+(A.deckMode==='link'?fld('deck',s.deckU,inp('deck','url',s.deckUP)):'')+
+   lb(s.slides,radio('slides',A.slides,Object.keys(s.slidesO).map(function(k){return [k,[s.slidesO[k],'']]}),null,'c3'))+
+   '<div class="f"><label for="f-docs">'+esc(s.docs)+'</label><textarea id="f-docs" data-k="docs" placeholder="'+esc(s.docsP)+'">'+esc(A.docs)+'</textarea></div>')+
+  grp(s.gSpk,'<div class="f"><label for="f-speakers">'+esc(s.speakers)+'</label><textarea id="f-speakers" data-k="speakers" placeholder="'+esc(s.speakersP)+'">'+esc(A.speakers)+'</textarea></div>'+sw('data-k="workiq"',s.workiq,s.workiqN,A.workiq)+sw('data-k="anon"',s.anon,s.anonN,A.anon))+
+  grp(s.gVid,radio('videos',A.videos,[['none',s.vNone],['cowork',s.vCw],['github-copilot',s.vGh]],{none:'x',cowork:'play',"github-copilot":'ext'},'c3')+
+   (A.videos!=='none'?'<div class="f" style="margin-top:12px"><label for="f-videoCount">'+esc(s.vCount)+'</label><input type="number" id="f-videoCount" data-k="videoCount" value="'+vidN()+'" min="1" max="'+(A.videos==='cowork'?6:30)+'" style="width:100px"></div>':'')+
+   (A.videos==='cowork'?note(s.vCwN,'i'):'')+(A.videos==='github-copilot'?note(s.vGhN):''))}
+ if(STEP===4){h=hd(s.t_h,s.t_l)+
+  grp(s.tr,radio('tr',A.tr,[['scheduled',s.trS],['have',s.trH],['later',s.trL],['none',s.trN]],s.trIcon,'c2')+
+   (A.tr==='scheduled'?'<div style="margin-top:14px">'+fld('teams',s.teams,inp('teams','url',s.teamsP))+'<div class="row3">'+fld('runAt',s.runAt,inp('runAt','datetime-local'))+fld('delay',s.delay,inp('delay','number','',' min="1" max="48"'))+fld('tz',s.tz,inp('tz','text'))+'</div>'+note(s.trSN,'i')+'</div>':'')+
+   (A.tr==='have'?'<div style="margin-top:14px">'+fld('trLink',s.trLink,inp('trLink','url','https://…'),esc(s.trLinkN))+'</div>':''))+
+  (A.tr!=='none'?grp(s.gTrO,sw('data-k="voices"',s.voices,s.voicesN,A.voices)+sw('data-k="chatQA"',s.chatQA,'',A.chatQA)):'')}
+ if(STEP===5){h=hd(s.x_h,s.x_l)+
+  grp(s.depth,radio('depth',A.depth,pairs(s.depthO),s.depthIcon,'c3','balanced')+'<small class="hint">'+esc(s.depthN[A.depth])+'</small>')+
+  grp(s.sections,'<ol class="secl">'+A.sections.map(function(x,i){return '<li><i>'+(i+1)+'</i><input type="text" data-sec="'+i+'" value="'+esc(x)+'" maxlength="60" aria-label="'+esc(s.sections+' '+(i+1))+'"><button type="button" data-mv="'+i+'" title="↑" aria-label="↑"'+(i?'':' disabled')+'>'+ic('upc')+'</button><button type="button" data-del="'+i+'" title="'+esc(s.remove)+'" aria-label="'+esc(s.remove)+'">'+ic('trash')+'</button></li>'}).join('')+'</ol>'+
+   (A.sections.length<10?'<button type="button" class="btn s" id="addsec">+ '+esc(s.addSec)+'</button>':'<small class="hint">'+esc(s.secMax)+'</small>'))+
+  grp(s.mods,Object.keys(s.modL).filter(function(k){return k!=='challenge'||A.type==='hackathon'}).map(function(k){return sw('data-mod="'+k+'"',s.modL[k][0],s.modL[k][1],A.mods[k])}).join(''))}
+ if(STEP===6){var c=cost(),tm=team(c),cr=function(x){return x.credits?(x.id==='base'?'':(x.credits>0?'+':'−'))+fmt(Math.abs(x.credits)):'—'},hh=function(x){var v=Math.round(hsum(x.h));return (v>0&&x.id!=='base'?'+':v<0?'−':'')+fmt(Math.abs(v))+' '+s.hours};
+  h=hd(s.c_h,s.c_l,UI==='es'?'ESTIMACIÓN':'ESTIMATE')+
+  '<div class="cmp"><div class="cbox cw"><small>'+ic('spark')+esc(s.cCw)+'</small><b>≈ '+fmt(c.lo)+'–'+fmt(c.hi)+'</b><span>'+esc(s.credits)+' · ≈ '+usd(c.lo/100)+'–'+fmt(Math.round(c.hi/100))+(c.later.length?' + ≈ '+fmt(c.laterLo)+'–'+fmt(c.laterHi)+' '+esc(s.cLater.toLowerCase()):'')+'</span><span>'+esc(s.cCwT)+'</span></div>'+
+  '<div class="cbox"><small>'+ic('users')+esc(s.cTeam)+'</small><b>≈ '+usd(tm.lo)+'–'+fmt(tm.hi)+'</b><span>≈ '+fmt(tm.hours)+' '+s.hours+' · '+esc(s.profO[A.profile][0])+'</span><span>'+esc(s.teamTime(tm.days,tm.roles))+'</span></div></div>'+
+  '<div class="save">'+ic('save')+'<div>'+s.cDiff(tm.save)+'<br><span style="color:#0F5132">'+esc(s.cDiffS)+'</span></div></div>'+
+  '<div class="tbl"><table><thead><tr><th>'+esc(s.thItem)+'</th><th class="n">'+esc(s.thCw)+'</th><th class="n">'+esc(s.thTeam)+'</th></tr></thead><tbody>'+
+  c.now.map(function(x){return '<tr><td>'+esc(x.label)+'</td><td class="n">'+cr(x)+'</td><td class="n">'+hh(x)+'</td></tr>'}).join('')+'<tr class="min"><td colspan="3">'+esc(s.min)+'</td></tr>'+
+  c.later.map(function(x){return '<tr class="later"><td>'+esc(s.cLater)+' · '+esc(x.label)+'</td><td class="n">≈ '+fmt(x.credits)+'</td><td class="n">'+hh(x)+'</td></tr>'}).join('')+
+  '<tr class="tot"><td>'+esc(s.total)+'</td><td class="n">≈ '+fmt(c.lo)+'–'+fmt(c.hi)+(c.later.length?' + '+fmt(c.laterLo)+'–'+fmt(c.laterHi):'')+'</td><td class="n">≈ '+fmt(tm.hours)+' '+s.hours+'</td></tr></tbody></table></div>'+
+  grp(s.profile,radio('profile',A.profile,pairs(s.profO),s.profIcon,'c3')+'<div class="roles" style="margin-top:12px">'+ROLES.filter(function(r){return tm.byRole[r]>0}).map(function(r){return '<span>'+esc(s.roles[r])+' <b>'+fmt(tm.byRole[r])+' '+s.hours+'</b></span>'}).join('')+'</div>')+
+  note(s.cNote,'i')+'<p class="hint" style="margin:0 0 10px">'+esc(s.cTeamN)+'</p><p class="hint" style="margin:0">'+esc(s.cLean)+'</p>'}
+ if(STEP===7){var k=s.kickTxt(skillName(),A.name||'…',A.deckMode==='link'?A.deck:''),zl=zipList(),list=zl.map(function(f){return f.name}).join('\n');
+  h=hd(s.d_h,s.d_l)+(A.name?'':note(esc(s.need)))+
+  '<div class="dlcard"><span class="ic">'+ic('pkg')+'</span><div><b>'+esc(skillName())+'.zip</b><span>'+esc(s.dlS(zl.length))+'</span></div><button type="button" class="btn" id="dlzip">'+ic('dl')+esc(s.dl)+'</button></div>'+
+  grp(s.goH,'<ol class="go">'+s.go.map(function(x){return '<li><span>'+x+'</span></li>'}).join('')+(A.videos==='github-copilot'?'<li><span>'+esc(s.goV)+'</span></li>':'')+(A.tr==='scheduled'?'<li><span>'+esc(s.goT)+'</span></li>':'')+(A.tr==='later'?'<li><span>'+esc(s.goL)+'</span></li>':'')+'</ol>')+
+  grp(s.kick,'<div class="prompt"><textarea id="kick" readonly aria-label="'+esc(s.kick)+'">'+esc(k)+'</textarea><button type="button" class="btn s" id="cpk">'+ic('cp')+esc(s.copy)+'</button></div>')+
+  grp(s.inzip,'<div class="files">'+esc(list)+'</div><p style="margin:12px 0 0"><button type="button" class="btn s" id="dlbrief">'+ic('doc')+esc(s.dlBrief)+'</button></p>')}
  return h}
-function renderSteps(){$('#steps').innerHTML=S[UI].st.map(function(x,i){return '<li><button type="button" data-go="'+i+'"'+(i===STEP?' aria-current="step"':'')+(i<STEP?' class="done"':'')+'><i>'+(i<STEP?'✓':i+1)+'</i>'+esc(x)+'</button></li>'}).join('')}
-function render(){renderSteps();$('#form').innerHTML=stepHTML();pill()}
+function homeHTML(){var s=S[UI],ex=function(id){return (EX&&EX[id])||('img/ex-'+id+'.jpg')};
+ return '<div class="w"><section class="hero"><div><span class="k"><i>'+esc(s.homeK)+'</i>'+esc(s.homeKt)+'</span><h1>'+s.homeH+'</h1><p>'+esc(s.homeP)+'</p><div class="cta"><button type="button" class="btn w lg2" data-go="1">'+esc(s.startCta)+ic('arr')+'</button><a class="btn gh lg2" href="#ex" id="seeex">'+esc(s.seeEx)+'</a></div>'+
+ '<div class="meta">'+s.homeM.map(function(x,i){return '<span>'+ic(['spark','lock','check'][i])+esc(x)+'</span>'}).join('')+'</div></div>'+
+ '<div class="shot" aria-hidden="true"><div class="chrome"><i></i><i></i><i></i><span class="url">'+ic('lock')+'aka.ms/hackathon-cowork-milano</span></div><img src="'+ex('milano')+'" alt=""></div></section>'+
+ '<div class="feat">'+s.feat.map(function(f){return '<div><span class="fi">'+ic(f[0])+'</span><b>'+esc(f[1])+'</b><span>'+esc(f[2])+'</span></div>'}).join('')+'</div>'+
+ '<section class="hs"><h3>'+esc(s.howH)+'</h3><p>'+esc(s.howS)+'</p><div class="how">'+s.howI.map(function(x,i){return '<div><i>'+(i+1)+'</i><b>'+esc(x[0])+'</b><span>'+esc(x[1])+'</span></div>'}).join('')+'</div></section>'+
+ '<section class="hs" id="ex"><h3>'+esc(s.exH)+'</h3><p>'+esc(s.exS)+'</p><div class="gal">'+EXAMPLES.map(function(e){return '<a class="ex" href="'+e.url+'" target="_blank" rel="noopener noreferrer"><div class="im"><img src="'+ex(e.id)+'" alt="'+esc(e.name)+'" loading="lazy"></div><div class="bd"><div class="tg">'+e.tags[UI].map(function(x){return '<span>'+esc(x)+'</span>'}).join('')+'</div><b>'+esc(e.name)+'</b><span class="go2">'+esc(s.exOpen)+' · '+esc(e.url.replace('https://',''))+ic('ext')+'</span></div></a>'}).join('')+'</div></section>'+
+ '<div style="text-align:center;margin:30px 0 0"><button type="button" class="btn lg2" data-go="1">'+esc(s.startCta)+ic('arr')+'</button></div></div>'+
+ '<footer class="hfoot"><div class="w"><div>'+legalHTML(true)+'</div><div><button type="button" class="btn gh" data-legal>'+esc(s.legalS)+'</button></div></div></footer>'}
+function legalHTML(short){var y=new Date().getFullYear();return '<p><b>'+esc(t('legal1'))+' <a href="'+FBL+'" target="_blank" rel="noopener noreferrer">Fer Berdugo</a></b> '+esc(t('legal2'))+'</p>'+(short?'':'<p>'+esc(t('legal3'))+'</p><p>'+esc(t('legal4'))+'</p>')+'<p>© '+y+' Fer Berdugo · Cowork App Event Builder · template v2.2</p>'}
+function summary(i){var s=S[UI],c;switch(i){case 1:return A.name||s.types[A.type][0];case 2:return s.styles[A.style][0]+(A.logo?' · logo':'');case 3:return s.slidesO[A.slides]+(A.videos!=='none'?' · '+vidN()+' '+s.gVid.toLowerCase():'');
+ case 4:return ({scheduled:s.trS,have:s.trH,later:s.trL,none:s.trN})[A.tr][0];case 5:return A.sections.length+' · '+s.depthO[A.depth][0];case 6:c=cost();return '≈ '+fmt(c.lo)+'–'+fmt(c.hi)+' '+s.credits;case 7:return skillName()+'.zip'}return ''}
+var VIS=0;
+function renderSteps(){var s=S[UI];$('#steps').innerHTML=s.st.map(function(x,i){var cur=i===STEP,done=!cur&&i<=VIS&&i>0;
+ return (i===1?'<li class="sep" aria-hidden="true">'+esc(s.sep)+'</li>':'')+'<li><button type="button" class="st'+(done?' done':'')+'" data-go="'+i+'"'+(cur?' aria-current="step"':'')+'><span class="dot">'+(i===0?ic('home'):done?ic('check'):i)+'</span><span class="tx"><b>'+esc(x)+'</b>'+(i?'<small>'+esc(summary(i))+'</small>':'')+'</span></button></li>'}).join('')}
+function render(){var s=S[UI],home=STEP===0;renderSteps();est();$('#home').hidden=!home;$('#panes').hidden=home;$('#pvdl').hidden=home;
+ $('#crumb').innerHTML='<span>Cowork App Event Builder</span><i>›</i><b>'+esc(s.st[STEP])+'</b>';
+ if(home){$('#home').innerHTML=homeHTML();return}
+ $('#form').innerHTML=stepHTML();
+ $('#actions').innerHTML='<button type="button" class="btn s" data-go="'+(STEP-1)+'">'+ic('arrl')+esc(s.prev)+'</button><div class="pg"><span>'+esc(s.stepOf(STEP,NSTEP-1))+'</span><span class="pb"><i style="width:'+Math.round(STEP/(NSTEP-1)*100)+'%"></i></span></div>'+(STEP<NSTEP-1?'<button type="button" class="btn" data-go="'+(STEP+1)+'">'+esc(s.next)+ic('arr')+'</button>':'<button type="button" class="btn" id="dlzip2">'+ic('dl')+esc(s.finish)+'</button>');
+ $('#mini').innerHTML='<span>'+esc(s.idea)+' <a href="'+FBL+'" target="_blank" rel="noopener noreferrer">Fer Berdugo</a> (Microsoft)</span><span>·</span><span>'+esc(s.notOff)+'</span><span>·</span><button type="button" data-legal>'+esc(s.legalS)+'</button>';
+ $('#url').textContent=appSlug()+'.html';requestAnimationFrame(fit)}
 function texts(){document.documentElement.lang=UI;$$('[data-t]').forEach(function(e){var v=t(e.getAttribute('data-t'));if(typeof v==='string')e.textContent=v});$$('[data-ui]').forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-ui')===UI))});
- $('#legal').innerHTML='<p><b>'+esc(t('legal1'))+' <a href="'+FBL+'" target="_blank" rel="noopener noreferrer">Fer Berdugo</a></b> '+esc(t('legal2'))+'</p><p>'+esc(t('legal3'))+'</p><p>© '+new Date().getFullYear()+' Fer Berdugo · Cowork Event App Studio · template v2.2</p>'}
+ $('#legalB').innerHTML=legalHTML(false)}
+
+/* ---------------- Draft (this browser only) ---------------- */
+var KEY='cowork-app-event-builder.v1',svT=null;
+function persist(){clearTimeout(svT);svT=setTimeout(function(){try{var o={A:A,STEP:STEP,VIS:VIS},j=JSON.stringify(o);if(j.length>4e6){o.A=Object.assign({},A,{logo:null,covers:[]});j=JSON.stringify(o)}localStorage.setItem(KEY,j);$('#saved').textContent=t('saved')}catch(e){}},400)}
+function restore(){try{var o=JSON.parse(localStorage.getItem(KEY)||'null');if(!o||!o.A)return;Object.keys(A).forEach(function(k){if(o.A[k]!==undefined)A[k]=o.A[k]});if(!Array.isArray(A.langs)||!A.langs.length)A.langs=[UI];if(A.langs.indexOf(A.deflang)<0)A.deflang=A.langs[0];if(!A.sections||!A.sections.length)A.sections=TYPES[A.type].sec[UI].slice();
+ if(!S[UI].depthO[A.depth])A.depth='balanced';if(!PROF[A.profile])A.profile='agency';STEP=Math.max(0,Math.min(NSTEP-1,+o.STEP||0));VIS=Math.max(STEP,+o.VIS||0);STEPTYPE=A.type}catch(e){}}
 
 /* ---------------- Events ---------------- */
-var form=$('#form');
+var form=$('#form'),STEPTYPE='hackathon';
+function soft(){renderSteps();est();persist();preview(false);$('#url').textContent=appSlug()+'.html'}
+function change(now){est();persist();preview(now);renderSteps()}
 form.addEventListener('input',function(e){var el=e.target,k=el.getAttribute('data-k');
- if(k){var v=el.type==='checkbox'?el.checked:el.value;if(k==='delay'||k==='videoCount')v=Math.max(+el.min||0,Math.min(+el.max||99,parseInt(v,10)||0));A[k]=v;if(el.type!=='checkbox'&&el.type!=='color')return change(false);return change(true)}
- if(el.hasAttribute('data-sec')){A.sections[+el.getAttribute('data-sec')]=el.value;return change(false)}});
+ if(k&&el.type!=='checkbox'&&el.tagName!=='SELECT'){var v=el.value;if(k==='delay'||k==='videoCount')v=Math.max(+el.min||1,Math.min(+el.max||99,parseInt(v,10)||0));A[k]=v;if(el.type==='color')return change(true);return soft()}
+ if(el.hasAttribute('data-sec')){A.sections[+el.getAttribute('data-sec')]=el.value;return soft()}});
 form.addEventListener('change',function(e){var el=e.target;
- if(el.type==='radio'){A[el.name]=el.value;if(el.name==='type'){var T=TYPES[el.value];A.sections=T.sec[UI].slice();A.mods=Object.assign({},T.mods);if(!A.start||A.start===TYPES[STEPTYPE].time[0])A.start=T.time[0];if(!A.end||A.end===TYPES[STEPTYPE].time[1])A.end=T.time[1];STEPTYPE=el.value}render();return change(true)}
- if(el.hasAttribute('data-lang')){var l=el.getAttribute('data-lang');if(el.checked){if(A.langs.indexOf(l)<0)A.langs.push(l)}else if(A.langs.length>1){A.langs=A.langs.filter(function(x){return x!==l})}else el.checked=true;if(A.langs.indexOf(A.deflang)<0)A.deflang=A.langs[0];render();return change(true)}
- if(el.hasAttribute('data-mod')){A.mods[el.getAttribute('data-mod')]=el.checked;pill();return change(true)}
- if(el.getAttribute('data-k')){var k=el.getAttribute('data-k');if(k==='deflang'||k==='workiq'||k==='voices'||k==='chatQA'||k==='anon'){A[k]=el.type==='checkbox'?el.checked:el.value;pill();change(true)}else{if(STEP===4||STEP===5||STEP===6)render();}}
- if(el.id==='up-logo')readFiles(el.files,1,function(r){A.logo=r[0];render();change(true)},'err-logo',true);
- if(el.id==='up-cover')readFiles(el.files,9,function(r){A.covers=r;render();change(true)},'err-cover',false);});
-var STEPTYPE='hackathon';
-form.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+ if(el.type==='radio'){var n=el.name;A[n]=el.value;
+  if(n==='type'){var T=TYPES[el.value],O=TYPES[STEPTYPE];A.sections=T.sec[UI].slice();A.mods=Object.assign({},T.mods);if(!A.start||A.start===O.time[0])A.start=T.time[0];if(!A.end||A.end===O.time[1])A.end=T.time[1];STEPTYPE=el.value}
+  if(n==='videos'&&el.value==='cowork')A.videoCount=Math.min(6,+A.videoCount||3);
+  var y=$('#pscroll').scrollTop;render();$('#pscroll').scrollTop=y;var r=$('input[name="'+n+'"]:checked');if(r)r.focus({preventScroll:true});return change(n!=='profile')}
+ if(el.hasAttribute('data-lang')){var l=el.getAttribute('data-lang');if(el.checked){if(A.langs.indexOf(l)<0)A.langs.push(l)}else if(A.langs.length>1){A.langs=A.langs.filter(function(x){return x!==l})}else el.checked=true;if(A.langs.indexOf(A.deflang)<0)A.deflang=A.langs[0];var y2=$('#pscroll').scrollTop;render();$('#pscroll').scrollTop=y2;return change(true)}
+ if(el.hasAttribute('data-mod')){A.mods[el.getAttribute('data-mod')]=el.checked;return change(true)}
+ var k=el.getAttribute('data-k');if(k&&(el.type==='checkbox'||el.tagName==='SELECT')){A[k]=el.type==='checkbox'?el.checked:el.value;return change(true)}
+ if(el.id==='up-logo')readFiles(el.files,1,function(r){if(r.length)A.logo=r[0];render();change(true)},'err-logo',true);
+ if(el.id==='up-cover')readFiles(el.files,9,function(r){if(r.length)A.covers=r;render();change(true)},'err-cover',false)});
+document.addEventListener('click',function(e){var b=e.target.closest('button,a#seeex');if(!b)return;
+ if(b.id==='seeex'){e.preventDefault();var x=$('#ex');if(x)x.scrollIntoView({behavior:'smooth',block:'start'});return}
  if(b.hasAttribute('data-go'))return go(+b.getAttribute('data-go'));
+ if(b.hasAttribute('data-legal')){$('#legalM').hidden=false;$('#legalX').focus();return}
+ if(b.id==='legalX'){$('#legalM').hidden=true;return}
+ if(b.hasAttribute('data-ui')){var n=b.getAttribute('data-ui');if(n===UI)return;var old=UI;UI=n;if(A.sections.join('|')===TYPES[A.type].sec[old].join('|'))A.sections=TYPES[A.type].sec[UI].slice();if(A.langs.length===1&&A.langs[0]===old){A.langs=[UI];A.deflang=UI}
+  try{history.replaceState(null,'',location.pathname+'?lang='+UI+location.hash)}catch(err){}texts();render();persist();preview(true);return}
+ if(b.hasAttribute('data-dev')){DEV=b.getAttribute('data-dev');$$('[data-dev]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});fit();return}
+ if(b.id==='reset'){if(confirm(t('resetQ'))){try{localStorage.removeItem(KEY)}catch(err){}location.reload()}return}
+ if(b.id==='pvdl')return save(new Blob([renderApp()],{type:'text/html;charset=utf-8'}),appSlug()+'-preview.html');
+ if(b.id==='topdl'){if(STEP===NSTEP-1)return downloadZip();return go(NSTEP-1)}
+ if(b.id==='dlzip'||b.id==='dlzip2')return downloadZip();
+ if(b.id==='dlbrief')return save(new Blob([briefMD()],{type:'text/markdown;charset=utf-8'}),'EVENT-BRIEF-'+appSlug()+'.md');
+ if(b.id==='cpk')return copyText($('#kick').value);
  if(b.id==='addsec'){A.sections.push(P[UI].kSec(A.sections.length+1));render();change(true);var ins=$$('[data-sec]');ins[ins.length-1].focus();ins[ins.length-1].select();return}
  if(b.hasAttribute('data-del')){if(A.sections.length>1){A.sections.splice(+b.getAttribute('data-del'),1);render();change(true)}return}
- if(b.hasAttribute('data-mv')){var i=+b.getAttribute('data-mv');if(i>0){var x=A.sections[i];A.sections[i]=A.sections[i-1];A.sections[i-1]=x;render();change(true)}return}
- if(b.hasAttribute('data-rm')){var w=b.getAttribute('data-rm');if(w==='logo')A.logo=null;else A.covers=[];render();change(true);return}
- if(b.id==='dlzip')return downloadZip();
- if(b.id==='dlbrief')return save(new Blob([briefMD()],{type:'text/markdown;charset=utf-8'}),'EVENT-BRIEF-'+appSlug()+'.md');
- if(b.id==='cpk'){var ta=$('#kick');copyText(ta.value);return}});
-$('#steps').addEventListener('click',function(e){var b=e.target.closest('[data-go]');if(b)go(+b.getAttribute('data-go'))});
-function go(n){STEP=Math.max(0,Math.min(6,n));render();var f=$('#form');if(f.getBoundingClientRect().top<60)window.scrollTo({top:f.getBoundingClientRect().top+window.scrollY-120,behavior:'smooth'})}
-function change(now){pill();preview(now)}
-$$('[data-ui]').forEach(function(b){b.addEventListener('click',function(){var n=b.getAttribute('data-ui');if(n===UI)return;var old=UI;UI=n;
- if(A.sections.join('|')===TYPES[A.type].sec[old].join('|'))A.sections=TYPES[A.type].sec[UI].slice();
- if(A.langs.length===1&&A.langs[0]===old){A.langs=[UI];A.deflang=UI}
- texts();render();preview(true)})});
-$$('[data-dev]').forEach(function(b){b.addEventListener('click',function(){DEV=b.getAttribute('data-dev');$$('[data-dev]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});fit()})});
-window.addEventListener('resize',fit);
-$('#pvdl').addEventListener('click',function(){save(new Blob([renderApp()],{type:'text/html;charset=utf-8'}),appSlug()+'-preview.html')});
+ if(b.hasAttribute('data-mv')){var i=+b.getAttribute('data-mv');if(i>0){var z=A.sections[i];A.sections[i]=A.sections[i-1];A.sections[i-1]=z;render();change(true)}return}
+ if(b.hasAttribute('data-rm')){if(b.getAttribute('data-rm')==='logo')A.logo=null;else A.covers=[];render();change(true);return}});
+$('#est').addEventListener('click',function(){go(6)});$('#est').setAttribute('role','button');$('#est').tabIndex=0;$('#est').style.cursor='pointer';
+$('#est').addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go(6)}});
+$('#legalM').addEventListener('click',function(e){if(e.target===this)this.hidden=true});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!$('#legalM').hidden)$('#legalM').hidden=true});
+function go(n){STEP=Math.max(0,Math.min(NSTEP-1,n));VIS=Math.max(VIS,STEP);render();var ps=$('#pscroll');if(ps)ps.scrollTop=0;var hm=$('#home');if(hm)hm.scrollTop=0;if(window.scrollY>0)window.scrollTo({top:0});persist()}
+window.addEventListener('resize',fit);try{new ResizeObserver(fit).observe($('#frame'))}catch(e){}
+
 function copyText(s){function ok(){toast(t('copied'))}if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(s).then(ok,fb);else fb();function fb(){var ta=document.createElement('textarea');ta.value=s;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');ok()}catch(e){}ta.remove()}}
 
 /* ---------------- Uploads (processed locally) ---------------- */
@@ -540,31 +766,33 @@ function readFiles(fl,max,cb,errId,isLogo){var files=Array.prototype.slice.call(
 
 /* ---------------- Brief + skill package ---------------- */
 function runAtText(){if(!A.runAt)return '';var d=new Date(A.runAt);if(isNaN(d))return A.runAt;d=new Date(d.getTime()+(+A.delay||0)*3600e3);var p=function(n){return String(n).padStart(2,'0')};return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())+' '+p(d.getHours())+':'+p(d.getMinutes())}
-function briefJSON(){var c=cost(),ids=secIds();return {studio:'Cowork Event App Studio',template:'2.2',idea:{name:'Fer Berdugo',linkedin:FBL},created:new Date().toISOString(),skill:skillName(),
+function briefJSON(){var c=cost(),tm=team(c),ids=secIds();return {builder:'Cowork App Event Builder',template:'2.2',idea:{name:'Fer Berdugo',linkedin:FBL},created:new Date().toISOString(),skill:skillName(),
  event:{type:A.type,name:A.name,short:A.short,tagline:A.tagline,date:A.date,start:A.start,end:A.end,place:A.place,organizer:A.organizer,contact:A.contact,audience:A.audience,languages:A.langs,defaultLanguage:A.deflang},
  brand:{microsoft:A.ms==='yes',name:A.brandName||A.organizer||'',logo:A.logo?'project/assets/img/brand_logo.'+A.logo.ext:null,style:A.style,accent:A.style==='cobrand'?A.accent:null,cover:A.coverMode==='upload'&&A.covers.length?(A.covers.length>=3?'uploaded mosaic (m0…)':'uploaded photo (cover)'):'default mosaic (defaults/img m0…m8)'},
  sources:{deck:A.deckMode==='link'?(A.deck||'(link missing: ask once)'):'attached in the chat',deckSize:{s:'≤ 20 slides',m:'21–40 slides',l:'> 40 slides'}[A.slides],documents:String(A.docs||'').split(/\n+/).map(function(x){return x.trim()}).filter(Boolean),speakers:speakers(),workIQ:A.workiq,anonymiseCustomers:A.anon},
  videos:{mode:A.videos,count:A.videos==='cowork'?+A.videoCount:null,where:A.videos==='github-copilot'?'GitHub Copilot (many / local videos) — see references/videos.md':A.videos==='cowork'?'Cowork':'none'},
  transcript:{mode:A.tr,teamsLink:A.tr==='scheduled'?A.teams:null,meetingEnd:A.tr==='scheduled'?A.runAt:null,delayHours:A.tr==='scheduled'?+A.delay:null,runAt:A.tr==='scheduled'?runAtText():null,timeZone:A.tz,link:A.tr==='have'?A.trLink:null,voices:A.tr!=='none'&&A.voices,chat:A.tr!=='none'&&A.chatQA},
- sections:A.sections.map(function(x,i){return {id:ids[i],title:x}}),modules:{promptBuilder:!!A.mods.lab,challenge:!!(A.mods.challenge&&A.type==='hackathon'),usecases:!!(A.mods.challenge&&A.type==='hackathon'),qa:!!A.mods.qa,speakers:!!A.mods.people,downloads:!!A.mods.downloads,howMade:!!A.mods.how,voices:A.tr!=='none'&&A.voices},
- cost:{unit:'Cowork credits (1 ≈ US$0.01)',model:'Auto (recommended)',minimum:1000,items:c.now.map(function(x){return {id:x.id,label:x.label,credits:x.credits}}),total:c.total,range:[c.lo,c.hi],later:c.later.map(function(x){return {id:x.id,label:x.label,credits:x.credits}}),laterRange:c.later.length?[c.laterLo,c.laterHi]:null,note:'Estimate only, not the metered bill; depends on the model and what actually runs. Check /cost.'}}}
+ content:{depth:A.depth,blocksPerSection:{deep:'5-8',balanced:'3-5',light:'3'}[A.depth]},sections:A.sections.map(function(x,i){return {id:ids[i],title:x}}),modules:{promptBuilder:!!A.mods.lab,challenge:!!(A.mods.challenge&&A.type==='hackathon'),usecases:!!(A.mods.challenge&&A.type==='hackathon'),qa:!!A.mods.qa,speakers:!!A.mods.people,downloads:!!A.mods.downloads,howMade:!!A.mods.how,voices:A.tr!=='none'&&A.voices},
+ cost:{unit:'Cowork credits (1 ≈ US$0.01)',model:'Auto (recommended)',minimum:1000,items:c.now.map(function(x){return {id:x.id,label:x.label,credits:x.credits}}),total:c.total,range:[c.lo,c.hi],later:c.later.map(function(x){return {id:x.id,label:x.label,credits:x.credits}}),laterRange:c.later.length?[c.laterLo,c.laterHi]:null,note:'Estimate only, not the metered bill; depends on the model and what actually runs. Check /cost.',team:{profile:tm.profile,hours:tm.hours,byRole:tm.byRole,usd:tm.usd,range:[tm.lo,tm.hi],workingDays:tm.days,roles:tm.roles,savingPct:tm.save,note:'Indicative market estimate for an equivalent app built by people; excludes creating the deck and the event.'}}}}
 function briefMD(){var b=briefJSON(),e=b.event,es=UI==='es',L=function(a,c){return es?a:c};
- var md='# EVENT BRIEF · '+(e.name||'—')+'\n\n> '+L('Generado con Cowork Event App Studio (idea de Fer Berdugo · '+FBL+'). Fuente de verdad para la skill ','Generated with Cowork Event App Studio (idea by Fer Berdugo · '+FBL+'). Source of truth for the skill ')+'`'+b.skill+'`.\n\n';
+ var md='# EVENT BRIEF · '+(e.name||'—')+'\n\n> '+L('Generado con Cowork App Event Builder (idea de Fer Berdugo · '+FBL+'). Fuente de verdad para la skill ','Generated with Cowork App Event Builder (idea by Fer Berdugo · '+FBL+'). Source of truth for the skill ')+'`'+b.skill+'`.\n\n';
  md+='## '+L('Evento','Event')+'\n| | |\n|---|---|\n'+[[L('Tipo','Type'),S[UI].types[e.type][0]],[L('Nombre','Name'),e.name],[L('Nombre corto','Short name'),e.short],[L('Lema','Tagline'),e.tagline],[L('Fecha','Date'),e.date],[L('Horario','Time'),e.start+' – '+e.end],[L('Lugar','Venue'),e.place],[L('Organiza','Organiser'),e.organizer],[L('Público','Audience'),e.audience],[L('Contacto','Contact'),e.contact],[L('Idiomas','Languages'),e.languages.join(', ')+' ('+L('principal','main')+': '+e.defaultLanguage+')']].map(function(r){return '| '+r[0]+' | '+String(r[1]||L('por confirmar','to confirm')).replace(/\|/g,'/')+' |'}).join('\n')+'\n\n';
  md+='## '+L('Marca','Brand')+'\n- '+L('Logo de Microsoft','Microsoft logo')+': **'+(b.brand.microsoft?L('sí (organizador Microsoft o con permiso)','yes (organiser is Microsoft or authorised)'):L('no — usar el logo/nombre del organizador','no — use the organiser\u2019s logo/name'))+'**\n- '+L('Logo','Logo')+': '+(b.brand.logo||L('ninguno (se usa el nombre: ','none (use the name: ')+(b.brand.name||'—')+')')+'\n- '+L('Estilo','Style')+': '+b.brand.style+(b.brand.accent?' · '+b.brand.accent:'')+'\n- '+L('Portada','Cover')+': '+b.brand.cover+'\n- '+L('Pie: atribución a Fer Berdugo + aviso legal (obligatorio, viene en la plantilla).','Footer: attribution to Fer Berdugo + legal notice (mandatory, built into the template).')+'\n\n';
  md+='## '+L('Fuentes','Sources')+'\n- Deck: '+b.sources.deck+' ('+b.sources.deckSize+')\n'+b.sources.documents.map(function(d){return '- '+d}).join('\n')+(b.sources.documents.length?'\n':'')+'- Work IQ: '+(b.sources.workIQ?L('sí','yes'):'no')+' · '+L('Anonimizar clientes','Anonymise customers')+': '+(b.sources.anonymiseCustomers?L('sí','yes'):'no')+'\n- '+L('Ponentes','Speakers')+':\n'+(b.sources.speakers.length?b.sources.speakers.map(function(p){return '  - '+p.name+(p.role?' — '+p.role:'')+(p.org?' — '+p.org:'')}).join('\n'):'  - '+L('por confirmar (Work IQ / deck)','to confirm (Work IQ / deck)'))+'\n\n';
  md+='## '+L('Vídeos','Videos')+'\n- '+b.videos.mode+(b.videos.count?' · '+b.videos.count:'')+' → '+b.videos.where+'\n\n';
  md+='## '+L('Transcripción','Transcript')+'\n- '+L('Modo','Mode')+': **'+b.transcript.mode+'**'+(b.transcript.teamsLink?'\n- Teams: '+b.transcript.teamsLink:'')+(b.transcript.runAt?'\n- '+L('Actualización programada','Scheduled update')+': '+b.transcript.runAt+' ('+b.transcript.timeZone+')':'')+(b.transcript.link?'\n- '+L('Enlace','Link')+': '+b.transcript.link:'')+'\n- '+L('Highlights de ponentes por sección','Speaker highlights per section')+': '+(b.transcript.voices?L('sí','yes'):'no')+' · '+L('Preguntas del chat','Chat questions')+': '+(b.transcript.chat?L('sí','yes'):'no')+'\n\n';
+ md+='## '+L('Nivel de texto','Text detail')+'\n- **'+S[UI].depthO[A.depth][0]+'** ('+A.depth+') · '+L('bloques por sección','blocks per section')+': '+b.content.blocksPerSection+' — '+S[UI].depthO[A.depth][1]+'\n\n';
  md+='## '+L('Secciones','Sections')+'\n'+b.sections.map(function(s,i){return (i+1)+'. '+s.title+' (`'+s.id+'`)'}).join('\n')+'\n\n'+L('Módulos','Modules')+': '+Object.keys(b.modules).filter(function(k){return b.modules[k]}).join(', ')+'\n\n';
- md+='## '+L('Coste estimado (aprobado en el Studio, a confirmar en Cowork)','Estimated cost (approved in the Studio, to confirm in Cowork)')+'\n| '+L('Concepto','Item')+' | '+L('Créditos','Credits')+' |\n|---|---|\n'+b.cost.items.map(function(x){return '| '+x.label+' | '+x.credits+' |'}).join('\n')+'\n| **Total** | **≈ '+b.cost.range[0]+'–'+b.cost.range[1]+'** |\n'+(b.cost.later.length?b.cost.later.map(function(x){return '| '+L('Después','Later')+' · '+x.label+' | ≈ '+x.credits+' |'}).join('\n')+'\n':'')+'\n'+L('Estimación orientativa (modelo Auto recomendado; un modelo premium puede costar hasta ×2). Mínimo 1.000 créditos. El coste real se ve con /cost.','Indicative estimate (Auto model recommended; a premium model can cost up to ×2). Minimum 1,000 credits. The real cost is shown by /cost.')+'\n';
+ md+='## '+L('Coste estimado (aprobado en el Builder, a confirmar en Cowork)','Estimated cost (approved in the Builder, to confirm in Cowork)')+'\n| '+L('Concepto','Item')+' | '+L('Créditos','Credits')+' |\n|---|---|\n'+b.cost.items.map(function(x){return '| '+x.label+' | '+x.credits+' |'}).join('\n')+'\n| **Total** | **≈ '+b.cost.range[0]+'–'+b.cost.range[1]+'** |\n'+(b.cost.later.length?b.cost.later.map(function(x){return '| '+L('Después','Later')+' · '+x.label+' | ≈ '+x.credits+' |'}).join('\n')+'\n':'')+'\n'+L('Estimación orientativa (modelo Auto recomendado; un modelo premium puede costar hasta ×2). Mínimo 1.000 créditos. El coste real se ve con /cost.','Indicative estimate (Auto model recommended; a premium model can cost up to ×2). Minimum 1,000 credits. The real cost is shown by /cost.')+'\n';
+ var T=b.cost.team;md+='\n### '+L('Comparación con un equipo humano','Comparison with a human team')+'\n| '+L('Perfil','Role')+' | '+L('Horas','Hours')+' |\n|---|---|\n'+Object.keys(T.byRole).filter(function(r){return T.byRole[r]>0}).map(function(r){return '| '+S[UI].roles[r]+' | '+T.byRole[r]+' |'}).join('\n')+'\n| **Total** | **≈ '+T.hours+' h · '+S[UI].profO[T.profile][0]+' · ≈ US$ '+T.range[0]+'–'+T.range[1]+' · ≈ '+T.workingDays+' '+L('días laborables','working days')+'** |\n\n'+L('Con Cowork: ≈ US$ '+Math.round(b.cost.range[0]/100)+'–'+Math.round(b.cost.range[1]/100)+' (≈ '+T.savingPct+'% menos). Estimación orientativa de mercado; no incluye crear el deck ni el evento.','With Cowork: ≈ US$ '+Math.round(b.cost.range[0]/100)+'–'+Math.round(b.cost.range[1]/100)+' (≈ '+T.savingPct+'% less). Indicative market estimate; excludes creating the deck and the event.')+'\n';
  return md}
 function skillMD(){var b=briefJSON(),e=b.event,src=KIT.files['SKILL.md'];
- var desc='Build or update the interactive event app for “'+(e.name||'my event')+'” ('+e.type+(e.date?', '+e.date:'')+(e.place?', '+e.place:'')+') with the Madrid / Milan / Ventas structure and style, from its brief, deck, transcript, videos and Microsoft 365 context. Use when the user asks to create, build, estimate the cost of or update this event app, add the transcript highlights or schedule the transcript update. Not for slide decks, emails or generic websites.';
+ var desc='Build or update the interactive event app for “'+(e.name||'my event')+'” ('+e.type+(e.date?', '+e.date:'')+(e.place?', '+e.place:'')+') with the reference event-app structure and style, from its brief, deck, transcript, videos and Microsoft 365 context. Use when the user asks to create, build, estimate the cost of or update this event app, add the transcript highlights or schedule the transcript update. Not for slide decks, emails or generic websites.';
  desc=desc.replace(/[\r\n]+/g,' ').slice(0,1000);
  src=src.replace(/^name: .*$/m,'name: '+b.skill).replace(/^description: .*$/m,'description: '+desc.replace(/:/g,' -'));
- var ev='## This event\n- **'+(e.name||'TO FILL')+'** · '+e.type+' · '+(e.date||'date to confirm')+' '+(e.start||'')+'–'+(e.end||'')+' · '+(e.place||'venue to confirm')+'\n- Languages: '+e.languages.join(', ')+' (main: '+e.defaultLanguage+') · Brand: '+(b.brand.microsoft?'Microsoft (authorised)':'organiser ('+(b.brand.name||'logo')+')')+' · Style: '+b.brand.style+'\n- Sections: '+b.sections.map(function(s){return s.title}).join(' · ')+'\n- Videos: '+b.videos.where+' · Transcript: '+b.transcript.mode+(b.transcript.runAt?' (scheduled update '+b.transcript.runAt+' '+b.transcript.timeZone+')':'')+'\n- Budget agreed in the Studio: ≈ '+b.cost.range[0]+'–'+b.cost.range[1]+' credits (Auto), minimum 1,000. Re-confirm it with the user (step 0).\n- Read `EVENT-BRIEF.md` and `brief.json` first.';
+ var ev='## This event\n- **'+(e.name||'TO FILL')+'** · '+e.type+' · '+(e.date||'date to confirm')+' '+(e.start||'')+'–'+(e.end||'')+' · '+(e.place||'venue to confirm')+'\n- Languages: '+e.languages.join(', ')+' (main: '+e.defaultLanguage+') · Brand: '+(b.brand.microsoft?'Microsoft (authorised)':'organiser ('+(b.brand.name||'logo')+')')+' · Style: '+b.brand.style+'\n- Sections: '+b.sections.map(function(s){return s.title}).join(' · ')+'\n- Text detail: **'+A.depth+'** ('+b.content.blocksPerSection+' blocks per section, see SKILL.md › Text detail)'+'\n- Videos: '+b.videos.where+' · Transcript: '+b.transcript.mode+(b.transcript.runAt?' (scheduled update '+b.transcript.runAt+' '+b.transcript.timeZone+')':'')+'\n- Budget agreed in the Builder: ≈ '+b.cost.range[0]+'–'+b.cost.range[1]+' credits (Auto), minimum 1,000 · human-team comparison ≈ US$ '+b.cost.team.range[0]+'–'+b.cost.team.range[1]+' ('+b.cost.team.hours+' h, '+b.cost.team.profile+'). Re-confirm it with the user (step 0).\n- Read `EVENT-BRIEF.md` and `brief.json` first.';
  return src.replace('<!--EVENT-->',ev)}
-function configJSON(){var b=briefJSON();var c={slug:appSlug(),languages:A.langs,defaultLanguage:A.deflang,fileName:appSlug()+'.html',style:A.style,brand:{microsoft:b.brand.microsoft,name:b.brand.name},github:true,maxMB:25,modules:b.modules,videos:{}};if(A.style==='cobrand')c.accent=A.accent;return c}
+function configJSON(){var b=briefJSON();var c={slug:appSlug(),depth:A.depth,languages:A.langs,defaultLanguage:A.deflang,fileName:appSlug()+'.html',style:A.style,brand:{microsoft:b.brand.microsoft,name:b.brand.name},github:true,maxMB:25,modules:b.modules,videos:{}};if(A.style==='cobrand')c.accent=A.accent;return c}
 var enc=new TextEncoder();
 function b64bytes(s){var bin=atob(s),u=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return u}
 function dataBytes(url){return b64bytes(url.split(',')[1])}
@@ -590,10 +818,10 @@ function zip(files){var parts=[],cen=[],off=0,d=new Date(),dt=((d.getFullYear()-
  var cs=cen.reduce(function(a,x){return a+x.length},0),e=new DataView(new ArrayBuffer(22));e.setUint32(0,0x06054b50,true);e.setUint16(8,files.length,true);e.setUint16(10,files.length,true);e.setUint32(12,cs,true);e.setUint32(16,off,true);
  return new Blob(parts.concat(cen,[new Uint8Array(e.buffer)]),{type:'application/zip'})}
 function save(blob,name){var u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u)},60000)}
-function downloadZip(){if(!A.name){toast(t('need'));go(0);setTimeout(function(){var n=$('#f-name');if(n)n.focus()},50);return}var z=zip(zipFiles());save(z,skillName()+'.zip');toast(t('sizeOk')+': '+(z.size/1e6).toFixed(1)+' MB')}
-window.__studio={A:A,zipFiles:zipFiles,zip:zip,renderApp:renderApp,cost:cost,buildContent:buildContent,go:go,render:render,preview:preview};
+function downloadZip(){if(!A.name){toast(t('need'));go(1);setTimeout(function(){var n=$('#f-name');if(n){n.focus();n.reportValidity&&n.reportValidity()}},60);return}var z=zip(zipFiles());save(z,skillName()+'.zip');toast(t('sizeOk')+': '+(z.size/1e6).toFixed(1)+' MB')}
+window.__studio={A:A,zipFiles:zipFiles,zip:zip,renderApp:renderApp,cost:cost,team:team,buildContent:buildContent,go:go,render:render,preview:preview};
 
-texts();render();fit();preview(true);
+restore();texts();render();fit();preview(true);
 })();
 </script>
 </body>

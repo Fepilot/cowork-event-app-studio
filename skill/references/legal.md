@@ -8,7 +8,7 @@
 
 ## Attribution and legal notice (always, built into the template)
 Every app footer carries, in the app language:
-- “App conceived by **Fer Berdugo** (Microsoft)” → https://www.linkedin.com/in/fernando-berdugo/ · “Created with Cowork Event App Studio”.
+- “App conceived by **Fer Berdugo** (Microsoft)” → https://www.linkedin.com/in/fernando-berdugo/ · “Created with Cowork App Event Builder”.
 - “This is not an official Microsoft product and is not endorsed by Microsoft. Microsoft, Microsoft 365, Copilot and the related logos are trademarks of the Microsoft group of companies; other names and logos belong to their owners. The format, design and Microsoft logos may not be copied or reproduced without consent. The content is the responsibility of the event organiser.”
 
 Rules:

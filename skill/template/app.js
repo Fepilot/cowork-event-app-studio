@@ -1,4 +1,4 @@
-/* Cowork Event App · template v2.2 (Cowork Event App Studio · idea: Fer Berdugo) · data-driven renderer (structure of the Madrid + Milan apps).
+/* Cowork Event App · template v2.2 (Cowork App Event Builder · idea: Fer Berdugo) · data-driven renderer (reference event-app structure).
    Content lives in <script id="content"> (one object per language). Do not hand-edit the built HTML. */
 (function () {
   'use strict';

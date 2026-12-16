@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Cowork Event App · build (template v2.2 · Cowork Event App Studio, idea by Fer Berdugo).
+"""Cowork Event App · build (template v2.2 · Cowork App Event Builder, idea by Fer Berdugo).
 
 Turns  config.json + content/<lang>.json + assets/{img,video,files}/  into
   dist/<slug>.html                  one self-contained file (images, files and videos embedded)

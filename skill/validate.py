@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Cowork Event App · structure check (template v2.2 · Cowork Event App Studio, idea by Fer Berdugo).
+"""Cowork Event App · structure check (template v2.2 · Cowork App Event Builder, idea by Fer Berdugo).
 
-Checks that the content follows the Madrid/Milan structure before you build or share:
+Checks that the content follows the reference event-app structure before you build or share:
 regions present, density per section, block schema, references, language parity and the built file.
 Exit code 1 when there are errors. Run:  python3 validate.py   (from the project folder)
 """
 import hashlib, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-TEMPLATE_SHA256 = {}  # filled when the skill is packaged by Cowork Event App Studio
+TEMPLATE_SHA256 = {}  # filled when the skill is packaged by Cowork App Event Builder
 LEGAL_MARK = 'data-legal="fer-berdugo"'
 LEGAL_URL = 'https://www.linkedin.com/in/fernando-berdugo/'
 
@@ -94,7 +94,7 @@ def main():
     lg0 = cfg.get('defaultLanguage') or langs[0]
     c = content.get(lg0) or list(content.values())[0]
 
-    # 1 · regions (the Madrid/Milan page structure)
+    # 1 · regions (the reference page structure)
     ev = c.get('event') or {}
     if not (ev.get('name') and ev.get('date')): E('event.name and event.date are required (hero)')
     else: OK('Hero: title, date, place, calls to action, image mosaic, “Made with Cowork” card')
@@ -136,7 +136,9 @@ def main():
         bl = s.get('blocks') or []
         total += len(bl)
         if len(bl) < 2: E('section “%s”: only %d block(s). Rebuild each content slide as a block (3–8 per section)' % (s.get('id'), len(bl)))
-        elif len(bl) < 3: W('section “%s”: only %d blocks; Milan sections have 3–8' % (s.get('id'), len(bl)))
+        elif len(bl) < 3: W('section “%s”: only %d blocks; reference sections have 3–8' % (s.get('id'), len(bl)))
+        elif (cfg or {}).get('depth') == 'deep' and len(bl) < 5: W('section “%s”: %d blocks; “in depth” asks for 5–8' % (s.get('id'), len(bl)))
+        elif (cfg or {}).get('depth') == 'light' and len(bl) > 5: W('section “%s”: %d blocks; “straight to the point” asks for about 3' % (s.get('id'), len(bl)))
         if len(bl) > 9 and not s.get('groups'): W('section “%s” has %d blocks: add groups/topics so it gets a sub-index and a dropdown in the menu' % (s.get('id'), len(bl)))
         topics = {t.get('id') for g in s.get('groups') or [] for t in g.get('topics') or []}
         for b in bl:
