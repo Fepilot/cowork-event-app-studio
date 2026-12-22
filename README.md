@@ -13,6 +13,7 @@ Everything runs in the browser: no answer, logo or image is sent to any server.
 ## What the skill does in Cowork
 
 - **Builds the app** from the deck, the brief and Microsoft 365 context (Work IQ) with the reference template v2.2, validates its structure and delivers one HTML file (plus a GitHub Pages version).
+- **Explains how to share it**, as chosen in the Builder: send the HTML, keep it inside the organisation (SharePoint/Teams), or a public GitHub Pages link — in that case it hands over a ready-to-paste GitHub Copilot prompt that creates the repository, publishes the site, checks the link and makes the QR code (`references/publish.md`).
 - **Videos:** a few videos are added in Cowork; many or local videos are added afterwards with **GitHub Copilot**, using the prompt the skill gives you.
 - **Transcript:** before the event (give the Teams link and Cowork schedules the update when the meeting ends) or after it (attach it). Each section shows the speakers' highlights (“voices”) and the Q&A comes from the transcript and the meeting chat.
 

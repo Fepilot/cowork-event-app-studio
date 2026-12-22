@@ -10,6 +10,8 @@ Videos make the sections come alive (pop-up player with a short description, as 
 
 ## Prompt for GitHub Copilot (give it to the user, filled in)
 
+If `brief.json → share.mode` is `pages`, do not give this prompt: give the combined one in `references/publish.md` (videos + publishing in one go).
+
 ```
 Open the event app project at <path of the project folder synced from OneDrive>.
 Add the videos in <local folder with the videos> to the app:
