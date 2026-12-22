@@ -5,7 +5,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 SKILL = HERE.parent / "skill"
 TEXT_EXT = {".md", ".py", ".js", ".css", ".html", ".json", ".txt"}
 
-files, binf, defaults = {}, {}, {}
+files, binf, defaults, dfiles = {}, {}, {}, {}
 for p in sorted(SKILL.rglob("*")):
     if not p.is_file() or "__pycache__" in p.parts:
         continue
@@ -13,12 +13,16 @@ for p in sorted(SKILL.rglob("*")):
     if p.suffix.lower() in TEXT_EXT:
         files[rel] = p.read_text(encoding="utf-8")
     else:
-        data = p.read_bytes()
-        binf[rel] = base64.b64encode(data).decode()
+        b64 = base64.b64encode(p.read_bytes()).decode()
         if rel.startswith("defaults/"):
             mime = mimetypes.guess_type(p.name)[0] or "application/octet-stream"
-            defaults[p.stem] = f"data:{mime};base64,{binf[rel]}"
+            defaults[p.stem] = f"data:{mime};base64,{b64}"
+            dfiles[p.name] = defaults[p.stem]
+        else:
+            binf[rel] = b64
 
+# Cowork allows SKILL.md + at most 20 files: the default images travel as one defaults.json
+files["defaults.json"] = json.dumps(dfiles, separators=(",", ":"))
 kit = {"files": files, "bin": binf, "defaults": defaults}
 js = json.dumps(kit, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 src = (HERE / "index.src.html").read_text(encoding="utf-8")

@@ -26,7 +26,7 @@ Building an app costs **between about 1,000 and 15,000 Cowork credits**, dependi
 |---|---|
 | `index.html` | The builder (single file, kit and example thumbnails embedded) |
 | `studio/index.src.html` · `studio/pack.py` | Builder source and packer (`python studio/pack.py` → `studio/index.html`) |
-| `skill/` | Skill kit included in every download: `SKILL.md`, `build.py`, `validate.py`, `SCHEMA.md`, `references/`, `template/`, `defaults/`, `examples/` |
+| `skill/` | Skill kit included in every download: `SKILL.md`, `build.py`, `validate.py`, `SCHEMA.md`, `references/`, `template/`, `defaults/`, `examples/`. The download stays within Cowork's limits (SKILL.md + ≤ 20 files, ≤ 3 folder levels): default images travel as `defaults.json`, the project as `content.json` + `images.json` |
 
 ## Legal
 

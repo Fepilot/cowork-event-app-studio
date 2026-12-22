@@ -15,13 +15,56 @@ Usage:  python3 build.py                     (run from the project folder)
 import argparse, base64, colorsys, html, json, mimetypes, os, re, shutil, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DDIR = os.path.join(HERE, 'defaults', 'img') if os.path.isdir(os.path.join(HERE, 'defaults', 'img')) else os.path.join(HERE, 'defaults')
+
+def _defaults_dir():
+    """Default images: the defaults/ folder, or defaults.json (one file, because Cowork limits how many files a skill has)."""
+    for d in (os.path.join(HERE, 'defaults', 'img'), os.path.join(HERE, 'defaults')):
+        if os.path.isdir(d):
+            return d
+    src = os.path.join(HERE, 'defaults.json')
+    if not os.path.isfile(src):
+        return os.path.join(HERE, 'defaults')
+    import base64, tempfile
+    out = os.path.join(tempfile.gettempdir(), 'event-app-defaults')
+    os.makedirs(out, exist_ok=True)
+    with open(src, encoding='utf-8') as fh:
+        for name, uri in json.load(fh).items():
+            p = os.path.join(out, name)
+            if not os.path.exists(p):
+                with open(p, 'wb') as w:
+                    w.write(base64.b64decode(uri.split(',', 1)[1]))
+    return out
+
+
+DDIR = _defaults_dir()
 
 TIDY_IMG = ('.jpg', '.jpeg', '.png', '.webp', '.gif', '.svg')
 
 
 def tidy():
-    """The skill zip is flat (Cowork limits folder depth): move content-<lang>.json and images from the project root into content/ and assets/img/."""
+    """The skill zip is small and flat (Cowork limits folder depth and file count). Unpack it into the working layout:
+    content.json ({lang: content}) -> content/<lang>.json · images.json ({file: data URI}) -> assets/img/ · loose content-<lang>.json and images too."""
+    import base64
+    if os.path.isfile('content.json'):
+        with open('content.json', encoding='utf-8') as fh:
+            bundle = json.load(fh)
+        os.makedirs('content', exist_ok=True)
+        for lg, c in bundle.items():
+            p = os.path.join('content', lg + '.json')
+            if not os.path.exists(p):
+                with open(p, 'w', encoding='utf-8') as w:
+                    json.dump(c, w, ensure_ascii=False, indent=1)
+        os.remove('content.json')
+    if os.path.isfile('images.json'):
+        with open('images.json', encoding='utf-8') as fh:
+            bundle = json.load(fh)
+        os.makedirs(os.path.join('assets', 'img'), exist_ok=True)
+        for name, uri in bundle.items():
+            p = os.path.join('assets', 'img', os.path.basename(name))
+            if not os.path.exists(p):
+                with open(p, 'wb') as w:
+                    w.write(base64.b64decode(uri.split(',', 1)[1]))
+        os.remove('images.json')
     for f in sorted(os.listdir('.')):
         if re.fullmatch(r'content-[A-Za-z_-]+\.json', f):
             dst = os.path.join('content', f[8:])

@@ -13,7 +13,7 @@ assets/img/<key>.jpg   images → reference them as "img:<key>"   (photos: p_<pe
 assets/video/<key>.mp4 videos → "vid:<key>"   (poster: "img:<key>" or an image named poster_<key>)
 assets/files/<key>.*   downloads → "file:<key>"
 template/              shell.html, app.css, app.js  (do not edit — validate.py checks it)
-defaults/              default cover: mosaic m0…m8, hero_bg, l_cowork (used when assets/img has no file with that key)
+defaults.json          default cover: mosaic m0…m8, hero_bg, l_cowork (used when assets/img has no file with that key)
 build.py · validate.py
 ```
 
@@ -21,7 +21,7 @@ build.py · validate.py
 
 `config.json` → `brand`: `{"microsoft": true|false, "name": "<organiser or event brand>"}`. `microsoft: true` shows the Microsoft wordmark and the four squares (only when the organiser is Microsoft or has Microsoft's written consent). With `false`, the header and footer show `assets/img/brand_logo.*` (or `name` as text) and the hero shows the logo chip instead of the squares. The footer **always** carries the attribution “App conceived by Fer Berdugo (Microsoft)” with his LinkedIn and the legal notice (not an official Microsoft product; no copying of the format, design or logos without consent). It is part of the template and cannot be removed or overridden from `content.ui`.
 
-Default cover: if the deck has no good photos, keep `hero.mosaic` = `img:m0` … `img:m8` and `hero.background` = `img:m4` (the Madrid / Ventas people mosaic from `defaults/`). If the organiser uploaded a cover, it is `assets/img/cover.jpg` → `hero.background: "img:cover"`.
+Default cover: if the deck has no good photos, keep `hero.mosaic` = `img:m0` … `img:m8` and `hero.background` = `img:m4` (the Madrid / Ventas people mosaic from the skill's `defaults.json`). If the organiser uploaded a cover, it is `assets/img/cover.jpg` → `hero.background: "img:cover"`.
 
 ## Page structure (fixed order)
 

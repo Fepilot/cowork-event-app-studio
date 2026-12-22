@@ -4,7 +4,7 @@
 - `brand.microsoft = true` → Microsoft wordmark in the header/footer and the four squares in the hero. **Only** when the organiser is Microsoft or has Microsoft's written consent to use its brand. If in doubt, set it to false.
 - `brand.microsoft = false` → the organiser's or event's logo (`assets/img/brand_logo.*`) in header, hero chip and footer; if there is no logo, `brand.name` as text. Never draw, redraw or download a Microsoft logo yourself.
 - Product names (Microsoft 365 Copilot, Copilot Cowork, Work IQ, Teams…) may be mentioned as text when the event is about them; that is nominative use, not branding.
-- The default cover (people mosaic in `defaults/`) can be used by every event; an uploaded cover replaces it.
+- The default cover (people mosaic in `defaults.json`) can be used by every event; an uploaded cover replaces it.
 
 ## Attribution and legal notice (always, built into the template)
 Every app footer carries, in the app language:
